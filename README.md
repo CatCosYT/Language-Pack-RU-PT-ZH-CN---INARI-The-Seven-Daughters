@@ -30,7 +30,7 @@ All dialogues and UI texts available in the Playtest build are translated.
 
 ### Download & Installation
 
-1. Download the latest archive from [**Releases**](https://github.com/OWNER/REPO/releases/latest).
+1. Download the latest archive from [**Releases**](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/releases/latest).
 2. Extract the archive into the **game's root folder** (where the `.exe` is located, so `BepInEx/` and `winhttp.dll` are next to it).
 3. Launch the game.
 4. Select your preferred language in the main menu.
@@ -69,7 +69,7 @@ After the first launch, a config file is generated at `BepInEx/config/com.locali
 
 ### Notes
 
-If you find an untranslated line, text overflow, or translation issue, please open an [**Issue**](https://github.com/OWNER/REPO/issues) (describe where and how it occurred, and attach a screenshot if possible).
+If you find an untranslated line, text overflow, or translation issue, please open an [**Issue**](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/issues) (describe where and how it occurred, and attach a screenshot if possible).
 
 No third-party translations were used during development — I simply didn't know about them `╮( ╯ ╰ )╭`
 
@@ -112,7 +112,7 @@ No third-party translations were used during development — I simply didn't kno
 
 ### Как скачать и установить?
 
-1. Скачайте актуальный архив со страницы [**Releases**](https://github.com/OWNER/REPO/releases/latest).
+1. Скачайте актуальный архив со страницы [**Releases**](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/releases/latest).
 2. Распакуйте содержимое архива в **корневую папку игры** (туда, где находится `.exe` файл игры, чтобы папка `BepInEx` и файл `winhttp.dll` лежали рядом с ним).
 3. Запустите игру.
 4. В главном меню выберите нужный язык (например, **«Русский»**).
@@ -151,7 +151,7 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 
 ### Примечание
 
-Если встретите непереведённый фрагмент, текст, выходящий за рамки, или неточность в переводе — создайте [**Issue**](https://github.com/OWNER/REPO/issues) (укажите, где именно и при каких действиях это появилось, по возможности приложите скриншот).
+Если встретите непереведённый фрагмент, текст, выходящий за рамки, или неточность в переводе — создайте [**Issue**](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/issues) (укажите, где именно и при каких действиях это появилось, по возможности приложите скриншот).
 
 При разработке не использовались чужие переводы — я о них просто не знал `╮( ╯ ╰ )╭`
 
@@ -193,7 +193,7 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 
 ### 下载与安装
 
-1. 前往 [**Releases**](https://github.com/OWNER/REPO/releases/latest) 页面下载最新压缩包。
+1. 前往 [**Releases**](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/releases/latest) 页面下载最新压缩包。
 2. 将压缩包内容解压至**游戏根目录**（即 `.exe` 可执行文件所在目录，确保 `BepInEx` 文件夹和 `winhttp.dll` 与其位于同一级）。
 3. 启动游戏。
 4. 在主菜单中选择你需要的语言。
@@ -232,7 +232,7 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 
 ### 备注
 
-如果遇到未翻译片段、文本超出边框或翻译不准确之处，欢迎提交 [**Issue**](https://github.com/OWNER/REPO/issues)（请说明具体位置及触发操作，如有截图更佳）。
+如果遇到未翻译片段、文本超出边框或翻译不准确之处，欢迎提交 [**Issue**](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/issues)（请说明具体位置及触发操作，如有截图更佳）。
 
 开发过程中未使用任何第三方翻译——我只是根本不知道它们的存在 `╮( ╯ ╰ )╭`
 
@@ -275,7 +275,7 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 
 ### 下載與安裝
 
-1. 前往 [**Releases**](https://github.com/OWNER/REPO/releases/latest) 頁面下載最新壓縮檔。
+1. 前往 [**Releases**](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/releases/latest) 頁面下載最新壓縮檔。
 2. 將壓縮檔內容解壓縮至**遊戲根目錄**（即 `.exe` 執行檔所在資料夾，讓 `BepInEx` 資料夾與 `winhttp.dll` 位於其旁）。
 3. 啟動遊戲。
 4. 在主選單中選擇您需要的語言。
@@ -314,7 +314,7 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 
 ### 備註
 
-若遇到未翻譯片段、文字超出邊框或翻譯不準確之處，歡迎建立 [**Issue**](https://github.com/OWNER/REPO/issues)（請註明出現位置與觸發方式，若能附上截圖更好）。
+若遇到未翻譯片段、文字超出邊框或翻譯不準確之處，歡迎建立 [**Issue**](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/issues)（請註明出現位置與觸發方式，若能附上截圖更好）。
 
 開發過程中未使用任何第三方翻譯——我只是單純不知道它們的存在 `╮( ╯ ╰ )╭`
 
@@ -357,7 +357,7 @@ Todos os diálogos e textos de interface disponíveis na versão Playtest foram 
 
 ### Como baixar e instalar?
 
-1. Baixe o arquivo mais recente na página [**Releases**](https://github.com/OWNER/REPO/releases/latest).
+1. Baixe o arquivo mais recente na página [**Releases**](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/releases/latest).
 2. Extraia o conteúdo na **pasta raiz do jogo** (onde fica o arquivo `.exe`, de modo que a pasta `BepInEx` e o arquivo `winhttp.dll` fiquem ao lado dele).
 3. Inicie o jogo.
 4. No menu principal, selecione o idioma desejado.
@@ -396,7 +396,7 @@ Após a primeira execução, o arquivo de configuração é criado em `BepInEx/c
 
 ### Observações
 
-Se encontrar algum trecho sem tradução, texto saindo da caixa ou erro de tradução, abra uma [**Issue**](https://github.com/OWNER/REPO/issues) (informe onde aconteceu e como reproduzir; se possível, anexe uma captura de tela).
+Se encontrar algum trecho sem tradução, texto saindo da caixa ou erro de tradução, abra uma [**Issue**](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/issues) (informe onde aconteceu e como reproduzir; se possível, anexe uma captura de tela).
 
 Nenhuma tradução de terceiros foi usada durante o desenvolvimento — eu simplesmente não sabia que existiam `╮( ╯ ╰ )╭`
 
@@ -439,7 +439,7 @@ Están traducidos todos los diálogos y textos de la interfaz disponibles en la 
 
 ### ¿Cómo descargar e instalar?
 
-1. Descarga el archivo más reciente desde la sección [**Releases**](https://github.com/OWNER/REPO/releases/latest).
+1. Descarga el archivo más reciente desde la sección [**Releases**](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/releases/latest).
 2. Extrae el contenido en la **carpeta raíz del juego** (donde está el archivo `.exe`, de modo que la carpeta `BepInEx` y `winhttp.dll` queden junto a él).
 3. Inicia el juego.
 4. En el menú principal, selecciona el idioma que prefieras.
@@ -478,9 +478,11 @@ Tras iniciar el juego por primera vez, se crea el archivo `BepInEx/config/com.lo
 
 ### Notas
 
-Si encuentras algún fragmento sin traducir, texto que se salga de los bordes o algún error de traducción, abre un [**Issue**](https://github.com/OWNER/REPO/issues) (indica dónde ocurrió y qué estabas haciendo; si es posible, adjunta una captura de pantalla).
+La traducción fue proporcionada por **senm1t**.
 
-Durante el desarrollo no se utilizaron traducciones de terceros — simplemente no sabía que existían `╮( ╯ ╰ )╭`
+Si encuentras algún fragmento sin traducir, texto que se salga de los bordes o algún error de traducción, abre un [**Issue**](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/issues) (indica dónde ocurrió y qué estabas haciendo; si es posible, adjunta una captura de pantalla).
+
+Durante el desarrollo no se utilizaron otras traducciones de terceros además de la proporcionada por **senm1t** — simplemente no sabía que existían `╮( ╯ ╰ )╭`
 
 ---
 
