@@ -3,8 +3,11 @@
 <p align="center">
   <img alt="BepInEx 5" src="https://img.shields.io/badge/BepInEx-5.x-blueviolet">
   <img alt="Unity" src="https://img.shields.io/badge/Unity-6000.3-black">
-  <img alt="Languages" src="https://img.shields.io/badge/Mod%20Languages-RU%20%7C%20PT--BR%20%7C%20ZH--Hans%20%7C%20ZH--Hant-crimson">
+  <img alt="Languages" src="https://img.shields.io/badge/Mod%20Languages-RU%20%7C%20PT--BR%20%7C%20ES%20%7C%20ZH--Hans%20%7C%20ZH--Hant-crimson">
 </p>
+
+> **Требуется BepInEx 5.x.**  
+> Если вы берёте файлы напрямую из репозитория (а не готовый архив из [Releases](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/releases/latest)), сначала установите [BepInEx 5](https://github.com/BepInEx/BepInEx/releases) в корневую папку игры. Готовые релизы уже содержат BepInEx и готовы к установке «из коробки».
 
 <details open>
 <summary><b>🇬🇧 English</b></summary>
@@ -14,6 +17,7 @@
 A **BepInEx**-based localization plugin for **INARI: The Seven Daughters** (Playtest / Alpha) that injects new languages directly into the game's settings:
 - **Russian (`ru`)**
 - **Portuguese (Brazil) (`pt-BR`)**
+- **Spanish (`es`)**
 - **Simplified Chinese (`zh-Hans`)**
 - **Traditional Chinese (`zh-Hant`)**
 
@@ -34,6 +38,9 @@ All dialogues and UI texts available in the Playtest build are translated.
 2. Extract the archive into the **game's root folder** (where the `.exe` is located, so `BepInEx/` and `winhttp.dll` are next to it).
 3. Launch the game.
 4. Select your preferred language in the main menu.
+
+> **Using files from the repository instead of Releases?**  
+> You need a working [BepInEx 5](https://github.com/BepInEx/BepInEx/releases) installation in the game root first. Releases already include BepInEx; the repository contains the plugin source / data only.
 
 #### Steam Deck / Linux (Proton)
 Add the following to the game's Steam launch options:
@@ -60,7 +67,7 @@ After the first launch, a config file is generated at `BepInEx/config/com.locali
 | :--- | :--- | :--- |
 | `General` | `Enabled` | Enable / disable the plugin (`true` / `false`) |
 | `General` | `Mode` | `Follow` — translate based on in-game language; `Force` — always translate to `ForceLocale`; `Off` — disabled |
-| `General` | `ForceLocale` | Locale code used in `Force` mode (`ru`, `pt-BR`, `zh-Hans`, `zh-Hant`) |
+| `General` | `ForceLocale` | Locale code used in `Force` mode (`ru`, `pt-BR`, `es`, `zh-Hans`, `zh-Hant`) |
 | `General` | `TranslatorCredit` | Translator credit shown in the main menu corner (leave empty to hide) |
 | `Updates` | `CheckForUpdates` | Check for updates on game startup (`true` / `false`) |
 | `DevTools` | `ToggleKey` / `PickKey` | Hotkeys for the in-game text layout editor (`F8` and `F7` by default) |
@@ -69,9 +76,11 @@ After the first launch, a config file is generated at `BepInEx/config/com.locali
 
 ### Notes
 
+Spanish translation by **senm1t**. Plugin/mod by the repository author.
+
 If you find an untranslated line, text overflow, or translation issue, please open an [**Issue**](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/issues) (describe where and how it occurred, and attach a screenshot if possible).
 
-No third-party translations were used during development — I simply didn't know about them `╮( ╯ ╰ )╭`
+No third-party translations were used during development (apart from the Spanish contribution by **senm1t**) — I simply didn't know about them `╮( ╯ ╰ )╭`
 
 ---
 
@@ -88,7 +97,6 @@ No third-party translations were used during development — I simply didn't kno
 </details>
 
 <details>
-
 <summary><b>🇷🇺 Русский</b></summary>
 
 ### Что это такое?
@@ -96,6 +104,7 @@ No third-party translations were used during development — I simply didn't kno
 Это плагин на основе **BepInEx** для **INARI: The Seven Daughters** (Playtest / Alpha), который добавляет с нуля новые языки в настройки игры:
 - **Русский (`ru`)**
 - **Португальский (Бразилия) (`pt-BR`)**
+- **Испанский (`es`)**
 - **Китайский упрощённый (`zh-Hans`)**
 - **Китайский традиционный (`zh-Hant`)**
 
@@ -116,6 +125,9 @@ No third-party translations were used during development — I simply didn't kno
 2. Распакуйте содержимое архива в **корневую папку игры** (туда, где находится `.exe` файл игры, чтобы папка `BepInEx` и файл `winhttp.dll` лежали рядом с ним).
 3. Запустите игру.
 4. В главном меню выберите нужный язык (например, **«Русский»**).
+
+> **Берёте файлы из репозитория, а не из Releases?**  
+> Сначала установите [BepInEx 5](https://github.com/BepInEx/BepInEx/releases) в корень игры. В релизах BepInEx уже включён; в репозитории — только плагин и данные локализации.
 
 #### Для пользователей Steam Deck / Linux (Proton)
 Добавьте в параметры запуска игры в Steam следующую строку:
@@ -142,7 +154,7 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 | :--- | :--- | :--- |
 | `General` | `Enabled` | Включить / выключить плагин (`true` / `false`) |
 | `General` | `Mode` | `Follow` — перевод по языку из меню игры; `Force` — принудительный перевод на `ForceLocale`; `Off` — выключен |
-| `General` | `ForceLocale` | Код языка для режима `Force` (`ru`, `pt-BR`, `zh-Hans`, `zh-Hant`) |
+| `General` | `ForceLocale` | Код языка для режима `Force` (`ru`, `pt-BR`, `es`, `zh-Hans`, `zh-Hant`) |
 | `General` | `TranslatorCredit` | Подпись переводчика в углу главного меню (оставьте пустым, чтобы скрыть) |
 | `Updates` | `CheckForUpdates` | Проверять обновления при запуске игры (`true` / `false`) |
 | `DevTools` | `ToggleKey` / `PickKey` | Клавиши внутриигрового редактора отступов текста (по умолчанию `F8` и `F7`) |
@@ -151,9 +163,11 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 
 ### Примечание
 
+Испанский перевод — **senm1t**. Плагин/мод — автора репозитория.
+
 Если встретите непереведённый фрагмент, текст, выходящий за рамки, или неточность в переводе — создайте [**Issue**](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/issues) (укажите, где именно и при каких действиях это появилось, по возможности приложите скриншот).
 
-При разработке не использовались чужие переводы — я о них просто не знал `╮( ╯ ╰ )╭`
+При разработке не использовались чужие переводы (кроме испанского от **senm1t**) — я о них просто не знал `╮( ╯ ╰ )╭`
 
 ---
 
@@ -177,6 +191,7 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 这是一个基于 **BepInEx** 开发的 **《INARI: The Seven Daughters》**（Playtest / Alpha）本地化模组，可以直接向游戏设置中添加全新语言：
 - **俄语 (`ru`)**
 - **葡萄牙语（巴西） (`pt-BR`)**
+- **西班牙语 (`es`)**
 - **简体中文 (`zh-Hans`)**
 - **繁體中文 (`zh-Hant`)**
 
@@ -198,6 +213,9 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 3. 启动游戏。
 4. 在主菜单中选择你需要的语言。
 
+> **直接使用仓库文件而不是 Releases？**  
+> 请先自行安装 [BepInEx 5](https://github.com/BepInEx/BepInEx/releases) 到游戏根目录。Release 包已内含 BepInEx；仓库仅包含插件与本地化数据。
+
 #### Steam Deck / Linux (Proton) 用户
 请在 Steam 游戏启动选项中添加以下参数：
 ```text
@@ -217,13 +235,13 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 
 ### 配置文件（可选）
 
-首次启动游戏后会生成配置文件：`BepInEx/config/com.localization.ru.cfg`。
+首次启动游戏后会生成配置文件 `BepInEx/config/com.localization.ru.cfg`。
 
 | 分类 | 参数 | 说明 |
 | :--- | :--- | :--- |
 | `General` | `Enabled` | 启用 / 禁用插件（`true` / `false`） |
 | `General` | `Mode` | `Follow` — 跟随游戏菜单语言；`Force` — 强制使用 `ForceLocale`；`Off` — 关闭 |
-| `General` | `ForceLocale` | `Force` 模式下使用的语言代码（`ru`、`pt-BR`、`zh-Hans`、`zh-Hant`） |
+| `General` | `ForceLocale` | `Force` 模式下使用的语言代码（`ru`、`pt-BR`、`es`、`zh-Hans`、`zh-Hant`） |
 | `General` | `TranslatorCredit` | 主菜单角落显示的译者署名（留空则隐藏） |
 | `Updates` | `CheckForUpdates` | 启动游戏时自动检查更新（`true` / `false`） |
 | `DevTools` | `ToggleKey` / `PickKey` | 游戏内文本排版编辑器的快捷键（默认为 `F8` 和 `F7`） |
@@ -232,9 +250,11 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 
 ### 备注
 
+西班牙语翻译由 **senm1t** 提供。插件/模组由仓库作者维护。
+
 如果遇到未翻译片段、文本超出边框或翻译不准确之处，欢迎提交 [**Issue**](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/issues)（请说明具体位置及触发操作，如有截图更佳）。
 
-开发过程中未使用任何第三方翻译——我只是根本不知道它们的存在 `╮( ╯ ╰ )╭`
+开发过程中未使用任何第三方翻译（西班牙语部分由 **senm1t** 提供）——我只是根本不知道它们的存在 `╮( ╯ ╰ )╭`
 
 ---
 
@@ -259,6 +279,7 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 這是一個基於 **BepInEx** 開發的 **《INARI: The Seven Daughters》**（Playtest / Alpha）在地化模組，可直接向遊戲設定中新增語言：
 - **俄語 (`ru`)**
 - **葡萄牙語（巴西） (`pt-BR`)**
+- **西班牙語 (`es`)**
 - **簡體中文 (`zh-Hans`)**
 - **繁體中文 (`zh-Hant`)**
 
@@ -280,6 +301,9 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 3. 啟動遊戲。
 4. 在主選單中選擇您需要的語言。
 
+> **直接使用倉庫檔案而不是 Releases？**  
+> 請先自行安裝 [BepInEx 5](https://github.com/BepInEx/BepInEx/releases) 到遊戲根目錄。Release 包已內含 BepInEx；倉庫僅包含外掛與在地化資料。
+
 #### Steam Deck / Linux (Proton) 使用者
 請在 Steam 遊戲啟動選項中加入以下參數：
 ```text
@@ -299,13 +323,13 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 
 ### 設定檔（選用）
 
-首次啟動遊戲後會產生設定檔：`BepInEx/config/com.localization.ru.cfg`。
+首次啟動遊戲後會產生設定檔 `BepInEx/config/com.localization.ru.cfg`。
 
 | 區塊 | 參數 | 說明 |
 | :--- | :--- | :--- |
 | `General` | `Enabled` | 啟用 / 停用外掛（`true` / `false`） |
 | `General` | `Mode` | `Follow` — 跟隨遊戲選單語言；`Force` — 強制使用 `ForceLocale`；`Off` — 關閉 |
-| `General` | `ForceLocale` | `Force` 模式使用的語言代碼（`ru`、`pt-BR`、`zh-Hans`、`zh-Hant`） |
+| `General` | `ForceLocale` | `Force` 模式使用的語言代碼（`ru`、`pt-BR`、`es`、`zh-Hans`、`zh-Hant`） |
 | `General` | `TranslatorCredit` | 主選單角落顯示的譯者署名（留空即可隱藏） |
 | `Updates` | `CheckForUpdates` | 啟動遊戲時自動檢查更新（`true` / `false`） |
 | `DevTools` | `ToggleKey` / `PickKey` | 遊戲內文字排版編輯器的快捷鍵（預設為 `F8` 與 `F7`） |
@@ -314,9 +338,11 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 
 ### 備註
 
+西班牙語翻譯由 **senm1t** 提供。外掛/模組由倉庫作者維護。
+
 若遇到未翻譯片段、文字超出邊框或翻譯不準確之處，歡迎建立 [**Issue**](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/issues)（請註明出現位置與觸發方式，若能附上截圖更好）。
 
-開發過程中未使用任何第三方翻譯——我只是單純不知道它們的存在 `╮( ╯ ╰ )╭`
+開發過程中未使用任何第三方翻譯（西班牙語部分由 **senm1t** 提供）——我只是單純不知道它們的存在 `╮( ╯ ╰ )╭`
 
 ---
 
@@ -341,6 +367,7 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 Este é um mod baseado em **BepInEx** para **INARI: The Seven Daughters** (Playtest / Alpha) que adiciona novos idiomas diretamente nas configurações do jogo:
 - **Russo (`ru`)**
 - **Português (Brasil) (`pt-BR`)**
+- **Espanhol (`es`)**
 - **Chinês Simplificado (`zh-Hans`)**
 - **Chinês Tradicional (`zh-Hant`)**
 
@@ -361,6 +388,9 @@ Todos os diálogos e textos de interface disponíveis na versão Playtest foram 
 2. Extraia o conteúdo na **pasta raiz do jogo** (onde fica o arquivo `.exe`, de modo que a pasta `BepInEx` e o arquivo `winhttp.dll` fiquem ao lado dele).
 3. Inicie o jogo.
 4. No menu principal, selecione o idioma desejado.
+
+> **Usando arquivos do repositório em vez de Releases?**  
+> Você precisa instalar o [BepInEx 5](https://github.com/BepInEx/BepInEx/releases) na raiz do jogo primeiro. Os Releases já incluem o BepInEx; o repositório contém apenas o plugin e os dados de localização.
 
 #### Para usuários de Steam Deck / Linux (Proton)
 Adicione a seguinte linha nas opções de inicialização do jogo no Steam:
@@ -387,7 +417,7 @@ Após a primeira execução, o arquivo de configuração é criado em `BepInEx/c
 | :--- | :--- | :--- |
 | `General` | `Enabled` | Ativar / desativar o plugin (`true` / `false`) |
 | `General` | `Mode` | `Follow` — traduz conforme o idioma do menu; `Force` — força `ForceLocale`; `Off` — desativado |
-| `General` | `ForceLocale` | Código do idioma para o modo `Force` (`ru`, `pt-BR`, `zh-Hans`, `zh-Hant`) |
+| `General` | `ForceLocale` | Código do idioma para o modo `Force` (`ru`, `pt-BR`, `es`, `zh-Hans`, `zh-Hant`) |
 | `General` | `TranslatorCredit` | Crédito do tradutor no canto do menu principal (deixe vazio para ocultar) |
 | `Updates` | `CheckForUpdates` | Verificar atualizações ao iniciar o jogo (`true` / `false`) |
 | `DevTools` | `ToggleKey` / `PickKey` | Teclas de atalho do editor de texto no jogo (`F8` e `F7` por padrão) |
@@ -396,9 +426,11 @@ Após a primeira execução, o arquivo de configuração é criado em `BepInEx/c
 
 ### Observações
 
+Tradução para o espanhol por **senm1t**. Plugin/mod pelo autor do repositório.
+
 Se encontrar algum trecho sem tradução, texto saindo da caixa ou erro de tradução, abra uma [**Issue**](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/issues) (informe onde aconteceu e como reproduzir; se possível, anexe uma captura de tela).
 
-Nenhuma tradução de terceiros foi usada durante o desenvolvimento — eu simplesmente não sabia que existiam `╮( ╯ ╰ )╭`
+Nenhuma tradução de terceiros foi usada durante o desenvolvimento (exceto a contribuição em espanhol de **senm1t**) — eu simplesmente não sabia que existiam `╮( ╯ ╰ )╭`
 
 ---
 
@@ -423,6 +455,7 @@ Nenhuma tradução de terceiros foi usada durante o desenvolvimento — eu simpl
 Es un plugin basado en **BepInEx** para **INARI: The Seven Daughters** (Playtest / Alpha) que añade nuevos idiomas directamente en los ajustes del juego:
 - **Ruso (`ru`)**
 - **Portugués (Brasil) (`pt-BR`)**
+- **Español (`es`)**
 - **Chino simplificado (`zh-Hans`)**
 - **Chino tradicional (`zh-Hant`)**
 
@@ -443,6 +476,9 @@ Están traducidos todos los diálogos y textos de la interfaz disponibles en la 
 2. Extrae el contenido en la **carpeta raíz del juego** (donde está el archivo `.exe`, de modo que la carpeta `BepInEx` y `winhttp.dll` queden junto a él).
 3. Inicia el juego.
 4. En el menú principal, selecciona el idioma que prefieras.
+
+> **¿Usas los archivos del repositorio en lugar de Releases?**  
+> Necesitas instalar [BepInEx 5](https://github.com/BepInEx/BepInEx/releases) en la raíz del juego primero. Los Releases ya incluyen BepInEx; el repositorio solo contiene el plugin y los datos de localización.
 
 #### Para usuarios de Steam Deck / Linux (Proton)
 Añade la siguiente línea en los parámetros de lanzamiento del juego en Steam:
@@ -469,7 +505,7 @@ Tras iniciar el juego por primera vez, se crea el archivo `BepInEx/config/com.lo
 | :--- | :--- | :--- |
 | `General` | `Enabled` | Activar / desactivar el plugin (`true` / `false`) |
 | `General` | `Mode` | `Follow` — traduce según el idioma del menú; `Force` — fuerza `ForceLocale`; `Off` — desactivado |
-| `General` | `ForceLocale` | Código de idioma para el modo `Force` (`ru`, `pt-BR`, `zh-Hans`, `zh-Hant`) |
+| `General` | `ForceLocale` | Código de idioma para el modo `Force` (`ru`, `pt-BR`, `es`, `zh-Hans`, `zh-Hant`) |
 | `General` | `TranslatorCredit` | Firma del traductor en la esquina del menú principal (déjalo vacío para ocultarla) |
 | `Updates` | `CheckForUpdates` | Buscar actualizaciones al iniciar el juego (`true` / `false`) |
 | `DevTools` | `ToggleKey` / `PickKey` | Teclas del editor de posición de texto en el juego (`F8` y `F7` por defecto) |
@@ -478,7 +514,7 @@ Tras iniciar el juego por primera vez, se crea el archivo `BepInEx/config/com.lo
 
 ### Notas
 
-La traducción fue proporcionada por **senm1t**.
+La traducción al español fue proporcionada por **senm1t**. Plugin/mod del autor del repositorio.
 
 Si encuentras algún fragmento sin traducir, texto que se salga de los bordes o algún error de traducción, abre un [**Issue**](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/issues) (indica dónde ocurrió y qué estabas haciendo; si es posible, adjunta una captura de pantalla).
 
@@ -492,7 +528,7 @@ Durante el desarrollo no se utilizaron otras traducciones de terceros además de
 * Añadido soporte para Chino tradicional (繁體中文 / `zh-Hant`)
 * Corregido el error de generación de fuente china (`return null`) y la visualización de caracteres CJK en el juego
 * Aplicado respaldo global de fuente CJK a todos los textos del juego (`TextMeshPro` y `UI.Text`) con detección automática de fuentes del sistema (sin instalación manual)
-* Corregida la visualización de la firma del traductor en el menú principal para idiomas distintos del ruso y el modo `Force`
+* Corregida la visualización de la firma del tradutor en el menú principal para idiomas distintos del ruso y el modo `Force`
 
 #### v0.2.2-Alpha
 * Corregida la traducción al ruso (gracias a **blessme**).
