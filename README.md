@@ -1,4 +1,3 @@
-```markdown
 # Localization RU — INARI: The Seven Daughters
 
 <p align="center">
@@ -605,4 +604,3 @@ Durante el desarrollo no se utilizaron otras traducciones de terceros además de
 * Corregida la traducción al ruso (gracias a **blessme**).
 
 </details>
-```
