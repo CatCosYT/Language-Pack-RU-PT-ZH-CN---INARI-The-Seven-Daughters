@@ -1,0 +1,189 @@
+﻿id,korean,english,russian,portuguese,spanish,chinese
+39459288903573504,쉬움,Easy,Лёгкий,Fácil,Fácil,简单
+39459288916156417,기본값,Reset to Default,По умолчанию,Restaurar Padrão,Restablecer valores,恢复默认
+39459288916156418,수리검 회수,Recall Kunai,Вернуть кунай,Recuperar Kunai,Recuperar Kunai,回收手里剑
+39459288916156419,수리검 던지기,Throw Kunai,Бросок куная,Arremessar Kunai,Lanzar Kunai,投掷手里剑
+39459288916156420,베기,Slash,Удар,Golpear,Tajo,斩击
+39459288916156421,대시,Dash,Рывок,Dash,Dash,冲刺
+39459288916156422,상호작용,Interact,Взаимодействие,Interagir,Interactuar,交互
+39459288916156424,점프,Jump,Прыжок,Pular,Saltar,跳跃
+39459288916156426,게임패드,Gamepad,Геймпад,Controle,Mando,手柄
+39459288916156427,수리검 순간 이동,Kunai Blink,Миграция к кунаю,Piscar para Kunai,Teletransporte al Kunai,手里剑瞬移
+39459288916156435,아래로 이동,Down,Вниз,Baixo,Abajo,下
+39459288916156436,위로 이동,Up,Вверх,Cima,Arriba,上
+39459288916156437,오른쪽 이동,Right,Вправо,Direita,Derecha,右
+39459288916156438,왼쪽 이동,Left,Влево,Esquerda,Izquierda,左
+39459288916156440,키보드,Keyboard,Клавиатура,Teclado,Teclado,键盘
+39459288916156443,무제한,Unlimited,Без ограничений,Ilimitado,Sin límite,无限制
+39459288916156444,프레임 제한,Frame Rate Limit,Ограничение FPS,Limite de FPS,Límite de FPS,帧率限制
+39459288916156447,마우스 커서 방향으로 공격,Attack Toward Mouse Cursor,Атака в сторону курсора,Atacar na direção do cursor,Atacar hacia el cursor,朝鼠标光标方向攻击
+39459288916156448,게임패드 스틱 민감도,Gamepad Stick Sensitivity,Чувствительность стика,Sensibilidade do analógico,Sensibilidad del stick del mando,手柄摇杆灵敏度
+39459288916156449,게임패드 진동 강도,Gamepad Vibration Strength,Сила вибрации,Intensidade da vibração,Intensidad de vibración del mando,手柄震动强度
+39459288916156450,없음,None,Нет,Nenhum,Ninguno,无
+39459288916156453,오디오,Audio,Аудио,Áudio,Audio,音频
+39459288916156454,비디오,Video,Видео,Vídeo,Video,视频
+39459288916156455,게임 플레이,Gameplay,Игра,Jogabilidade,Jugabilidad,游戏性
+39459288916156460,보스 챌린지,Boss Challenge,Испытание босса,Desafio de Chefe,Desafío de jefes,Boss挑战
+39459288916156461,크레딧,Credits,Титры,Créditos,Créditos,制作人员
+39459288916156462,새로 하기,New Game,Новая игра,Novo Jogo,Nueva partida,新游戏
+39459288920350720,불러오기,Load,Загрузить,Carregar,Cargar,读取
+39459288920350728,화면 모드,Display Mode,Режим экрана,Modo de Tela,Modo de pantalla,显示模式
+39459288920350729,해상도,Resolution,Разрешение,Resolução,Resolución,分辨率
+39459288920350731,카메라 흔들림,Camera Shake,Тряска камеры,Tremor de Câmera,Sacudida de cámara,镜头抖动
+39459288920350732,수직 동기화,V-Sync,Вертикальная синхронизация,V-Sync,V-Sync,垂直同步
+39459288920350733,효과음,Sound Effects,Звуковые эффекты,Efeitos Sonoros,Efectos de sonido,音效
+39459288920350735,전체 음량,Master Volume,Общая громкость,Volume Geral,Volumen general,主音量
+39459288920350736,화면 밝기,Brightness,Яркость,Brilho,Brillo,亮度
+39459288920350739,배경음,Music,Музыка,Música,Música,音乐
+39459288920350740,"비교적 여유로운 액션을 즐기고 싶은 
+플레이어에게 추천합니다.
+한 번의 피격을 버틸 수 있으며, 
+실수를 만회할 기회가 주어집니다.","Recommended for players who 
+prefer a little more room for error.
+Grants an extra chance
+after taking one hit.","Рекомендуется игрокам, которые
+предпочитают более спокойный экшен.
+Можно выдержать один удар
+и исправить ошибку.","Recomendado para jogadores que
+preferem um pouco mais de margem de erro.
+Concede uma chance extra
+após receber um golpe.","Recomendado para quienes
+prefieren un mayor margen de error.
+Permite resistir
+un golpe extra.","推荐给希望有更多容错空间的玩家。
+受到一次攻击后仍有额外机会。"
+39459288920350748,나가기,Exit,Выход,Sair,Salir,退出
+39459288920350749,크레딧,Credits,Титры,Créditos,Créditos,制作人员
+39459288920350750,환경 설정,Options,Настройки,Opções,Opciones,选项
+39459288920350751,게임 시작,Start Game,Начать игру,Iniciar Jogo,Comenzar,开始游戏
+39459288920350755,언어 - 한국어,Language - English,Язык — русский,Idioma — Português,Idioma - Español,语言 - 简体中文
+39459288920350763,환경 설정,Options,Настройки,Opções,Opciones,选项
+39459288920350764,계속하기,Resume,Продолжить,Continuar,Continuar,继续
+39459288920350765,아니요,No,Нет,Não,No,否
+39459288920350766,네,Yes,Да,Sim,Sí,是
+39459288920350767,작동,Activate,Активировать,Ativar,Activar,激活
+39459288920350769,대화,Talk,Говорить,Falar,Hablar,对话
+39459288920350770,메인 메뉴,Main Menu,Главное меню,Menu Principal,Menú principal,主菜单
+39459288920350771,게임을 종료하시겠습니까?,Quit game?,Выйти из игры?,Sair do jogo?,¿Salir del juego?,退出游戏？
+39459288920350772,"스토리 모드는 스토리에 집중하고 싶은 유저에게 추천합니다.
+플레이어 체력이 증가해 전투 난이도가 낮아집니다.","Story Mode is recommended for players who want to focus on the story. 
+Increased player health lowers combat difficulty.","Сюжетный режим — для тех, кто хочет сосредоточиться на истории.
+Здоровье игрока повышено, сложность боёв снижена.","O Modo História é recomendado para quem quer se concentrar na narrativa.
+A vida do jogador é aumentada, reduzindo a dificuldade de combate.","El Modo Historia es ideal para quienes quieren centrarse en la trama.
+La mayor salud del jugador reduce la dificultad del combate.","故事模式推荐给希望专注于剧情的玩家。
+玩家生命值增加，战斗难度降低。"
+39459288920350773,메인 메뉴로 돌아가시겠습니까?,Return to main menu?,Вернуться в главное меню?,Voltar ao menu principal?,¿Volver al menú principal?,返回主菜单？
+39459288920350774,불러오는 중...,Loading...,Загрузка...,Carregando...,Cargando...,加载中……
+39459288920350775,정말로 {0}번째 데이터를 삭제하시겠습니까?,Are you sure you want to delete Save Slot {0}?,Удалить сохранение {0}?,Tem certeza de que deseja excluir o Slot de Salvamento {0}?,¿Seguro que quieres borrar la ranura de guardado {0}?,确定要删除存档槽 {0} 吗？
+39459288920350776,켜기,On,Вкл.,Ligado,Sí,开
+39459288920350777,끄기,Off,Выкл.,Desligado,No,关
+39459288920350778,닫기,Close,Закрыть,Fechar,Cerrar,关闭
+39459288920350779,전체 화면,Fullscreen,Полный экран,Tela Cheia,Pantalla completa,全屏
+39459288920350780,창 모드,Windowed,Оконный,Janela,Ventana,窗口模式
+39459288920350781,테두리 없는 창 모드,Borderless Windowed,Оконный без рамки,Janela sem Bordas,Ventana sin bordes,无边框窗口
+39459288920350782,제3 원료 가공소,Petal Processing Plant No. 3,Цех переработки лепестков №3,Usina de Processamento de Pétalas Nº 3,Planta de Procesamiento de Pétalos N.º 3,第3号花瓣加工所
+39459288920350783,중앙 온실,Central Conservatory,Центральная оранжерея,Conservatório Central,Conservatorio Central,中央温室
+39459288920350786,북문 일대,Northern Gate,Северные ворота,Portão Norte,Puerta Norte,北门
+39459288920350787,-,-,-,-,-,-
+39459288920350788,"보스 챌린지는 게임을 클리어한 플레이어에게 추천합니다.
+난이도가 매우 높으며, 일부 구간은 불합리하게 느껴질 수 있고 강한 스트레스를 유발할 수 있습니다.","This Boss Challenge is recommended for 
+players who have cleared the game.
+The difficulty is extremely high, 
+and some sections may feel unfair and stressful.","Испытание босса рекомендуется
+тем, кто уже прошёл игру.
+Сложность крайне высока;
+некоторые участки могут казаться несправедливыми.","Este Desafio de Chefe é recomendado para
+jogadores que já concluíram o jogo.
+A dificuldade é extremamente alta,
+e algumas seções podem parecer injustas e estressantes.","Este Desafío de jefes está recomendado para
+quienes ya completaron el juego.
+La dificultad es extrema
+y algunas partes pueden resultar injustas y frustrantes.","此Boss挑战推荐给已通关游戏的玩家。
+难度极高，部分区域可能感觉不公平且充满压力。"
+124530127621054464,표식 폭발,Detonate Marks,Взорвать метки,Detonar Marcas,Detonar marcas,引爆标记
+126704794406477824,건너뛰기,Skip,Пропустить,Pular,Omitir,跳过
+135442889247285248,다시 시도하시겠습니까?,Try again?,Попробовать снова?,Tentar de novo?,¿Reintentar?,再试一次？
+135453143913717760,어려움,Hard,Сложный,Difícil,Difícil,困难
+135453143930494976,"극악의 난이도에 도전하고 싶은 
+플레이어에게 추천합니다.
+단 한 번의 피격으로도 사망하며, 
+실수는 용납되지 않습니다. ","Recommended for players 
+seeking a brutal challenge.
+A single hit means death. 
+There is no room for error.","Для тех, кто ищет жестокий вызов.
+Один удар — и смерть.
+Ошибок не прощают.","Recomendado para jogadores
+que buscam um desafio brutal.
+Um único golpe significa morte.
+Não há espaço para erros.","Recomendado para quienes
+buscan un reto brutal.
+Un solo golpe es mortal.
+No hay margen de error.","推荐给寻求残酷挑战的玩家。
+一次攻击即死亡。
+没有容错空间。"
+142286287178555392,환경음,Ambience,Окружение,Ambiente,Ambiente,环境音
+143782985323241472,내궁,Inner Palace,Внутренний дворец,Palácio Interno,Palacio Interior,内宫
+143842992274227200,화륜성,The Crimson Gardens,Багровые Сады,Os Jardins Carmesim,Los Jardines Carmesí,红轮城
+143845353780625408,"세계의 주요 자원, 붉은 복사꽃의 유일 생산지","The sole source of Crimson Blossoms, the lifeblood of the Mortal Realm",Единственный источник багровых цветов — жизненной силы смертного мира,"A única fonte das Flores Carmesim, a força vital do Reino Mortal","La única fuente de Flores Carmesí, el sustento vital del Reino Mortal",红花的唯一产地，凡人界的生命之源
+143845844660994048,중앙 연구동,Central Research Wing,Центральный исследовательский корпус,Ala Central de Pesquisa,Ala Central de Investigación,中央研究栋
+143861738292330496,북문 진입교,Northern Gate Bridge,Мост северных ворот,Ponte do Portão Norte,Puente de la Puerta Norte,北门入口桥
+143873322142089216,알현실,Audience Hall,Тронный зал,Salão de Audiência,Sala de Audiencias,谒见厅
+143881405392175104,천계,The High Realm,Небесное Царство,O Reino Celestial,El Reino Superior,天界
+143883095486971904,"카나에 공주의 영지, 화륜성",Princess Kanae's Domain: The Crimson Gardens,Владения принцессы Канаэ: Багровые Сады,Domínio da Princesa Kanae: Os Jardins Carmesim,Dominio de la princesa Kanae: Los Jardines Carmesí,卡娜埃公主的领地：红轮城
+143883180916555776,"세계의 주요 자원, 붉은 복사꽃의 유일 생산지","The sole source of Crimson Blossoms, the lifeblood of the Mortal Realm",Единственный источник багровых цветов — жизненной силы смертного мира,"A única fonte das Flores Carmesim, a força vital do Reino Mortal","La única fuente de Flores Carmesí, el sustento vital del Reino Mortal",红花的唯一产地，凡人界的生命之源
+144557234640117760,기본 전투,Basic Combat,Основы боя,Combate Básico,Combate básico,基础战斗
+144557234640117761,특수 수리검,Special Kunai,Особый кунай,Kunai Especial,Kunai especial,特殊手里剑
+144557687629144064,액션 가이드,Action Guide,Справка по действиям,Guia de Ações,Guía de acciones,操作指南
+144595185268940800,특수 수리검,Special Kunai,Особый кунай,Kunai Especial,Kunai especial,特殊手里剑
+144805117570310144,이어 하기,Continue,Продолжить,Continuar,Continuar,继续
+144805117872300032,지역 선택,Select Area,Выбор зоны,Selecionar Área,Elegir zona,选择区域
+144805117872300033,데이터 삭제,Delete Data,Удалить данные,Excluir Dados,Borrar datos,删除数据
+144807746568445952,"지역을 변경하면 현재 지역의 진행 상황이 초기화됩니다. 
+지역을 변경하시겠습니까?","Changing areas will reset your progress in the current area.
+Change area?","Смена зоны сбросит прогресс в текущей.
+Сменить зону?","Mudar de área reiniciará o progresso da área atual.
+Mudar de área?","Si cambias de zona, perderás el progreso de la zona actual.
+¿Cambiar de zona?","更改区域将重置当前区域的进度。
+确定更改区域吗？"
+144826955247640576,사망 횟수 표시,Show Death Count,Показывать число смертей,Mostrar Contagem de Mortes,Mostrar contador de muertes,显示死亡次数
+144826955331526656,게임패드 조준 보정 강도,Gamepad Aim Assist Strength,Сила помощи прицеливанию,Força da Assistência de Mira,Intensidad de asistencia de puntería del mando,手柄瞄准辅助强度
+144826955331526657,게임패드 조준 스냅 강도,Gamepad Aim Snap Strength,Сила привязки прицела,Força do Snap de Mira,Intensidad de ajuste automático de puntería del mando,手柄瞄准吸附强度
+144840299576811520,난이도 쉬움으로 전환,Switch to Easy Mode,Перейти на лёгкий режим,Mudar para Modo Fácil,Cambiar a modo Fácil,切换到简单模式
+144840299669086208,"난이도가 쉬움으로 낮아지며, 공격에 한 번 맞아도 살아남습니다.
+변경 후에는 어려움으로 되돌릴 수 없습니다.","The difficulty will be lowered to Easy, and you will survive a single hit.
+You cannot switch back to Hard mode after this change.","Сложность станет лёгкой: вы переживёте один удар.
+Вернуться на сложный режим после этого нельзя.","A dificuldade será reduzida para Fácil e você sobreviverá a um golpe.
+Não será possível voltar ao modo Difícil após esta mudança.","La dificultad bajará a Fácil y podrás resistir un golpe.
+No se podrá volver al modo Difícil después de este cambio.","难度将降至简单，受到一次攻击仍可存活。
+更改后无法再切回困难模式。"
+144916108182282240,100%,100%,100%,100%,100%,100%
+144916108199059456,50%,50%,50%,50%,50%,50%
+144949478123626496,Kanae,Kanae,Канаэ,Kanae,Kanae,卡娜埃
+144949478132015106,Aki,Aki,Аки,Aki,Aki,秋
+144949478132015107,성공,SUCCESS,УСПЕХ,SUCESSO,ÉXITO,成功
+144949478136209408,실패,FAIL,ПРОВАЛ,FALHA,FALLO,失败
+144970576529711104,Princess,Princess,Принцесса,Princesa,Princesa,公主
+144970576538099712,Guardian,Guardian,Страж,Guardião,Guardián,守卫
+145246693916401664,베기 및 표식 폭발,Slash and Detonate Marks,Удар и взрыв меток,Golpear e Detonar Marcas,Cortar y detonar marcas,斩击并引爆标记
+145246693928984576,수리검 던지기 및 순간 이동,Throw Kunai / Blink to Kunai,Бросок куная / миграция,Arremessar Kunai / Piscar para Kunai,Lanzar Kunai / Teletransportarse al Kunai,投掷手里剑 / 瞬移到手里剑
+145318893692379136,수호병 아키,Guardian Aki,Страж Аки,Guardião Aki,Guardián Aki,守卫秋
+145318898427748352,이즈나,Izuna,Идзуна,Izuna,Izuna,伊兹娜
+145318901577670656,카나에,Kanae,Канаэ,Kanae,Kanae,卡娜埃
+145318909865615360,유키,Yuki,Юки,Yuki,Yuki,雪
+145318914110251008,병사,Soldier,Солдат,Soldado,Soldado,士兵
+145318918094839808,어린 시녀,Young Handmaid,Юная служанка,Jovem Criada,Joven doncella,年轻侍女
+145345078933577728,천신,The Dragon Lord,Небесный Владыка,O Senhor Dragão,El Señor Dragón,天神
+145604606770012160,수집하기,Take,Взять,Pegar,Tomar,拾取
+145669050812284928,공주의 방,Princess Kanae's Quarters,Покои принцессы Канаэ,Aposentos da Princesa Kanae,Aposentos de la princesa Kanae,卡娜埃公主的房间
+145947708634423296,열쇠 사용하기,Use Key,Использовать ключ,Usar Chave,Usar llave,使用钥匙
+145962424022851584,살펴보기,Examine,Осмотреть,Examinar,Examinar,检查
+150706728402370560,세계 유일신의 신전,Temple of the World's One True God,Храм Единого Бога Мира,Templo do Único Deus Verdadeiro do Mundo,Templo del Único Dios Verdadero del Mundo,世界唯一真神之神殿
+150707171752886272,화륜성 중층부 · 복사꽃 품종 보존 및 육성시설,"The Crimson Gardens, Middle Floor · Blossom Preservation and Cultivation Facilities","Багровые Сады, средний ярус · Сохранение и выращивание сортов","Os Jardins Carmesim, Andar Intermediário · Instalações de Preservação e Cultivo de Flores","Los Jardines Carmesí, Piso Medio · Instalaciones de Conservación y Cultivo de Flores",红轮城中层 · 红花品种保存与培育设施
+150707309011484672,화륜성 중층부  · 붉은 복사꽃의 산업용 원료 생산시설,"The Crimson Gardens, Middle Floor · Crimson Blossom Refinery","Багровые Сады, средний ярус · Производство промышленного сырья","Os Jardins Carmesim, Andar Intermediário · Refinaria de Flores Carmesim","Los Jardines Carmesí, Piso Medio · Refinería de Flores Carmesí",红轮城中层 · 红花工业原料生产设施
+150707596933677056,화륜성 최상층 · 공주의 옥새가 놓인 곳,"The Crimson Gardens, Top Floor · Where the Princess's Royal Seal rests","Багровые Сады, верхний ярус · Где покоится печать принцессы","Os Jardins Carmesim, Andar Superior · Onde repousa o Selo Real da Princesa","Los Jardines Carmesí, Piso Superior · Donde reposa el Sello Real de la princesa",红轮城顶层 · 公主玉玺所在之处
+150708305997545472,화륜성 외곽  · 북부 경비구역,Crimson Gardens Outskirts · Northern Patrol Zone,Окраины Багровых Садов · Северный патрульный сектор,Arredores dos Jardins Carmesim · Zona de Patrulha Norte,Afueras de los Jardines Carmesí · Zona de Patrulla Norte,红轮城外围 · 北部巡逻区
+150709882967769088,화륜성 상층부 · 카나에 공주의 거처,"The Crimson Gardens, Upper Floor · Princess Kanae’s Residence","Багровые Сады, верхний ярус · Резиденция принцессы Канаэ","Os Jardins Carmesim, Andar Superior · Residência da Princesa Kanae","Los Jardines Carmesí, Piso Superior · Residencia de la princesa Kanae",红轮城上层 · 卡娜埃公主的居所
+150710429074538496,화륜성 성벽 · 주 방어선,Crimson Garden Walls · Main Line of Defense,Стены Багровых Садов · Главная линия обороны,Muralhas dos Jardins Carmesim · Linha Principal de Defesa,Murallas de los Jardines Carmesí · Línea Principal de Defensa,红轮城城墙 · 主要防线
+150713874355535872,화륜성 하층부 · 카나에 공주 직속 연구기관,"The Crimson Gardens, Lower Floor · Princess Kanae’s Private Research Institute","Багровые Сады, нижний ярус · Исследовательский институт Канаэ","Os Jardins Carmesim, Andar Inferior · Instituto de Pesquisa Privado da Princesa Kanae","Los Jardines Carmesí, Piso Inferior · Instituto de Investigación Privado de la princesa Kanae",红轮城下层 · 卡娜埃公主直属研究机构
+150719498329997312,화륜성 최상층 · 카나에 공주의 침전,"The Crimson Gardens, Top Floor · Princess Kanae’s Bedchambers","Багровые Сады, верхний ярус · Спальня принцессы Канаэ","Os Jardins Carmesim, Andar Superior · Câmaras da Princesa Kanae","Los Jardines Carmesí, Piso Superior · Alcobas de la princesa Kanae",红轮城顶层 · 卡娜埃公主的寝殿
+152063138474221568,"이 버전은 알파 버전이며, 이후 업데이트에서 변경될 수 있습니다.",This is an alpha build. Content is subject to change.,Это альфа-версия. Содержимое может измениться.,Esta é uma versão alfa. O conteúdo pode ser alterado.,Esta es una versión alfa. El contenido puede cambiar.,此为Alpha版本，内容可能会在后续更新中变更。

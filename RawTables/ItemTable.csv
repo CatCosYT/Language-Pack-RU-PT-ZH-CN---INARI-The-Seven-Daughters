@@ -1,0 +1,864 @@
+﻿id,korean,english,russian,portuguese,spanish,chinese
+136939618236882944,동력 극대화를 위한 꽃잎 가공 지침 II,샘플 아이템,Инструкция по обработке лепестков для максимальной мощности II,Item de amostra,Objeto de muestra,花瓣加工指令 II
+136939624092131328,"획득 팝업 확인용 샘플 아이템입니다. 
+이름·설명·아이콘은 ItemData 에서 바꿀 수 있습니다.","획득 팝업 확인용 샘플 아이템입니다. 
+이름·설명·아이콘은 ItemData 에서 바꿀 수 있습니다.","Образец предмета для проверки всплывающего окна.
+Имя, описание и иконку можно сменить в ItemData.","Item de amostra para verificar o popup de obtenção.
+Nome, descrição e ícone podem ser alterados em ItemData.","Objeto de muestra para comprobar la ventana de obtención.
+El nombre, la descripción y el ícono se pueden cambiar en ItemData.","用于确认获得弹窗的样本物品。
+名称、说明、图标可在 ItemData 中修改。"
+136957895600234496,← 이쁨,← 이쁨,← мило,← fofo,← Qué lindo,← 可爱
+136958007877558272,일하기 싫다.,일하기 싫다.,Не хочу работать.,Não quero trabalhar.,No quiero trabajar.,不想工作。
+136967074444468224,연구 일지,연구 일지,Исследовательский дневник,Diário de Pesquisa,Diario de investigación,研究日志
+136967079750262784,9월 28일,9월 28일,28 сентября,28 de setembro,28 de septiembre,9月28日
+136968366294294528,관찰 기록,관찰 기록,Запись наблюдений,Registro de observação,Registro de observación,观察记录
+136968366294294529,10월 3일 · 흐림,10월 3일 · 흐림,3 октября · Пасмурно,3 de outubro · Nublado,3 de octubre · Nublado,10月3日 · 阴
+136968366294294530,"밤마다 북쪽 사당 쪽에서 같은 소리가 난다. 가까이 가면 멎고, 물러나면 다시 시작된다.
+
+세 번째 밤에는 일부러 발소리를 크게 냈다. 소리는 내 쪽을 향해 조금 다가왔다.","밤마다 북쪽 사당 쪽에서 같은 소리가 난다. 가까이 가면 멎고, 물러나면 다시 시작된다.
+
+세 번째 밤에는 일부러 발소리를 크게 냈다. 소리는 내 쪽을 향해 조금 다가왔다.","Каждую ночь с северной стороны святилища доносится один и тот же звук. Подходишь — стихает, отходишь — снова начинается.
+
+На третью ночь я нарочно громко шагнул. Звук чуть приблизился ко мне.","Toda noite, o mesmo som vem do lado do santuário ao norte. Quando me aproximo, para; quando me afasto, recomeça.
+
+Na terceira noite, dei um passo bem alto de propósito. O som se aproximou um pouco de mim.","Todas las noches se oye el mismo sonido desde el santuario del norte. Si me acerco, se detiene; si me alejo, vuelve a empezar.
+
+La tercera noche pisé fuerte a propósito. El sonido se acercó un poco hacia mí.","每晚从北侧神社传来同样的声音。靠近就停止，离开又开始。
+
+第三晚我故意放大脚步声。声音朝我这边靠近了一点。"
+136968366294294531,마지막 장,마지막 장,Последняя страница,Última página,Última página,最后一页
+136968366294294532,날짜 없음,날짜 없음,Без даты,Sem data,Sin fecha,无日期
+136968366294294533,"나머지는 위쪽 공방에 두었다. 이 일지를 찾은 사람이 있다면, 꽃잎은 절대 한곳에 모아 두지 말 것.","나머지는 위쪽 공방에 두었다. 이 일지를 찾은 사람이 있다면, 꽃잎은 절대 한곳에 모아 두지 말 것.",Остальное оставил в верхней мастерской. Если кто-то найдёт этот дневник — никогда не собирайте лепестки в одном месте.,"O resto deixei na oficina de cima. Se alguém encontrar este diário, nunca junte as pétalas num só lugar.",Dejé el resto en el taller de arriba. Si alguien encuentra este diario: nunca junten los pétalos en un solo lugar.,其余的放在上层工坊。如果有人找到这本日志，绝对不要把花瓣集中放在一处。
+136968366294294534,K.,K.,K.,K.,K.,K.
+137016626870435841,꽃잎 가공 지침,Achieve Maximum Power Output,Инструкция по обработке лепестков,Obter a Máxima Potência,Cómo lograr el máximo rendimiento,实现最大动力输出
+137016626870435842,"하나, 꽃잎은 진홍·다홍·담홍의 세 등급으로 나눈다.
+둘, 용도별 가공법은 다음과 같다.","Petals are classified into three grades: Burgundy, Scarlet, and Blush. Processing methods will vary according to designated usage:","Во-первых, лепестки делятся на три сорта: багровый, алый и нежно-розовый.
+Во-вторых, способы обработки по назначению таковы.","As pétalas são classificadas em três graus: Borgonha, Escarlate e Rosa. Os métodos de processamento variam conforme o uso designado:","Los pétalos se clasifican en tres grados: Borgoña, Escarlata y Rubor. El método de procesamiento varía según el uso previsto:","花瓣分为三个等级：深红、猩红、淡红。
+按用途不同，加工方法如下："
+137017341588226048,"* ""아침이 가기 전에""는 해석의 여지가 있다는 물음이 접수되었으나, 공주님께서 '아침인가?' 싶다면 아침이 아니라고 답하셨습니다. — 유키","* The phrase “before the morning has passed” has raised questions due to its ambiguous nature. The Princess replies, “If one has to ask whether it is still morning, then it no longer is.” — Yuki
+","* Насчёт фразы «до того, как пройдёт утро» спросили, нет ли двусмысленности. Принцесса ответила: «Если приходится спрашивать, утро ли ещё — значит, уже нет». — Юки","* A frase “antes que a manhã passe” gerou dúvidas por sua natureza ambígua. A Princesa responde: “Se é preciso perguntar se ainda é manhã, então já não é.” — Yuki","* La frase «antes de que termine la mañana» generó dudas por su ambigüedad. La princesa respondió: «Si hay que preguntar si todavía es de mañana, entonces ya no lo es». — Yuki
+",* 「清晨结束前」的表述引发了歧义疑问。公主回答：「如果还得问是不是早晨，那就已经不是了。」——雪
+137019099613970432,"하나, 그늘진 건조장에서 열선으로 말린다. 직사광선에 노출될 경우 색이 바래고 화력이 약 3할 떨어질 수 있다.
+
+둘, 건조장 내부 온도는 반드시 38도에서 42도 사이를 유지한다. 습도와 건조 상태에 따라 출력을 조절하되, 허용 범위를 지키도록 한다.
+
+셋, 꽃을 담은 건조통은 복사나무의 속껍질로 엮어 바람이 잘 통하도록 하고, 특수히 가공된 뿌리향유를 발라 화력 손실을 막는다.
+
+넷, 손으로 쥐었을 때 바스락 소리가 나되 부서지지 않을 때까지만 말린다. 그 소리를 외울 것.","i. Dry petals using heating coils in a shaded drying facility. Exposure to sunlight may cause discoloration and reduce potency by up to 30%.
+ii. The internal temperature of the drying facility must be between 38°C and 42°C. Adjust temperature according to humidity and drying conditions within the permitted range.
+iii. Use the inner bark of Crimson Blossom trees to weave drying baskets so air can circulate adequately. Apply specially processed root oil to prevent loss of potency.
+iv. Dry until the petals rustle when squeezed by hand without crumbling. Commit this rustling sound to memory.","1. Сушите лепестки нагревательными спиралями в тенистом сушильном помещении. На солнце цвет блекнет, сила падает примерно на 30%.
+
+2. Температура внутри — строго от 38°C до 42°C. Регулируйте по влажности, не выходя за пределы.
+
+3. Корзины плетите из внутренней коры багрового дерева, чтобы воздух свободно ходил. Смазывайте специально обработанным корневым маслом, чтобы не терять силу.
+
+4. Сушите, пока при сжатии рукой не послышится шорох, но лепестки ещё не крошатся. Запомните этот звук.","i. Seque as pétalas com bobinas de aquecimento em uma instalação sombreada. Exposição à luz solar pode causar descoloração e reduzir a potência em até 30%.
+ii. A temperatura interna da instalação de secagem deve ficar entre 38°C e 42°C. Ajuste conforme a umidade e as condições de secagem, dentro da faixa permitida.
+iii. Use a casca interna das árvores de Flores Carmesim para trançar cestos de secagem, permitindo boa circulação de ar. Aplique óleo de raiz especialmente processado para evitar perda de potência.
+iv. Seque até que as pétalas façam um ruído de farfalhar ao serem apertadas com a mão, sem se desfazerem. Memorize esse som.","i. Secar los pétalos con resistencias calefactoras en una sala de secado a la sombra. La exposición al sol puede decolorarlos y reducir su potencia hasta en un 30 %.
+ii. La temperatura interna de la sala debe mantenerse entre 38 °C y 42 °C. Ajústala dentro de ese rango según la humedad y las condiciones de secado.
+iii. Teje las canastas de secado con la corteza interna de los árboles de Flor Carmesí para que el aire circule bien. Aplica aceite de raíz especialmente tratado para evitar la pérdida de potencia.
+iv. Seca hasta que los pétalos crujan al apretarlos con la mano sin desmenuzarse. Memoriza ese crujido.","一、在阴凉干燥室用热线烘干。暴露于阳光会导致褪色，火力约下降三成。
+
+二、干燥室内温度必须保持在38℃至42℃之间。根据湿度和干燥状态调节输出，但须遵守允许范围。
+
+三、装花的干燥桶用红花树的内皮编织，便于通风，并涂抹特殊加工的根油以防止火力损失。
+
+四、用手捏时发出沙沙声但不会碎裂时即可。记住这个声音。"
+137019104072515584,* 공주님 지시로 건조장에 음악을 틀어 두고 있습니다. 3회 대조 실험 결과 화력에 유의미한 차이는 없었습니다. 작업자 피로도는 유의미하게 낮아졌습니다. — 유키,"* Per the Princess’ instructions we play music in the drying facility. Three comparative trials showed no difference in power output, though worker morale improved significantly. 
+— Yuki","* По приказу принцессы в сушильне играет музыка. Три сравнительных испытания не показали разницы в мощности, зато усталость работников заметно снизилась. — Юки","* Por ordem da Princesa, tocamos música na instalação de secagem. Três ensaios comparativos não mostraram diferença na potência, mas a moral dos trabalhadores melhorou significativamente.
+— Yuki","* Por indicación de la princesa, ponemos música en la sala de secado. Tres pruebas comparativas no mostraron diferencia en el rendimiento, pero la moral de los trabajadores mejoró notablemente.
+— Yuki",* 按公主指示，干燥室播放音乐。三次对照实验显示火力无显著差异，但工作人员疲劳度显著降低。——雪
+137033367549853696,다홍빛: 지상 도시들의 기차 및 일반 기계,SCARLET: GROUND CITY TRAINS AND GENERAL MACHINERY,АЛЫЙ: ПОЕЗДА НАЗЕМНЫХ ГОРОДОВ И ОБЫЧНЫЕ МАШИНЫ,ESCARLATE: TRENS DAS CIDADES TERRESTRES E MAQUINÁRIO GERAL,ESCARLATA: TRENES DE LA CIUDAD Y MAQUINARIA EN GENERAL,猩红：地面城市的火车及一般机械
+137033370582335488,"건조 후 일정한 굵기로 압착해 덩이로 만든다. 운송 중 부피와 습기를 줄이기 위함이다. 
+기차 화물칸에 싣기 전 기름종이로 두 겹 감싸고, 덩이마다 제조 날짜와 상세 등급을 표기할 것.","Dry and compress into even-sized blocks to reduce volume and moisture during transit. Wrap each block in two layers of oil paper before loading. Label each block with its manufacturing date and specific grade.
+","После сушки прессуйте в блоки одинакового размера, чтобы уменьшить объём и влагу при перевозке.
+Перед погрузкой в вагон оберните каждый блок двумя слоями промасленной бумаги и пометьте датой изготовления и сортом.",Seque e comprima em blocos de tamanho uniforme para reduzir volume e umidade durante o transporte. Envolva cada bloco em duas camadas de papel oleado antes de carregar. Rotule cada bloco com a data de fabricação e o grau específico.,"Secar y comprimir en bloques del mismo tamaño para reducir el volumen y la humedad durante el transporte. Envolver cada bloque en dos capas de papel aceitado antes de cargarlo. Rotular cada bloque con su fecha de fabricación y su grado.
+","干燥后压成均匀大小的块状，以减少运输中的体积和湿度。
+装入火车货厢前用油纸双层包裹，每块标注制造日期和详细等级。"
+137034915742957568,천계 공물용,Offerings for the High Realm,Подношения Небесному Царству,Ofertas para o Reino Celestial,Ofrendas para el Reino Superior,天界贡品用
+137047176146534400,꽃잎 탄환,Bullet Necklace,Ожерелье из пуль,Colar de Projéteis,Collar de balas,子弹项链
+137054474302603272,복사꽃 화약고 관리 수칙,Safety Guidelines,Правила склада багрового пороха,Diretrizes de Segurança,Normas de seguridad,安全指南
+137054474306797569,"1. 충격을 가하면 폭발할 수 있으니 각별히 주의하세요.
+2. 폭약 상자는 의자가 아닙니다. 앉지 마세요.
+3. 뚜껑은 반드시 닫아 주세요.
+
+상자들이 몇 개 모자라다면 뭉치벌레들이 들어가 복도를 돌아다니고 있기 때문입니다. 뒤로 살금살금 다가가 놀라지 않도록 붙잡아 주세요.
+
+— 카나에","1. Handle with <b>extreme care,</b> as any impact may cause an explosion.
+2. Explosive crates are not chairs. <b>Do not sit on them.</b>
+3. Lids must <b>always</b> be securely closed.
+If several crates are missing, <b>bundlebugs </b>may have crawled inside and can be found wandering the corridors. When retrieving these strolling crates, <b>please take care</b> so as not to startle the bugs within.
+
+— Kanae","1. Обращайтесь с <b>крайней осторожностью</b> — любой удар может вызвать взрыв.
+2. Ящики со взрывчаткой — не стулья. <b>Не садитесь на них.</b>
+3. Крышки <b>всегда</b> должны быть плотно закрыты.
+Если не хватает нескольких ящиков, внутри могли завестись <b>комкожуки</b> и бродить по коридорам. Когда будете ловить эти «гуляющие» ящики, <b>не пугайте</b> жуков внутри.
+
+— Канаэ","1. Manuseie com <b>extrema cautela,</b> pois qualquer impacto pode causar uma explosão.
+2. Caixas de explosivos não são cadeiras. <b>Não se sente nelas.</b>
+3. As tampas devem <b>sempre</b> permanecer bem fechadas.
+Se faltarem várias caixas, <b>bundlebugs</b> podem ter entrado nelas e estar vagando pelos corredores. Ao recuperar essas caixas “passeantes”, <b>tenha cuidado</b> para não assustar os insetos dentro.
+
+— Kanae","1. Manipular con <b>sumo cuidado</b>, ya que cualquier golpe puede provocar una explosión.
+2. Las cajas de explosivos no son sillas. <b>No te sientes en ellas.</b>
+3. Las tapas deben estar <b>siempre</b> bien cerradas.
+Si faltan varias cajas, es posible que los <b>bichobultos</b> se hayan metido dentro y anden paseando por los pasillos. Al recuperar estas cajas ambulantes, <b>ten cuidado</b> de no asustar a los bichos que llevan dentro.
+
+— Kanae","1. 请格外小心，任何冲击都可能引起爆炸。
+2. 炸药箱不是椅子。不要坐上去。
+3. 盖子必须始终关紧。
+
+如果缺少几个箱子，是因为团团虫钻进去在走廊里游荡。回收这些「散步」的箱子时，请小心不要吓到里面的虫子。
+
+——卡娜埃"
+137057910058336261,이카네에게,"Ikane,","Икане,","Ikane,",Ikane:,伊卡内，
+137057910058336262,"기술자를 보내 압착기를 고쳐 준 것은 고마워. 답례로 저번에 부탁했던 것을 보내 두었어. 대체 무얼 하길래 그리 많은 꽃잎이 필요하단 거야? 캐묻진 않겠지만... 그래도 궁금해지는 건 어쩔 수가 없네. 약속대로 천계에 올리는 장부엔 적지 않았어.
+
+아버지는 분명 속을 알 수 없는 분이지만, 그래도 그리 무모하신 분은 아니야. 네가 무얼 걱정하는지 나도 아주 모르는 건 아니지만, 과한 걱정으로 건강을 해치지는 않았으면 하는 나의 마음도 알아줘.
+
+참, 요즈음엔 무얼 하고 지내냐고 물었었지. 며칠 전에는 온실에서 기르던 복사나무 묘목들을 화원으로 옮겨심었어. 올봄에 양액 배합을 새로 바꿔 보았는데, 뿌리 내림이 예년보다 열흘은 빨랐지 뭐야. 
+
+바라보고 있으면 너무도 파릇거리는 게, 세 마디까지는 말도 할 수 있을 것만 같았어.","Thank you for sending a technician to repair our press. In return, I’ve sent you the items you requested last time. Whatever do you need so many petals for? I won't pry further, though I’ll admit, I am curious. I haven’t mentioned it in the ledgers submitted to the High Realm, per our agreement.
+Father is an enigma, I admit, but even He would not be so reckless. I understand what concerns you, but I would hate for you to worry yourself sick.
+
+Oh, you wanted to know what I’ve been up to lately. Recently I moved the conservatory saplings to the gardens. I’ve been experimenting with a new nutrient formula this spring, and what do you know? They’ve taken root ten days faster than ever before.
+They were a treat to behold, so delicate and fresh. I almost expected them to start uttering words.
+
+","Спасибо, что прислала техника починить пресс. В ответ отправила то, о чём ты просила в прошлый раз. Зачем тебе столько лепестков? Расспрашивать не буду, но любопытство остаётся. В отчётах для Небесного Царства, как договаривались, ничего не писала.
+
+Отец и правда загадка, но даже Он не настолько безрассуден. Я понимаю твои опасения, только не губи здоровье лишними тревогами.
+
+Ах да, ты спрашивала, чем я занята. Недавно перенесла саженцы из оранжереи в сад. Весной попробовала новую смесь питательных веществ — и что бы ты думала? Корни пошли на десять дней раньше обычного.
+
+Глядишь на них — такие свежие и нежные, будто вот-вот заговорят.","Obrigada por enviar um técnico para consertar nossa prensa. Em troca, enviei os itens que você pediu da última vez. Para que você precisa de tantas pétalas? Não vou insistir, embora confesse que fiquei curiosa. Não mencionei nada nos registros enviados ao Reino Celestial, conforme combinamos.
+
+O Pai é um enigma, admito, mas nem Ele seria tão imprudente. Entendo o que te preocupa, mas odiaria que você adoecesse de tanto se preocupar.
+
+Ah, você queria saber no que andei ocupada. Recentemente transferi as mudas do conservatório para os jardins. Experimentei uma nova fórmula de nutrientes nesta primavera, e adivinha? Enraizaram dez dias mais rápido do que nunca.
+Eram um espetáculo, tão delicadas e frescas. Quase esperava que começassem a falar.","Gracias por enviar a un técnico a reparar nuestra prensa. A cambio, te mandé lo que me pediste la última vez. ¿Para qué necesitas tantos pétalos? No voy a insistir, aunque confieso que me da curiosidad. No lo anoté en los registros que entregamos al Reino Superior, como acordamos.
+Padre es un enigma, lo admito, pero ni Él sería tan imprudente. Entiendo lo que te preocupa, pero no quisiera que te desveles de tanta angustia.
+
+Ah, querías saber en qué he andado últimamente. Hace poco trasladé los retoños del conservatorio a los jardines. Este año probé una nueva fórmula de nutrientes y, ¿puedes creerlo?, echaron raíces diez días antes que nunca.
+Era un placer verlos, tan delicados y frescos. Casi esperaba que se pusieran a hablar.
+
+","感谢你派技术员来修理我们的压机。作为回礼，我送去了你上次要的东西。你到底需要那么多花瓣做什么？我不会追问，但确实好奇。按约定，提交给天界的账本里没有记载。
+
+父亲确实是个难以捉摸的人，但即便是他也不会如此鲁莽。我理解你的担忧，只是希望你不要因过度担心而损害健康。
+
+对了，你问我最近在做什么。前几天把温室里的红花树苗移到了花园。今年春天试了新的营养配方，结果根发得比往年早了十天。
+
+看着它们那么青翠，简直像能说出三句话似的。"
+137063548582838272,"
+제 몸보다도 큰 책임감을 짊어지며 끙끙대는 아키에게는?
+
+이 도시에서 내가 미처 돌보지 못하는 구석들은 생겨나기 마련일 테고, 어떤 꽃들은 끝내 충분한 햇볕과 양분을 얻지 못한 채 시들고야 말 텐데...
+
+지키려면 곁에 있어야 하고, 자라게 하려면 한 걸음 물러서야 하는 야속한 이치라니.
+
+이카네, 나의, 우리의 평생을 다 쓴대도 헤아릴 수 있을까? 생명이란 것을... 그 연약함과, 그 안에 깃든 아득한 강인함을?
+
+너는 우리 자매들 중 그 누구보다도 똑똑하니까... 
+이 난제에 대한 답도 알고 있을 것만 같았어. 어쩌면 내가 늘 부러워했던 그 냉철함으로, 모두를 지키는 건 불가능에 가깝다 이야기하려나?
+
+모쪼록 이카네, 다음에 만날 때까지 몸 성히 지내. 
+무슨 일이 생기면 연락할게.","There will always be corners of this city that I cannot tend to, and without enough sunlight or nourishment some blossoms will wither away...
+
+How ironic. To protect something, we must stay by its side. But to help it grow, we must take a step back.
+Ikane. Even if I, no, we were to spend our entire lives in thought…could we ever truly comprehend it? Life?
+Fragile, yet unfathomably strong…
+
+You were always the smartest of us, so I feel as if you’ll have an answer to my dilemma. Would your cool logic (a quality I’ve always envied) tell me it's simply impossible to protect everyone?
+
+Well. I will be in touch if anything of note occurs. Until we meet again, take care.","На Аки, который кряхтит под ношей ответственности больше собственного тела?
+
+В этом городе всегда будут уголки, до которых я не дотяну, и какие-то цветы так и не получат достаточно солнца и пищи…
+
+Чтобы защитить — нужно быть рядом. Чтобы дать вырасти — нужно отойти на шаг. Жестокая логика.
+
+Икане, хватит ли нам всей жизни, чтобы постичь это? Жизнь… её хрупкость и заключённую в ней безмерную силу?
+
+Ты умнее всех нас сестёр… мне казалось, у тебя есть ответ. Может, твоя холодная логика, которой я всегда завидовала, скажет, что защитить всех просто невозможно?
+
+Береги себя до следующей встречи. Если случится что-то важное — напишу.","Sempre haverá cantos desta cidade que não consigo cuidar, e sem sol ou nutrientes suficientes algumas flores acabarão murchando...
+
+Que ironia. Para proteger algo, precisamos ficar ao seu lado. Mas para ajudá-lo a crescer, precisamos dar um passo atrás.
+Ikane. Mesmo que eu, não, nós passássemos a vida inteira pensando… será que algum dia compreenderíamos de verdade? A vida?
+Frágil, e ainda assim inconcebivelmente forte…
+
+Você sempre foi a mais inteligente de nós, então sinto que terá uma resposta para meu dilema. Sua lógica fria (uma qualidade que sempre invejei) me diria que é simplesmente impossível proteger a todos?
+
+Bem. Entrarei em contato se algo importante ocorrer. Até nos encontrarmos de novo, cuide-se.","Siempre habrá rincones de esta ciudad que no pueda atender y, sin suficiente luz ni alimento, algunas flores se marchitarán...
+
+Qué ironía. Para proteger algo hay que estar a su lado. Pero para ayudarlo a crecer hay que dar un paso atrás.
+Ikane. Aunque yo, no, aunque nosotras pasáramos la vida entera pensándolo... ¿llegaríamos a comprenderla de verdad? ¿La vida?
+Frágil, y a la vez increíblemente fuerte...
+
+Siempre fuiste la más lista de nosotras, así que siento que tendrás una respuesta a mi dilema. ¿Tu fría lógica (una cualidad que siempre te envidié) me dirá que simplemente es imposible proteger a todos?
+
+Bueno. Te escribiré si ocurre algo importante. Hasta que nos veamos, cuídate.","对背负着比自己身体还大的责任感、苦苦支撑的秋呢？
+
+这座城市总有我照顾不到的角落，有些花最终得不到足够的阳光和养分而枯萎……
+
+要守护就必须陪伴在侧，要让它成长就必须退后一步。这残酷的道理。
+
+伊卡内，即使耗尽我、不，我们的一生，真的能理解吗？生命……它的脆弱，以及其中蕴含的无尽的坚韧？
+
+你是我们姐妹中最聪明的……我觉得你一定有答案。或许你那我一直羡慕的冷静逻辑会告诉我，保护所有人几乎是不可能的？
+
+无论如何，伊卡内，下次见面之前请保重。
+有事我会联系你。"
+137063553859272704,카나에로부터,"Yours, Kanae",Твоя Канаэ,"Sua, Kanae","Tuya, Kanae",你的，卡娜埃
+137067999670517760,"그런데 막상 바깥에 내놓고 나니 걱정이 끝이 없더라고. 증기관 온기에만 익숙하던 아이들이 이 땅의 돌풍을 견딜 수 있을지... 지지대를 더 세워야 할지, 당분간이라도 유리 덮개라도 씌워 둬야 할지...
+
+한참을 노심초사하다 문득, 나무가 쓰러지지 않도록 지키는 것과 나무가 자라도록 돕는 것은 아주 다른 일이라고, 언제인가, 누군가에게서 들었던 것 같은 한마디를 떠올렸어.
+
+<i>쓰러지지 않도록 지키는 것. 자라도록 돕는 것... </i>
+
+온실에서 너무 곱게만 자란 묘목들은 키가 웃자랐지만 속이 무르지. 바깥에서 자라난다면 속은 단단하겠지만, 그리 단단해질 수 있기까지 살아남는 아이들은 몇 되지 않고 말야.
+
+생각해 보면 이리도 아리송한 것들투성이야. 무리와 어울리지 못하는 뭉치벌레 쿄로를 언제까지 나의 방에 두어도 되는 걸까?  언제 제 또래에 비해 소심하고 조용할 유키에게는 어떤 이야기를 해 주어야 할까? ","But after moving them outdoors, I found myself in a state of constant worry. These little ones are only familiar with the warmth of the steam pipes. Can they withstand the fierce winds of this land? I mulled over adding more supports, or putting a glass dome over them for the time being...
+
+After a long period of fretting, a saying suddenly came to mind: that keeping a tree safe and helping it grow are two very different things.
+
+<b>Keeping something safe... Helping it grow...</b>
+
+What a dilemma. How long should I let Kyoro, the bundlebug who doesn't get along with the others, stay in my room? What words do I have for Yuki, so timid and quiet compared to her peers? And what of Aki, who struggles under the weight of responsibilities greater than himself?
+","А как вынесла их наружу — тревога не отпускает. Привыкли только к теплу паровых труб — выдержат ли жестокий ветер этой земли? Ставить ли ещё опоры, накрыть ли пока стеклянным куполом…
+
+Долго мучилась и вдруг вспомнила чьи-то слова: уберечь дерево от падения и помочь ему вырасти — совсем разные дела.
+
+<i>Уберечь от падения. Помочь вырасти…</i>
+
+В оранжерее изнеженные саженцы вытягиваются, но внутри слабые. Снаружи станут крепче, да только доживут немногие.
+
+Сколько ещё держать в комнате Кёро, комкожука, который не ладит с остальными? Что сказать Юки, такой тихой рядом со сверстниками? А Аки, который гнётся под грузом, большим, чем он сам?","Mas depois de levá-las para o lado de fora, me vi em constante preocupação. Esses pequeninos só conhecem o calor dos canos de vapor. Será que aguentam os ventos ferozes desta terra? Fiquei pensando em colocar mais suportes, ou cobri-las com uma cúpula de vidro por enquanto...
+
+Depois de muito afligir-me, lembrei de um ditado: proteger uma árvore de cair e ajudá-la a crescer são coisas bem diferentes.
+
+<b>Proteger algo... Ajudá-lo a crescer...</b>
+
+Que dilema. Por quanto tempo devo deixar Kyoro, o bundlebug que não se dá com os outros, no meu quarto? Que palavras tenho para Yuki, tão tímida e quieta em comparação com os da mesma idade? E quanto a Aki, que se esforça sob o peso de responsabilidades maiores do que ele?","Pero después de sacarlos al aire libre, no he dejado de preocuparme. Estos pequeños solo conocen el calor de las tuberías de vapor. ¿Resistirán los vientos fieros de estas tierras? Pensé en añadir más soportes o en cubrirlos con una cúpula de vidrio por ahora...
+
+Tras mucho darle vueltas, me vino a la mente un dicho: mantener a salvo un árbol y ayudarlo a crecer son dos cosas muy distintas.
+
+<b>Mantener a salvo... Ayudar a crecer...</b>
+
+Qué dilema. ¿Cuánto tiempo más debo dejar a Kyoro, el bichobulto que no se lleva bien con los demás, en mi habitación? ¿Qué palabras tengo para Yuki, tan tímida y callada comparada con sus compañeras? ¿Y qué hay de Aki, que se esfuerza bajo el peso de responsabilidades mayores que él?
+","可真把它们放到外面后，担心就没完没了。只习惯蒸汽管温暖的孩子们，能承受这片土地的狂风吗……要不要再加支撑，或者暂时盖个玻璃罩……
+
+忧心忡忡了很久，突然想起不知何时听谁说过的一句话：保护树木不倒，和帮助树木成长，是两件截然不同的事。
+
+<i>保护不倒……帮助成长……</i>
+
+温室里养得太娇嫩的树苗，长得高但内心软弱。在外面成长的话内心会坚硬，但能活到那么坚硬的孩子寥寥无几。
+
+想想真是充满谜题。与同伴不合群的团团虫京吕，该在我房间待到什么时候？对总是比同龄人更内向安静的雪，该说些什么？"
+137403253849579520,바로 먹어져야 함,날카로운 강철 조각,Острый осколок стали,Fragmento afiado de aço,Fragmento de acero afilado,锋利的钢片
+137403253866356736,히든 재화입니다,"부서진 수리검에서 떨어져 나온 강철 조각.
+날이 아직 살아 있어 새 수리검을 벼리는 재료로 쓸 수 있다.","Осколок с разбитого сюрикена.
+Лезвие ещё острое — годится как материал для нового.","Fragmento de aço que se soltou de um shuriken quebrado.
+A lâmina ainda está afiada — serve como material para forjar um novo shuriken.","Un trozo de acero desprendido de un shuriken roto.
+El filo aún sirve, así que se puede usar como material para forjar uno nuevo.","从破碎的手里剑上掉落的钢片。
+刃口仍锋利，可用作锻造新手里剑的材料。"
+138512247687168000,- 가공 -,- Processing -,- Обработка -,- Processamento -,- Procesamiento -,- 加工 -
+138512901776293888,"무겁고 빛깔이 고운 것을 고른다. 건조하지 않은 생꽃잎을 자개함에 포개어 담고, 아침이 가기 전에 봉할 것.","Select heavy, richly colored blossoms. Layer fresh petals in a mother-of-pearl box and seal before the morning has passed.","Отбирайте тяжёлые, насыщенные цветом цветки. Свежие лепестки укладывайте в шкатулку из перламутра и запечатывайте, пока не прошло утро.",Selecione flores pesadas e de cor rica. Disponha pétalas frescas em uma caixa de madrepérola e sele antes que a manhã passe.,Elige flores pesadas y de color intenso. Coloca los pétalos frescos en capas dentro de una caja de nácar y séllala antes de que termine la mañana.,挑选沉重、色彩浓郁的花。将新鲜花瓣层层叠放在螺钿盒中，并在清晨结束前密封。
+138512905580527616,"공물로 고르고 남은 진홍 꽃잎은 건조 후 잎맥이 남도록 굵게 부순다. 꽃잎 운송 및 가공기·수자원 탱크 등 상시 가동 기관에 우선 배정하고, 잔여분은 청동성의 제조 공장으로 당일 직송한다.","Dry the remaining petals then crush coarsely to leave the veins intact. Machinery operating 24/7 (petal transport, processing equipment, and water tanks) must be given priority.","Оставшиеся лепестки высушите и крупно измельчите, сохранив жилки. В приоритете — круглосуточные механизмы (транспорт лепестков, оборудование, цистерны). Остаток в тот же день отправляйте на заводы Бронзовой Цитадели.","Seque as pétalas restantes e depois esmague grosseiramente, deixando as nervuras intactas. Maquinário em operação 24h (transporte de pétalas, equipamentos de processamento e tanques de água) tem prioridade. O restante deve ser enviado no mesmo dia às fábricas da Cidadela de Bronze.","Seca los pétalos restantes y tritúralos de forma gruesa, sin romper las nervaduras. Se debe dar prioridad a la maquinaria que opera las 24 horas (transporte de pétalos, equipos de procesamiento y tanques de agua).","将剩余的花瓣干燥后粗粗碾碎，保留叶脉。
+需优先保障全天候运转的设备（花瓣运输、加工设备及水箱）。"
+138515573879291904,"아주 고운 가루로 빻는다. 생산량의 3할은 화약 제조용으로, 7할은 기계병 연료용으로 배정한다.","Grind into a fine powder. Allocate 30% to gunpowder 
+and 70% to automaton fuel.","Смелите в тончайший порошок. 30% — на порох, 70% — на топливо автоматонов.","Moa até virar um pó fino. Destine 30% à pólvora
+e 70% ao combustível de autômatos.","Moler hasta obtener un polvo fino. Destinar un 30 % a pólvora 
+y un 70 % a combustible para autómatas.",磨成极细粉末。产量的三成用于火药，七成用于机械兵燃料。
+138600121799491584,종이 한 장,Sheet of Paper,Лист бумаги,Folha de Papel,Hoja de papel,一张纸
+138600126299979776,"조금 거친 촉감의 종이 한 장. 두 명의 인간과 
+그들의 어깨를 짚은 공주의 모습이 선명하게 정지되어 있다.","A sheet of paper rough to the touch. Two humans smile awkwardly, 
+with the princess resting one hand on each of their shoulders.","Бумага с шершавой поверхностью. На ней двое людей и принцесса, положившая руки им на плечи.","Uma folha de papel de textura áspera. Dois humanos sorriem constrangidos,
+com a princesa apoiando uma mão no ombro de cada um.","Una hoja de papel áspera al tacto. Dos personas sonríen con timidez, 
+y la princesa les apoya una mano en el hombro a cada una.",一张触感略显粗糙的纸。两个人类笑容略显尴尬，公主的手分别搭在他们的肩上。
+138880130829246464,"복사꽃잎을 동력으로 하는 조총 탄환에 목걸이 줄을 꿴 것.
+탄피에는 병사의 이름과 '무사히'라는 글씨가 새겨져 있다.","A bullet powered by Crimson Blossoms, strung on a cord.
+The casing is engraved with a soldier's name and the words ""Be safe.""
+
+","Пуля на шнурке, заряженная силой багровых цветов.
+На гильзе выгравированы имя солдата и слова «Будь цел».","Um projétil alimentado por Flores Carmesim, enfiado em um cordão.
+O estojo está gravado com o nome de um soldado e as palavras “Fique em segurança.”","Una bala impulsada por Flores Carmesí, ensartada en un cordón.
+En el casquillo está grabado el nombre de un soldado y las palabras «Cuídate».
+
+","以红花为动力的火枪子弹，串在绳子上。
+弹壳上刻着士兵的名字和「平安」二字。"
+141687953044750336,바로 먹어져야 함,날카로운 강철 조각,Острый осколок стали,Fragmento afiado de aço,Fragmento de acero afilado,锋利的钢片
+141687953132830720,히든 재화입니다,"부서진 수리검에서 떨어져 나온 강철 조각.
+날이 아직 살아 있어 새 수리검을 벼리는 재료로 쓸 수 있다.","Осколок с разбитого сюрикена.
+Лезвие ещё острое — годится как материал для нового.","Fragmento de aço que se soltou de um shuriken quebrado.
+A lâmina ainda está afiada — serve como material para forjar um novo shuriken.","Un trozo de acero desprendido de un shuriken roto.
+El filo aún sirve, así que se puede usar como material para forjar uno nuevo.","从破碎的手里剑上掉落的钢片。
+刃口仍锋利，可用作锻造新手里剑的材料。"
+141692391436271616,바로 먹어져야 함,날카로운 강철 조각,Острый осколок стали,Fragmento afiado de aço,Fragmento de acero afilado,锋利的钢片
+141692391511769088,히든 재화입니다,"부서진 수리검에서 떨어져 나온 강철 조각.
+날이 아직 살아 있어 새 수리검을 벼리는 재료로 쓸 수 있다.","Осколок с разбитого сюрикена.
+Лезвие ещё острое — годится как материал для нового.","Fragmento de aço que se soltou de um shuriken quebrado.
+A lâmina ainda está afiada — serve como material para forjar um novo shuriken.","Un trozo de acero desprendido de un shuriken roto.
+El filo aún sirve, así que se puede usar como material para forjar uno nuevo.","从破碎的手里剑上掉落的钢片。
+刃口仍锋利，可用作锻造新手里剑的材料。"
+143556432773505024,아이템 이름,아이템 이름,Название предмета,Nome do Item,Nombre del objeto,物品名称
+143556432773505025,아이템 설명,아이템 설명,Описание предмета,Descrição do Item,Descripción del objeto,物品说明
+143557981176324096,연구 일지,연구 일지,Исследовательский дневник,Diário de Pesquisa,Diario de investigación,研究日志
+143557981176324097,,,,,,
+143557981176324098,이름,이름,Имя,Nome,Nombre,名称
+143557981176324099,,,,,,
+143557981176324100,설명,설명,Описание,Descrição,Descripción,说明
+143557981671251970,연구 일지,Research Journal,Исследовательский дневник,Diário de Pesquisa,Diario de investigación,研究日志
+143578285688700928,"꽃잎을 훔치려 성벽을 넘고 온실까지 숨어들던 
+배짱 좋은 꼬마가 벌써 어엿한 수호병이 됐네.
+
+군단장 우보 씨는 네가 언젠가 사고를 칠 거라 
+굳게 믿고 있지만, 나는 그 반대에 내 손가락을 걸었던 걸 
+단 한 번도 후회한 적 없어. 
+
+앞으로도 나의 성벽을 잘 부탁한다!
+
+수호병 임명을 축하하며, 카나에","Just yesterday you were a bold little thing sneaking over the garden wall and into the greenhouse to steal petals. And now look at you, one of our newest Guardians.
+Commander Ubo may be firmly convinced that you'll cause us trouble someday, but I've never regretted taking a bet on you. 
+I trust you will take good care of my walls!
+
+Congratulations on your appointment as a Guardian!
+— Kanae
+","Ещё вчера ты был дерзким мальчишкой, что перелезал через стену сада и крался в оранжерею за лепестками. А теперь — один из наших новых Стражей.
+
+Командир Убо твёрдо уверен, что ты рано или поздно устроишь нам неприятности, но я ни разу не пожалела, что поставила на тебя.
+По-прежнему доверяю тебе свои стены!
+
+С назначением Стражем!
+— Канаэ",Ainda ontem você era uma ousadinha invadindo o jardim. Agora olhe para você...,"Ayer mismo eras un pequeño atrevido que se colaba por el muro del jardín hasta el invernadero para robar pétalos. Y ahora mírate: uno de nuestros Guardianes más recientes.
+El comandante Ubo está convencido de que algún día nos darás problemas, pero jamás me arrepentí de apostar por ti. 
+¡Confío en que cuidarás bien de mis murallas!
+
+¡Felicidades por tu nombramiento como Guardián!
+— Kanae
+","就在昨天，你还是个大胆爬过花园墙、溜进温室偷花瓣的小家伙。而现在，你已经是我们最新的守卫了。
+军团长乌博坚信你迟早会给我们惹麻烦，但我从未后悔在你身上下注。
+我相信你会好好守护我的城墙！
+
+恭喜你被任命为守卫！
+——卡娜埃"
+143589565090709504,진홍빛,BURGUNDY:,Багровый,BORGONHA:,BORGOÑA:,深红：
+143590031262433280,고출력 기관용,HIGH-OUTPUT MACHINERY,Для высокомощных механизмов,MAQUINÁRIO DE ALTA POTÊNCIA,MAQUINARIA DE ALTO RENDIMIENTO,高输出机械
+143606588210405376,연구 일지,연구 일지,Исследовательский дневник,Diário de Pesquisa,Diario de investigación,研究日志
+143606588256542720,9월 28일,9월 28일,28 сентября,28 de setembro,28 de septiembre,9月28日
+143606588256542721,동력 극대화를 위한 꽃잎 가공 지침 II,샘플 아이템,Инструкция по обработке лепестков для максимальной мощности II,Item de amostra,Objeto de muestra,样本物品
+143606588256542722,"획득 팝업 확인용 샘플 아이템입니다. 
+이름·설명·아이콘은 ItemData 에서 바꿀 수 있습니다.","획득 팝업 확인용 샘플 아이템입니다. 
+이름·설명·아이콘은 ItemData 에서 바꿀 수 있습니다.","Образец предмета для проверки всплывающего окна.
+Имя, описание и иконку можно сменить в ItemData.","Item de amostra para verificar o popup de obtenção.
+Nome, descrição e ícone podem ser alterados em ItemData.","Objeto de muestra para comprobar la ventana de obtención.
+El nombre, la descripción y el ícono se pueden cambiar en ItemData.",样本物品
+143606588256542723,← 이쁨,← 이쁨,← мило,← fofo,← Qué lindo,← 可爱
+143606588256542724,연구 일지,Research Journal,Исследовательский дневник,Diário de Pesquisa,Diario de investigación,研究日志
+143606588256542725,관찰 기록,관찰 기록,Запись наблюдений,Registro de observação,Registro de observación,观察记录
+143606588256542726,10월 3일 · 흐림,10월 3일 · 흐림,3 октября · Пасмурно,3 de outubro · Nublado,3 de octubre · Nublado,10月3日 · 阴
+143606588256542727,"밤마다 북쪽 사당 쪽에서 같은 소리가 난다. 가까이 가면 멎고, 물러나면 다시 시작된다.
+
+세 번째 밤에는 일부러 발소리를 크게 냈다. 소리는 내 쪽을 향해 조금 다가왔다.","밤마다 북쪽 사당 쪽에서 같은 소리가 난다. 가까이 가면 멎고, 물러나면 다시 시작된다.
+
+세 번째 밤에는 일부러 발소리를 크게 냈다. 소리는 내 쪽을 향해 조금 다가왔다.","Каждую ночь с северной стороны святилища доносится один и тот же звук. Подходишь — стихает, отходишь — снова начинается.
+
+На третью ночь я нарочно громко шагнул. Звук чуть приблизился ко мне.","Toda noite, o mesmo som vem do lado do santuário ao norte. Quando me aproximo, para; quando me afasto, recomeça.
+
+Na terceira noite, dei um passo bem alto de propósito. O som se aproximou um pouco de mim.","Todas las noches se oye el mismo sonido desde el santuario del norte. Si me acerco, se detiene; si me alejo, vuelve a empezar.
+
+La tercera noche pisé fuerte a propósito. El sonido se acercó un poco hacia mí.","每晚从北侧神社传来同样的声音。靠近就停止，离开又开始。
+
+第三晚我故意放大脚步声。声音朝我这边靠近了一点。"
+143606588256542728,일하기 싫다.,일하기 싫다.,Не хочу работать.,Não quero trabalhar.,No quiero trabajar.,不想工作。
+143606588256542729,연구 일지,Research Journal,Исследовательский дневник,Diário de Pesquisa,Diario de investigación,研究日志
+143606588256542730,마지막 장,마지막 장,Последняя страница,Última página,Última página,最后一页
+143606588256542731,날짜 없음,날짜 없음,Без даты,Sem data,Sin fecha,无日期
+143606588256542732,"나머지는 위쪽 공방에 두었다. 이 일지를 찾은 사람이 있다면, 꽃잎은 절대 한곳에 모아 두지 말 것.","나머지는 위쪽 공방에 두었다. 이 일지를 찾은 사람이 있다면, 꽃잎은 절대 한곳에 모아 두지 말 것.",Остальное оставил в верхней мастерской. Если кто-то найдёт этот дневник — никогда не собирайте лепестки в одном месте.,"O resto deixei na oficina de cima. Se alguém encontrar este diário, nunca junte as pétalas num só lugar.",Dejé el resto en el taller de arriba. Si alguien encuentra este diario: nunca junten los pétalos en un solo lugar.,其余的放在上层工坊。如果有人找到这本日志，绝对不要把花瓣集中放在一处。
+143606588256542733,K.,K.,K.,K.,K.,K.
+143606588256542734,연구 일지,Research Journal,Исследовательский дневник,Diário de Pesquisa,Diario de investigación,研究日志
+144216325926895616,복사꽃 화약고 관리 수칙,Crimson Blossom Explosives,Правила склада багрового пороха,Explosivos de Flores Carmesim,Explosivos de Flor Carmesí,红花炸药
+144219488817987584,화륜성,The Crimson Gardens,Багровые Сады,Os Jardins Carmesim,Los Jardines Carmesí,红轮城
+144220465017077760,동력 극대화를 위한,A Guide on Petal Processing to,Инструкция по обработке лепестков для максимальной мощности,Um Guia de Processamento de Pétalas para,Guía para el procesamiento de pétalos,花瓣加工指南
+144221126827917312,"작성: 카나에
+공동 작성: 유키, 츠무기 및 가공법 연구실 일동","AUTHOR: Kanae
+CO-AUTHORS: Yuki, Tsumugi, and the Lab","Автор: Канаэ
+Соавторы: Юки, Цумуги и сотрудники лаборатории методов обработки","AUTORA: Kanae
+COAUTORES: Yuki, Tsumugi e o Laboratório","AUTORA: Kanae
+COAUTORES: Yuki, Tsumugi y el laboratorio","作者：卡娜埃
+合著者：雪、紬与研究室"
+144221967467102208,진홍빛,BURGUNDY:,Багровый,BORGONHA:,BORGOÑA:,深红：
+144224958953766912,- 가공 -,- Processing -,— Обработка —,- Processamento -,- Procesamiento -,- 加工 -
+144225392783212544,담홍빛: 화약 제조 / 기계병 연료,"BLUSH: 
+GUNPOWDER / AUTOMATON FUEL",Нежно-розовый: изготовление пороха / топливо для автоматонов,"ROSA:
+PÓLVORA / COMBUSTÍVEL DE AUTÔMATOS","RUBOR: 
+PÓLVORA / COMBUSTIBLE PARA AUTÓMATAS",淡红：火药 / 机械兵燃料
+144226008792252416,"연료용 가루는 복사씨 기름에 개어 완성하며, 납품 전 고운 체에 두 번 거른다.","Mix fuel-grade powder with sunseed oil. Sift twice through a fine-mesh sieve before dispatch.
+",Порошок для топлива замешивают с маслом семян багрового цветка и перед отправкой дважды просеивают через мелкое сито.,Misture o pó de grau combustível com óleo de semente-sol. Peneire duas vezes em uma peneira de malha fina antes do envio.,"Mezclar el polvo de grado combustible con aceite de semilla solar. Tamizar dos veces con un cedazo fino antes del despacho.
+",将燃料级粉末与日籽油混合。发货前用细网筛过两次。
+144226997796552704,- 건조 -,- Drying -,— Сушка —,- Secagem -,- Secado -,- 干燥 -
+144253682818473984,놋쇠 열쇠,"Brass Key
+",Латунный ключ,Chave de Latão,"Llave de latón
+",黄铜钥匙
+144253682872999936,"반들반들한 표면의, 쓰임을 알 수 없는 열쇠.","Brass. Polished smooth. Its purpose is unclear.
+",Гладкий на ощупь ключ неясного назначения.,Latão. Polido e liso. Seu propósito é incerto.,"Latón pulido hasta quedar liso. Se desconoce para qué sirve.
+",黄铜制成，表面光滑。用途不明。
+144253688908603392,연구 일지,Research Journal,Исследовательский дневник,Diário de Pesquisa,Diario de investigación,研究日志
+144253688908603393,연구 일지,Research Journal,Исследовательский дневник,Diário de Pesquisa,Diario de investigación,研究日志
+144678439917404160,뭉치벌레 생태 조사 보고서,An Ecological Report on Bundlebugs,Отчёт об экологии комкожуков,Um Relatório Ecológico sobre Bundlebugs,Informe ecológico sobre los bichobultos,团团虫生态调查报告
+144678440005484544,"뭉치벌레는 세계 각지에 서식하는 소형 점액질 생물로, 대체로 검고 말랑한 몸을 지닌다.","Bundlebugs are small, gelatinous creatures found throughout the world, typically characterized by their soft, black bodies.
+","Комкожуки — мелкие студенистые существа, обитающие по всему миру. Обычно у них мягкое чёрное тело.","Bundlebugs são pequenas criaturas gelatinosas encontradas por todo o mundo, tipicamente caracterizadas por seus corpos macios e pretos.","Los bichobultos son criaturas pequeñas y gelatinosas que se encuentran en todo el mundo y se caracterizan por su cuerpo blando y negro.
+",团团虫是遍布世界各地的小型凝胶状生物，通常以柔软的黑色身体为特征。
+144678440005484545,"다른 지역 개체와 달리, 화륜성의 뭉치벌레는 비교적 크게 자라며 몸이 유달리 말랑하고 유연하다. 볕을 쬐고 있거나 꽃잎 사이에 파묻혀 있는 모습으로 종종 관측된다.
+
+지금까지 관찰된 지역 변종 가운데 경계심이 가장 낮고 성질도 가장 온순하다. 동료 의식 또한 두드러져, 무리에서 떨어진 개체가 있으면 그 곁에 모여들어 다시 합류할 때까지 함께 머무르는 일이 많다. ","Unlike other regional varieties, Bundlebugs in the Crimson Gardens grow to a relatively large size and retain exceptionally soft, pliable bodies. They are often found basking in the sunlight or nestled among flower petals.
+
+Of all the regional variations observed to date, they exhibit the least wariness and the most docile temperament. They also display a notable sense of companionship, often gathering around individuals separated from their group and remaining with them until they rejoin the others.","В отличие от других региональных разновидностей, комкожуки Багровых Садов вырастают относительно крупными и сохраняют исключительную мягкость и гибкость. Часто их можно увидеть греющимися на солнце или зарывшимися между лепестками.
+
+Среди всех наблюдаемых региональных вариантов у них самый низкий уровень настороженности.","Ao contrário de outras variedades regionais, os Bundlebugs dos Jardins Carmesim crescem até um tamanho relativamente grande e mantêm corpos excepcionalmente macios e maleáveis. São frequentemente encontrados se aquecendo ao sol ou aninhados entre pétalas de flores.
+
+De todas as variações regionais observadas até agora, apresentam a menor desconfiança e o temperamento mais dócil. Também demonstram um notável senso de companheirismo, reunindo-se frequentemente em torno de indivíduos separados do grupo e permanecendo com eles até que se reúnam aos demais.","A diferencia de otras variedades regionales, los bichobultos de los Jardines Carmesí alcanzan un tamaño relativamente grande y conservan un cuerpo excepcionalmente blando y maleable. Suelen verse tomando el sol o acurrucados entre los pétalos.
+
+De todas las variedades regionales observadas hasta ahora, son las menos desconfiadas y las de temperamento más dócil. También muestran un notable sentido de compañía: suelen reunirse alrededor de quien se ha separado de su grupo y se quedan con esa persona hasta que se reencuentra con los demás.",与其他地区变种不同，红轮城的团团虫体型较大，身体异常柔软有弹性。常被观察到在阳光下晒太阳或埋在花瓣之间。
+144678440005484546,"
+제 몸보다도 큰 책임감을 짊어지며 끙끙대는 아키에게는?
+
+이 도시에서 내가 미처 돌보지 못하는 구석들은 생겨나기 마련일 테고, 어떤 꽃들은 끝내 충분한 햇볕과 양분을 얻지 못한 채 시들고야 말 텐데...
+
+지키려면 곁에 있어야 하고, 자라게 하려면 한 걸음 물러서야 하는 야속한 이치라니.
+
+이카네, 나의, 우리의 평생을 다 쓴대도 헤아릴 수 있을까? 생명이란 것을... 그 연약함과, 그 안에 깃든 아득한 강인함을?
+
+너는 우리 자매들 중 그 누구보다도 똑똑하니까... 
+이 난제에 대한 답도 알고 있을 것만 같았어. 어쩌면 내가 늘 부러워했던 그 냉철함으로, 모두를 지키는 건 불가능에 가깝다 이야기하려나?
+
+모쪼록 이카네, 다음에 만날 때까지 몸 성히 지내. 
+무슨 일이 생기면 연락할게.","There will always be corners of this city that I cannot tend to, and without enough sunlight or nourishment some blossoms will wither away...
+
+How ironic. To protect something, we must stay by its side. But to help it grow, we must take a step back.
+Ikane. Even if I, no, we were to spend our entire lives… could we ever truly comprehend it? Life?
+Fragile, yet unfathomably strong…
+
+You were always the smartest of us, so I feel as if you’ll have an answer to my dilemma. Would your cool logic (a quality I’ve always envied) tell me it's simply impossible to protect everyone?
+
+Well. Take care until we meet again. I will be in touch if anything happens.","На Аки, который кряхтит под ношей ответственности больше собственного тела?
+
+В этом городе всегда будут уголки, до которых я не дотяну, и какие-то цветы так и не получат достаточно солнца и пищи…
+
+Чтобы защитить — нужно быть рядом. Чтобы дать вырасти — нужно отойти на шаг. Жестокая логика.
+
+Икане, хватит ли нам всей жизни, чтобы постичь это? Жизнь… её хрупкость и заключённую в ней безмерную силу?
+
+Ты умнее всех нас сестёр… мне казалось, у тебя есть ответ. Может, твоя холодная логика, которой я всегда завидовала, скажет, что защитить всех просто невозможно?
+
+Береги себя до следующей встречи. Если случится что-то важное — напишу.","Sempre haverá cantos desta cidade que não consigo cuidar, e sem sol ou nutrientes suficientes algumas flores acabarão murchando...
+
+Que ironia. Para proteger algo, precisamos ficar ao seu lado. Mas para ajudá-lo a crescer, precisamos dar um passo atrás.
+Ikane. Mesmo que eu, não, nós passássemos a vida inteira pensando… será que algum dia compreenderíamos de verdade? A vida?
+Frágil, e ainda assim inconcebivelmente forte…
+
+Você sempre foi a mais inteligente de nós, então sinto que terá uma resposta para meu dilema. Sua lógica fria (uma qualidade que sempre invejei) me diria que é simplesmente impossível proteger a todos?
+
+Bem. Entrarei em contato se algo importante ocorrer. Até nos encontrarmos de novo, cuide-se.","Siempre habrá rincones de esta ciudad que no pueda atender y, sin suficiente luz ni alimento, algunas flores se marchitarán...
+
+Qué ironía. Para proteger algo hay que estar a su lado. Pero para ayudarlo a crecer hay que dar un paso atrás.
+Ikane. Aunque yo, no, aunque nosotras pasáramos la vida entera pensándolo... ¿llegaríamos a comprenderla de verdad? ¿La vida?
+Frágil, y a la vez increíblemente fuerte...
+
+Siempre fuiste la más lista de nosotras, así que siento que tendrás una respuesta a mi dilema. ¿Tu fría lógica (una cualidad que siempre te envidié) me dirá que simplemente es imposible proteger a todos?
+
+Bueno. Cuídate hasta que nos veamos. Te escribiré si ocurre algo.","这座城市总有我照顾不到的角落，有些花最终得不到足够的阳光和养分而枯萎……
+
+多么讽刺。要守护就必须陪伴在侧，要让它成长就必须退后一步。
+
+伊卡内。即使耗尽我、不，我们的一生……真的能理解吗？生命？
+脆弱，却又无比坚韧……
+
+你是我们姐妹中最聪明的，所以我觉得你一定有答案。你那冷静的逻辑（我一直羡慕的品质）会告诉我，保护所有人根本不可能吗？
+
+无论如何。如果有重要的事我会联系你。下次见面之前，保重。"
+144678440005484547,카나에로부터,"Yours, Kanae",Твоя Канаэ,"Sua, Kanae","Tuya, Kanae",你的，卡娜埃
+144689711039856640,"본디 복사꽃잎과 어린잎을 먹어 치우는 해충으로 분류되었으나, 카나에 공주의 통치 정책으로 복사꽃 수확량과 지역 생태계 전반의 건강을 가늠하는 지표종으로서 재분류되었다. 이후 보호 관리 아래 개체 수가 점차 늘어, 주요 도시와 복사꽃 군락 주변에 안정적인 서식지를 이루었다. 다만 카토리 공주의 코토센 지구는 이 보호 조치를 거부하며 유일한 예외로 남아 있다.
+
+서식지에 따라 몸 크기, 질감, 몸빛, 활동 양상, 무리 짓는 습성 등에서 뚜렷한 차이를 보인다.","Originally classified as pests that fed on the young leaves and petals of Crimson Blossoms, they were later reclassified under Princess Kanae's rule as an indicator species for monitoring the overall health of local ecosystems. Under protective management, their population has gradually increased, and they have established stable habitats around major cities and Crimson Blossom groves. Princess Katori's Kotosen District is a notable exception, having declined to adopt these measures.
+
+Their habitat significantly influences physical characteristics and behavior, including body size, texture, coloration, activity patterns, as well as social behaviors and tendencies.
+","Изначально классифицировались как вредители, поедающие молодые листья и лепестки багровых цветов, но по распоряжению принцессы Канаэ были переквалифицированы в индикаторный вид, по состоянию которого судят об урожайности цветов и здоровье местной экосистемы. Под охраной их численность постепенно растёт.","Originalmente classificados como pragas que se alimentavam das folhas e pétalas jovens das Flores Carmesim, foram depois reclassificados sob o governo da Princesa Kanae como espécie indicadora para monitorar a saúde geral dos ecossistemas locais. Sob manejo protetivo, sua população aumentou gradualmente e estabeleceram habitats estáveis ao redor das principais cidades e bosques de Flores Carmesim. O Distrito de Kotosen da Princesa Katori é uma exceção notável, tendo se recusado a adotar essas medidas.","Clasificados en un principio como plaga por alimentarse de las hojas tiernas y los pétalos de las Flores Carmesí, bajo el gobierno de la princesa Kanae se les reclasificó como especie indicadora para vigilar la salud general de los ecosistemas locales. Gracias a una gestión protectora, su población ha ido en aumento y han establecido hábitats estables alrededor de las ciudades principales y los bosquecillos de Flor Carmesí. El Distrito de Kotosen, de la princesa Katori, es una notable excepción, pues rechazó adoptar estas medidas.
+
+Su hábitat influye de forma significativa en sus características físicas y su comportamiento: tamaño, textura, color, patrones de actividad, así como sus conductas y tendencias sociales.
+",原本被归类为啃食红花幼叶和花瓣的害虫，后在卡娜埃公主的统治下被重新归类为监测红花产量和地区生态系统整体健康状况的指示物种。此后受到保护。
+144689967425077248,"그런데 막상 바깥에 내놓고 나니 걱정이 끝이 없더라고. 증기관 온기에만 익숙하던 아이들이 이 땅의 돌풍을 견딜 수 있을지... 지지대를 더 세워야 할지, 당분간이라도 유리 덮개라도 씌워 둬야 할지...
+
+한참을 노심초사하다 문득, 나무가 쓰러지지 않도록 지키는 것과 나무가 자라도록 돕는 것은 아주 다른 일이라고, 언제인가, 누군가에게서 들었던 것 같은 한마디를 떠올렸어.
+
+<i>쓰러지지 않도록 지키는 것. 자라도록 돕는 것... </i>
+
+온실에서 너무 곱게만 자란 묘목들은 키가 웃자랐지만 속이 무르지. 바깥에서 자라난다면 속은 단단하겠지만, 그리 단단해질 수 있기까지 살아남는 아이들은 몇 되지 않고 말야.
+
+생각해 보면 이리도 아리송한 것들투성이야. 무리와 어울리지 못하는 뭉치벌레 쿄로를 언제까지 나의 방에 두어도 되는 걸까?  늘 제 또래에 비해 소심하고 조용할 유키에게는 어떤 이야기를 해 주어야 할까? ","But after moving them outdoors, I found myself in constant worry. ave for Yuki, so timid and quiet compared to her peers? And what of Aki, who struggles under the weight of responsibilities greater than himself?
+","А как вынесла их наружу — тревога не отпускает. Привыкли только к теплу паровых труб — выдержат ли жестокий ветер этой земли? Ставить ли ещё опоры, накрыть ли пока стеклянным куполом…
+
+Долго мучилась и вдруг вспомнила чьи-то слова: уберечь дерево от падения и помочь ему вырасти — совсем разные дела.
+
+<i>Уберечь от падения. Помочь вырасти…</i>
+
+В оранжерее изнеженные саженцы вытягиваются, но внутри слабые. Снаружи станут крепче, да только доживут немногие.
+
+Сколько ещё держать в комнате Кёро, комкожука, который не ладит с остальными? Что сказать Юки, такой тихой рядом со сверстниками? А Аки, который гнётся под грузом, большим, чем он сам?","Mas depois de levá-las para o lado de fora, me vi em constante preocupação. Esses pequeninos só conhecem o calor dos canos de vapor. Será que aguentam os ventos ferozes desta terra? Fiquei pensando em colocar mais suportes, ou cobri-las com uma cúpula de vidro por enquanto...
+
+Depois de muito afligir-me, lembrei de um ditado: proteger uma árvore de cair e ajudá-la a crescer são coisas bem diferentes.
+
+<b>Proteger algo... Ajudá-lo a crescer...</b>
+
+Que dilema. Por quanto tempo devo deixar Kyoro, o bundlebug que não se dá com os outros, no meu quarto? Que palavras tenho para Yuki, tão tímida e quieta em comparação com os da mesma idade? E quanto a Aki, que se esforça sob o peso de responsabilidades maiores do que ele?","Pero después de sacarlos al aire libre, no he dejado de preocuparme. …para Yuki, tan tímida y callada comparada con sus compañeras? ¿Y qué hay de Aki, que se esfuerza bajo el peso de responsabilidades mayores que él?
+","可真把它们放到外面后，担心就没完没了。只习惯蒸汽管温暖的孩子们，能承受这片土地的狂风吗……要不要再加支撑，或者暂时盖个玻璃罩……
+
+对总是比同龄人更内向安静的雪，该说些什么？对背负着比自己身体还大的责任感、苦苦支撑的秋呢？"
+144690579558580224,"그런데 막상 바깥에 내놓고 나니 걱정이 끝이 없더라고. 증기관 온기에만 익숙하던 아이들이 이 땅의 돌풍을 견딜 수 있을지... 지지대를 더 세워야 할지, 당분간이라도 유리 덮개라도 씌워 둬야 할지...
+
+한참을 노심초사하다 문득, 나무가 쓰러지지 않도록 지키는 것과 나무가 자라도록 돕는 것은 아주 다른 일이라고, 언제인가, 누군가에게서 들었던 것 같은 한마디를 떠올렸어.
+
+<i>쓰러지지 않도록 지키는 것. 자라도록 돕는 것... </i>
+
+온실에서 너무 곱게만 자란 묘목들은 키가 웃자랐지만 속이 무르지. 바깥에서 자라난다면 속은 단단하겠지만, 그리 단단해질 수 있기까지 살아남는 아이들은 몇 되지 않고 말야.
+
+생각해 보면 이리도 아리송한 것들투성이야. 무리와 어울리지 못하는 뭉치벌레 쿄로를 언제까지 나의 방에 두어도 되는 걸까?  늘 제 또래에 비해 소심하고 조용할 유키에게는 어떤 이야기를 해 주어야 할까? ","But after moving them outdoors, I found myself in constant worry. ave for Yuki, so timid and quiet compared to her peers? And what of Aki, who struggles under the weight of responsibilities greater than himself?
+","А как вынесла их наружу — тревога не отпускает. Привыкли только к теплу паровых труб — выдержат ли жестокий ветер этой земли? Ставить ли ещё опоры, накрыть ли пока стеклянным куполом…
+
+Долго мучилась и вдруг вспомнила чьи-то слова: уберечь дерево от падения и помочь ему вырасти — совсем разные дела.
+
+<i>Уберечь от падения. Помочь вырасти…</i>
+
+В оранжерее изнеженные саженцы вытягиваются, но внутри слабые. Снаружи станут крепче, да только доживут немногие.
+
+Сколько ещё держать в комнате Кёро, комкожука, который не ладит с остальными? Что сказать Юки, такой тихой рядом со сверстниками? А Аки, который гнётся под грузом, большим, чем он сам?","Mas depois de levá-las para o lado de fora, me vi em constante preocupação. Esses pequeninos só conhecem o calor dos canos de vapor. Será que aguentam os ventos ferozes desta terra? Fiquei pensando em colocar mais suportes, ou cobri-las com uma cúpula de vidro por enquanto...
+
+Depois de muito afligir-me, lembrei de um ditado: proteger uma árvore de cair e ajudá-la a crescer são coisas bem diferentes.
+
+<i>Proteger de cair. Ajudar a crescer…</i>
+
+No conservatório, mudas mimadas crescem altas, mas por dentro são fracas. Lá fora ficam mais firmes, mas poucos sobrevivem até então.
+
+Por quanto tempo ainda guardar no quarto o Kyoro, o bundlebug que não se dá com os outros? O que dizer a Yuki, tão tímida e quieta perto dos da mesma idade? E a Aki, que se curva sob um fardo maior do que ele?","Pero después de sacarlos al aire libre, no he dejado de preocuparme. …para Yuki, tan tímida y callada comparada con sus compañeras? ¿Y qué hay de Aki, que se esfuerza bajo el peso de responsabilidades mayores que él?
+","可真把它们放到外面后，担心就没完没了。只习惯蒸汽管温暖的孩子们，能承受这片土地的狂风吗……要不要再加支撑，或者暂时盖个玻璃罩……
+
+对总是比同龄人更内向安静的雪，该说些什么？对背负着比自己身体还大的责任感、苦苦支撑的秋呢？"
+144690604284002304,"그런데 막상 바깥에 내놓고 나니 걱정이 끝이 없더라고. 증기관 온기에만 익숙하던 아이들이 이 땅의 돌풍을 견딜 수 있을지... 지지대를 더 세워야 할지, 당분간이라도 유리 덮개라도 씌워 둬야 할지...
+
+한참을 노심초사하다 문득, 나무가 쓰러지지 않도록 지키는 것과 나무가 자라도록 돕는 것은 아주 다른 일이라고, 언제인가, 누군가에게서 들었던 것 같은 한마디를 떠올렸어.
+
+<i>쓰러지지 않도록 지키는 것. 자라도록 돕는 것... </i>
+
+온실에서 너무 곱게만 자란 묘목들은 키가 웃자랐지만 속이 무르지. 바깥에서 자라난다면 속은 단단하겠지만, 그리 단단해질 수 있기까지 살아남는 아이들은 몇 되지 않고 말야.
+
+생각해 보면 이리도 아리송한 것들투성이야. 무리와 어울리지 못하는 뭉치벌레 쿄로를 언제까지 나의 방에 두어도 되는 걸까?  늘 제 또래에 비해 소심하고 조용할 유키에게는 어떤 이야기를 해 주어야 할까? ","But after moving them outdoors, I found myself in constant worry. ave for Yuki, so timid and quiet compared to her peers? And what of Aki, who struggles under the weight of responsibilities greater than himself?
+","А как вынесла их наружу — тревога не отпускает. Привыкли только к теплу паровых труб — выдержат ли жестокий ветер этой земли? Ставить ли ещё опоры, накрыть ли пока стеклянным куполом…
+
+Долго мучилась и вдруг вспомнила чьи-то слова: уберечь дерево от падения и помочь ему вырасти — совсем разные дела.
+
+<i>Уберечь от падения. Помочь вырасти…</i>
+
+В оранжерее изнеженные саженцы вытягиваются, но внутри слабые. Снаружи станут крепче, да только доживут немногие.
+
+Сколько ещё держать в комнате Кёро, комкожука, который не ладит с остальными? Что сказать Юки, такой тихой рядом со сверстниками? А Аки, который гнётся под грузом, большим, чем он сам?","Mas depois de levá-las para o lado de fora, me vi em constante preocupação. Esses pequeninos só conhecem o calor dos canos de vapor. Será que aguentam os ventos ferozes desta terra? Fiquei pensando em colocar mais suportes, ou cobri-las com uma cúpula de vidro por enquanto...
+
+Depois de muito afligir-me, lembrei de um ditado: proteger uma árvore de cair e ajudá-la a crescer são coisas bem diferentes.
+
+<i>Proteger de cair. Ajudar a crescer…</i>
+
+No conservatório, mudas mimadas crescem altas, mas por dentro são fracas. Lá fora ficam mais firmes, mas poucos sobrevivem até então.
+
+Por quanto tempo ainda guardar no quarto o Kyoro, o bundlebug que não se dá com os outros? O que dizer a Yuki, tão tímida e quieta perto dos da mesma idade? E a Aki, que se curva sob um fardo maior do que ele?","Pero después de sacarlos al aire libre, no he dejado de preocuparme. …para Yuki, tan tímida y callada comparada con sus compañeras? ¿Y qué hay de Aki, que se esfuerza bajo el peso de responsabilidades mayores que él?
+","可真把它们放到外面后，担心就没完没了。只习惯蒸汽管温暖的孩子们，能承受这片土地的狂风吗……要不要再加支撑，或者暂时盖个玻璃罩……
+
+对总是比同龄人更内向安静的雪，该说些什么？对背负着比自己身体还大的责任感、苦苦支撑的秋呢？"
+144695340303335424,- 개요 -,- Overview -,- Обзор -,- Visão Geral -,- Descripción general -,- 概述 -
+144695481458442240,"* 먹이: 갓 딴 복사꽃
+* 외형: 크고 부드러우며 탄력 있는 몸
+* 성질: 온순함. 소규모로 모이는 경향이 있음
+* 활동: 주행성. 볕이 드는 곳을 선호함
+* 습성: 복사꽃을 보관하는 용기나 나무 상자 안에서 쉬기를 즐김","* Diet: Fresh Crimson Blossoms
+* Appearance: Large, with a soft and elastic body
+* Temperament: Docile; tends to gather in small groups
+* Activity Patterns: Diurnal. Prefers sunlit areas
+* Habits: Enjoys resting inside containers or wooden boxes used to store petals.","* Пища: свежие багровые цветы
+* Внешний вид: крупное, мягкое, упругое тело
+* Характер: кроткий; склонны собираться небольшими группами
+* Активность: дневная; любят солнечные места
+* Привычки: держатся у садов и оранжерей","* Dieta: Flores Carmesim frescas
+* Aparência: Grande, com corpo macio e elástico
+* Temperamento: Dócil; tende a se reunir em pequenos grupos
+* Padrões de atividade: Diurno. Prefere áreas ensolaradas
+* Hábitos: Gosta de descansar dentro de recipientes ou caixas de madeira usadas para guardar pétalas.","* Dieta: Flores Carmesí frescas
+* Aspecto: Grande, de cuerpo blando y elástico
+* Temperamento: Dócil; tiende a formar pequeños grupos
+* Actividad: Diurna. Prefiere los lugares soleados
+* Hábitos: Le gusta descansar dentro de recipientes o cajas de madera donde se guardan pétalos.","* 食物：新鲜红花
+* 外观：体型较大，身体柔软有弹性
+* 性格：温顺。有小规模聚集的倾向
+* 活动规律：日间活动
+* 习性：常在阳光下或花瓣间休憩"
+144695541923528704,- 지역별 변종 -,- Regional Varieties -,- Региональные разновидности -,- Variedades Regionais -,- Variedades regionales -,- 地区变种 -
+144696643746217984,"그런데 막상 바깥에 내놓고 나니 걱정이 끝이 없더라고. 증기관 온기에만 익숙하던 아이들이 이 땅의 돌풍을 견딜 수 있을지... 지지대를 더 세워야 할지, 당분간이라도 유리 덮개라도 씌워 둬야 할지...
+
+한참을 노심초사하다 문득, 나무가 쓰러지지 않도록 지키는 것과 나무가 자라도록 돕는 것은 아주 다른 일이라고, 언제인가, 누군가에게서 들었던 것 같은 한마디를 떠올렸어.
+
+<i>쓰러지지 않도록 지키는 것. 자라도록 돕는 것... </i>
+
+온실에서 너무 곱게만 자란 묘목들은 키가 웃자랐지만 속이 무르지. 바깥에서 자라난다면 속은 단단하겠지만, 그리 단단해질 수 있기까지 살아남는 아이들은 몇 되지 않고 말야.
+
+생각해 보면 이리도 아리송한 것들투성이야. 무리와 어울리지 못하는 뭉치벌레 쿄로를 언제까지 나의 방에 두어도 되는 걸까?  늘 제 또래에 비해 소심하고 조용할 유키에게는 어떤 이야기를 해 주어야 할까? ","* Diet: Processed Crimson Blossoms
+* Appearance: Relatively firm, with a drier texture
+* Temperament: Generally docile; tends to congregate in confined spaces
+* Activity Patterns: Active both day and night
+* Habits: Prefers hiding in groups inside pipes and industrial conduits","* Пища: обработанные багровые цветы
+* Внешний вид: сравнительно твёрдое, сухое тело
+* Характер: в целом кроткие; склонны собираться в тесных пространствах
+* Активность: активны и днём, и ночью
+* Привычки: предпочитают прятаться группами внутри труб и промышленных каналов","* Dieta: Flores Carmesim processadas
+* Aparência: Relativamente firme, com textura mais seca
+* Temperamento: Em geral dócil; tende a se agrupar em espaços confinados
+* Padrões de atividade: Ativo de dia e de noite
+* Hábitos: Prefere se esconder em grupos dentro de tubos e condutos industriais","* Dieta: Flores Carmesí procesadas
+* Aspecto: Relativamente firme, de textura más seca
+* Temperamento: Por lo general dócil; tiende a reunirse en espacios cerrados
+* Actividad: Activo de día y de noche
+* Hábitos: Prefiere esconderse en grupo dentro de tuberías y conductos industriales","* 食物：加工过的红花
+* 外观：相对坚硬，质地较干
+* 性格：聪明且记仇；被激怒时会成群报复
+* 活动规律：全天活动，无明显日夜偏好
+* 习性：成群潜伏在管道和工业通道中"
+144697045585707008,연구 일지,연구 일지,Исследовательский дневник,Diário de Pesquisa,Diario de investigación,研究日志
+144697048882429952,,,,,,
+144697054074978304,이름,이름,Имя,Nome,Nombre,名称
+144697057308786688,,,,,,
+144697060530012160,설명,설명,Описание,Descrição,Descripción,说明
+144697065806446592,아이템 이름,아이템 이름,Название предмета,Nome do Item,Nombre del objeto,物品名称
+144697834983079936,"* 먹이: 가공된 복사꽃
+* 외형: 비교적 단단하고 건조한 몸
+* 성질: 영리함 / 좁은 공간에 밀집하며 무리지어 생활
+* 활동: 밤낮없이 활동함
+* 습성: 배관과 산업용 도관 속에 숨기를 선호함","* Diet: Processed Crimson Blossoms
+* Appearance: Relatively firm, with a drier texture
+* Temperament: Clever and vindictive; retaliates as a group when provoked
+* Activity Patterns: Cathemeral, with no particular preference for day or night
+* Habits: Lurks in groups inside pipes and industrial conduits","* Пища: обработанные багровые цветы
+* Внешний вид: сравнительно твёрдое, сухое тело
+* Характер: умные; живут скученно в тесных пространствах
+* Активность: без предпочтения дня или ночи
+* Привычки: прячутся в трубах и промышленных каналах","* Dieta: Flores Carmesim processadas
+* Aparência: Relativamente firme, com textura mais seca
+* Temperamento: Inteligente e vingativo; retalia em grupo quando provocado
+* Padrões de atividade: Catemeral, sem preferência particular por dia ou noite
+* Hábitos: Espreita em grupos dentro de tubos e condutos industriais","* Dieta: Flores Carmesí procesadas
+* Aspecto: Relativamente firme, de textura más seca
+* Temperamento: Astuto y vengativo; si lo provocan, responde en grupo
+* Actividad: Catemeral, sin preferencia por el día ni la noche
+* Hábitos: Acecha en grupo dentro de tuberías y conductos industriales","* 食物：加工过的红花
+* 外观：相对坚硬，质地较干
+* 性格：聪明且记仇；被激怒时会成群报复
+* 活动规律：全天活动，无明显日夜偏好
+* 习性：成群潜伏在管道和工业通道中"
+144698393219776512,"청동성의 뭉치벌레는 화륜성의 개체보다 몸이 단단하고 건조한 편인데, 가공된 복사꽃을 주식으로 삼기 때문인 것으로 추정된다. 주로 공장 지대의 어두운 배관과 도관 속에 무리 지어 서식하며, 평상시에는 조용하고 무던한 이웃으로 지내는 것으로 보고된다.
+
+다만 일부 주민들 사이에서는 이 공생 관계가 사실상 선택의 여지가 없는 것이라는 불만도 제기된다. 한 마리라도 해를 입는 순간 그 소식이 눈 깜짝할 새에 배관망을 타고 퍼지고, 곧바로 조직적인 보복이 뒤따르기 때문이다. 뭉치벌레들은 떼로 몰려와 배관을 터뜨려 뜨거운 증기를 뿜거나, 돌을 던지거나, 퇴로를 막아 버린다. 게다가 이들은 얼굴까지 기억하는 것으로 보인다. 실수로 뭉치벌레 한 마리를 밟은 작업자가 며칠 뒤 도시의 전혀 다른 구역에서 매복을 당했다는 사례도 여러 건 보고된 바 있다.
+
+이에 따라 정비 인력은 뭉치벌레를 각별히 예우하고, 어떠한 경우에도 밟지 않도록 교육받는다고 한다.","Bundlebugs in the Bronze Citadel are firmer and drier than those in the Crimson Gardens, likely due to their diet of dried Crimson Blossoms. They typically cluster in dark pipes and conduits, quiet and unbothered.
+
+However, this changes the moment one of them is harmed. Word spreads through the pipe network within moments, and what follows is what can only be described as organized retaliation: bursting pipes to blast perceived offenders with scalding steam, pelting them with stones, and blocking off exits. This variant also seem to remember faces. Workers who caused inadvertent harm to single bundlebug have reported being ambushed days later in entirely different parts of the city.
+
+Maintenance personnel are advised to treat them with the utmost respect and, under no circumstances, step on one.","Комкожуки Бронзовой Цитадели твёрже и суше, чем в Багровых Садах, — видимо, из-за диеты из сушёных цветов. Обычно живут группами в тёмных трубах, тихие и спокойные.
+
+Но стоит причинить вред одному — весть мгновенно разлетается по сети труб, и начинается организованная месть: рвут трубы, бьют кипятком и паром, забрасывают камнями, перекрывают выходы. Похоже, они запоминают лица. Рабочие, случайно наступившие на одного, потом попадали в засады в совсем других районах.
+
+Обслуживающему персоналу велено относиться к ним с особым почтением и ни в коем случае не наступать.","Os Bundlebugs da Cidadela de Bronze são mais firmes e secos do que os dos Jardins Carmesim, provavelmente devido à dieta de Flores Carmesim secas. Normalmente se aglomeram em tubos e condutos escuros, quietos e tranquilos.
+
+No entanto, isso muda no instante em que um deles é ferido. A notícia se espalha pela rede de tubos em momentos, e o que se segue só pode ser descrito como retaliação organizada: arrebentam tubos para jorrar vapor escaldante sobre os ofensores, atiram pedras e bloqueiam saídas. Essa variedade também parece lembrar rostos. Trabalhadores que causaram dano inadvertido a um único bundlebug relataram emboscadas dias depois em partes completamente diferentes da cidade.
+
+O pessoal de manutenção é orientado a tratá-los com o máximo respeito e, sob nenhuma circunstância, pisar em um.","Los bichobultos de la Ciudadela de Bronce son más firmes y secos que los de los Jardines Carmesí, probablemente por su dieta de Flores Carmesí secas. Suelen amontonarse en tuberías y conductos oscuros, tranquilos y sin molestar a nadie.
+
+Sin embargo, todo cambia en cuanto uno de ellos sufre daño. La noticia se esparce por la red de tuberías en cuestión de instantes, y lo que sigue solo puede describirse como una represalia organizada: revientan tuberías para escaldar a los supuestos agresores con vapor, les lanzan piedras y les bloquean las salidas. Esta variante parece además recordar los rostros. Trabajadores que dañaron sin querer a un solo bichobulto han contado que, días después, los emboscaron en zonas totalmente distintas de la ciudad.
+
+Se recomienda al personal de mantenimiento tratarlos con el máximo respeto y, bajo ninguna circunstancia, pisar a uno.","青铜城的团团虫比红轮城的更坚硬干燥，推测是因为以干燥红花为主食。它们通常成群栖息在黑暗的管道和通道中，安静而不引人注意。
+
+然而，一旦其中一只受到伤害，情况就会改变。消息瞬间通过管网传播，随后是有组织的报复：炸裂管道喷射热蒸汽、投掷石块、封锁退路。这种变种似乎还能记住面孔。曾有工人不慎踩到一只团团虫后，几天后在城市完全不同的区域遭到伏击。
+
+维护人员被要求对它们保持最高敬意，在任何情况下都不要踩到它们。"
+144698929331519488,"코토센의 뭉치벌레는 혹독한 방역 체계에 끊임없이 노출된 채 생존에 맞춰 진화해 온 탓에, 오감과 방어 본능이 예민하게 발달했다. 가장 큰 특징은 청각 기능을 겸하는 기다란 더듬이로, 그 생김새 때문에 귀로 오인되기도 한다.
+
+대부분의 개체는 박멸 시스템을 피하기 쉽도록 단독 생활을 하지만, 이 더듬이를 통해 인간과 기계가 들을 수 없는 초음파 신호로 개체 간 소통을 주고받는다. 방역 시스템의 작동 주기를 피해 정해진 시간에 먹이를 찾고 정해진 경로로만 이동하는 등 각자의 일과를 철저히 지키며, 이를 모르고 접근하는 낯선 이는 격렬하게 공격한다.
+
+반면 이 습성에 맞춰 꾸준히 접근해 안면을 튼 상대에게는 경계를 푼다. 드물게 사람을 따르게 된 개체는 모든 뭉치벌레 중 가장 충성스럽다고 알려져 있다.","Having evolved under constant exposure to Kotosen's relentless pest control systems, this district's Bundlebugs have developed acute senses and sharp defensive instincts. Their most distinctive feature is a pair of elongated antennae that double as listening organs, often mistaken for ears due to their shape.
+
+Most live solitary lives, which makes it easier to evade extermination. Even so, they communicate with one another through ultrasonic signals beyond the range of human and mechanical perception. They keep strictly to their own daily patterns, foraging at set hours and traveling only along set paths to avoid pest control cycles, and will attack any stranger who approaches without regard for their predetermined patterns.
+
+Those who learn these habits and approach both patiently and in step, however, will find the bugs' guard lowered. The rare few that come to trust a person are said to be the most loyal of all Bundlebugs.","Комкожуки Котосена эволюционировали под постоянным давлением систем истребления: у них острые чувства и сильный оборонительный инстинкт. Главная черта — длинные усики, служащие органами слуха; из-за формы их часто принимают за уши.
+
+Большинство живёт поодиночке, чтобы легче избегать истребления, но общаются ультразвуком, недоступным человеку и машинам. Строго соблюдают свой распорядок, обходя циклы обработки, и яростно нападают на чужаков, нарушающих их пути.
+
+Того, кто терпеливо подстроится под их привычки, они перестают бояться. Редкие особи, привязавшиеся к человеку, считаются самыми преданными из всех комкожуков.","Tendo evoluído sob a exposição constante aos implacáveis sistemas de controle de pragas de Kotosen, os Bundlebugs deste distrito desenvolveram sentidos aguçados e fortes instintos defensivos. Sua característica mais distintiva é um par de antenas alongadas que também funcionam como órgãos auditivos, frequentemente confundidas com orelhas por causa do formato.
+
+A maioria vive solitária, o que facilita evitar a exterminação. Mesmo assim, comunicam-se entre si por sinais ultrassônicos além do alcance da percepção humana e mecânica. Mantêm rigorosamente seus próprios padrões diários, forrageando em horários definidos e viajando apenas por caminhos estabelecidos para evitar os ciclos de controle de pragas, e atacam qualquer estranho que se aproxime sem respeitar esses padrões predeterminados.
+
+Aqueles que aprendem esses hábitos e se aproximam com paciência e no ritmo certo, porém, verão a guarda dos insetos baixar. Os raros que passam a confiar em uma pessoa são considerados os mais leais de todos os Bundlebugs.","Tras evolucionar bajo la presión constante de los implacables sistemas de control de plagas de Kotosen, los bichobultos de este distrito desarrollaron sentidos agudos y fuertes instintos defensivos. Su rasgo más distintivo es un par de antenas alargadas que también sirven para oír y que a menudo se confunden con orejas por su forma.
+
+La mayoría lleva una vida solitaria, lo que les facilita evitar el exterminio. Aun así, se comunican entre sí mediante señales ultrasónicas fuera del alcance de la percepción humana y mecánica. Siguen estrictamente sus propias rutinas diarias: buscan alimento a horas fijas y se desplazan solo por rutas fijas para evitar los ciclos de control de plagas, y atacarán a cualquier extraño que se acerque sin respetar sus patrones.
+
+Sin embargo, quienes aprenden estos hábitos y se acercan con paciencia y al mismo compás verán cómo bajan la guardia. Se dice que los poquísimos que llegan a confiar en una persona son los más leales de todos los bichobultos.","琴森区的团团虫在持续严苛的灭虫系统压力下进化，感官敏锐，防御本能极强。最显著的特征是一对兼具听觉功能的细长触角，因形状常被误认为耳朵。
+
+大多数个体独居，以便更容易躲避灭杀。即便如此，它们通过人类和机械无法感知的超声波信号互相沟通。严格遵守自己的日常规律，在固定时间觅食、沿固定路线移动以避开灭虫周期，并对无视这些规律接近的陌生人发起猛烈攻击。
+
+然而，耐心并顺应其习性接近的人，会发现它们放下戒心。极少数对人类产生信任的个体，被称为所有团团虫中最忠诚的。"
+144698964299431936,"* 먹이: 복사꽃 폐기물과 도시 곳곳의 유기물
+* 외형: 가는 몸과 긴 더듬이
+* 성질: 경계심이 매우 높음. 위협을 받으면 공격적으로 변함
+* 활동: 야행성. 주로 단독 생활
+* 습성: 도시 구조물과 외진 공간을 오가며 눈에 띄지 않게 움직임","* Diet: Crimson Blossoms waste
+* Appearance: Slender body with elongated antennae
+* Temperament: Highly alert and aggressive when threatened
+* Activity Patterns: Nocturnal; primarily solitary
+* Habits: Navigates urban structures and secluded spaces, avoiding detection","* Пища: отходы багровых цветов и городская органика
+* Внешний вид: тонкое тело, длинные усики
+* Характер: крайне настороженные; при угрозе становятся агрессивными
+* Активность: ночная; в основном одиночки
+* Привычки: движутся по строениям и укромным местам, стараясь не попадаться на глаза","* Dieta: Resíduos de Flores Carmesim
+* Aparência: Corpo esbelto com antenas alongadas
+* Temperamento: Altamente alerta e agressivo quando ameaçado
+* Padrões de atividade: Noturno; principalmente solitário
+* Hábitos: Navega estruturas urbanas e espaços isolados, evitando ser detectado","* Dieta: Desechos de Flor Carmesí
+* Aspecto: Cuerpo delgado con antenas alargadas
+* Temperamento: Muy alerta y agresivo si se siente amenazado
+* Actividad: Nocturna; principalmente solitario
+* Hábitos: Se desplaza por estructuras urbanas y rincones apartados, evitando ser detectado","* 食物：红花废弃物与城市各处的有机物
+* 外观：纤细的身体与细长触角
+* 性格：高度警惕，受威胁时变得攻击性
+* 活动规律：夜行性；主要为独居
+* 习性：在城市结构与偏僻空间中活动，避免被发现"
+144698989289095168,"다른 지역 개체와 달리, 이곳의 뭉치벌레는 몸체의 색이 창백하고 어두운 곳에서 희미하게 발광하는 빛을 낸다. 호수 특유의 수질과 그 속에 녹아든, 유메 공주의 성만을 위해 가공된 복사꽃 자원의 성분이 이 특이한 외형의 원인으로 추정된다. 그 빛을 바라보면 묘하게 마음이 가라앉는다고 하나, 이유는 밝혀지지 않았다.
+
+물에 뜰 수 있는 것은 신체 밀도가 낮거나 특수한 부력 기관을 지닌 덕으로 보이나, 죽을 때 사체가 남지 않는 정령의 특성도 함께 지니고 있는 탓에 해부가 불가능, 어느 쪽도 사실로는 확인되지 않았다. 수면 위를 떠다니는 모습이 자주 관찰되며, 떠 있는 채로 잠들기도 한다.
+
+온순해 보이는 겉모습과 달리 강한 맹독을 지니고 있다. 잠깐만 닿아도 극심한 통증을 유발하므로, 호수 관리인들은 그 빛에 현혹되지 않도록 빛 차단 안경을 착용하거나, 절대 손대지 말 것을 강력히 권고한다.","Unlike other geographical varieties, bundlebugs here have pale coloring and emit a faint glow in the dark. This unusual appearance is thought to result from two factors: the lake's distinctive water composition, and the Crimson Blossoms processed exclusively for Princess Yume's castle. Their glow reportedly has a strangely calming effect on onlookers, though the source of this remains unknown.
+
+They are often seen drifting across the water's surface, and even sleep as they float. This may be possible due to low body density or a specialized buoyancy organ, but unfortunately neither theory has been confirmed. Dissecting a carcass to investigate further is not an option as, like spirits, they leave no remains upon death.
+
+Despite their placid appearance, they carry a potent venom. Even brief contact causes excruciating pain. Lake keepers strongly advise wearing tinted goggles to resist the lure of their glow, and never touching them under any circumstances.","В отличие от других разновидностей, здешние комкожуки бледны и слабо светятся в темноте. Вероятная причина — особый состав озёрной воды и растворённые в ней багровые цветы, обработанные только для замка принцессы Юмэ. Говорят, свет странно успокаивает, но почему — неизвестно.
+
+Их часто видят плывущими по воде; иногда спят прямо на поверхности. Возможно, низкая плотность тела или особый орган плавучести, но проверить нельзя: как у духов, после смерти тела не остаётся.
+
+Несмотря на кроткий вид, яд силён. Даже мимолётное касание причиняет нестерпимую боль. Смотрители озера советуют носить затемнённые очки и никогда не прикасаться к ним.","Ao contrário de outras variedades geográficas, os bundlebugs daqui têm coloração pálida e emitem um brilho fraco no escuro. Essa aparência incomum parece resultar de dois fatores: a composição distinta da água do lago e as Flores Carmesim processadas exclusivamente para o castelo da Princesa Yume. Dizem que o brilho tem um efeito estranhamente calmante sobre quem observa, embora a origem disso permaneça desconhecida.
+
+São frequentemente vistos flutuando na superfície da água, e até dormem enquanto flutuam. Isso pode ser possível devido à baixa densidade corporal ou a um órgão de flutuabilidade especializado, mas infelizmente nenhuma das teorias foi confirmada. Dissecar uma carcaça para investigar mais não é opção, pois, como espíritos, não deixam restos ao morrer.
+
+Apesar da aparência plácida, carregam um veneno potente. Mesmo um contato breve causa dor lancinante. Os guardas do lago recomendam fortemente o uso de óculos escurecidos para resistir ao fascínio do brilho e nunca tocá-los sob nenhuma circunstância.","A diferencia de otras variedades geográficas, los bichobultos de aquí tienen un color pálido y emiten un leve brillo en la oscuridad. Se cree que este aspecto inusual se debe a dos factores: la composición particular del agua del lago y las Flores Carmesí procesadas exclusivamente para el castillo de la princesa Yume. Se dice que su brillo tiene un efecto extrañamente calmante en quien lo mira, aunque se desconoce el motivo.
+
+Se les ve con frecuencia a la deriva sobre la superficie del agua e incluso duermen mientras flotan. Podría deberse a su baja densidad corporal o a un órgano de flotación especializado, pero lamentablemente ninguna de las dos teorías se ha confirmado. Disecar un cadáver para investigar no es posible, ya que, como los espíritus, no dejan restos al morir.
+
+A pesar de su aspecto apacible, poseen un veneno potente. Un contacto breve causa un dolor insoportable. Los guardas del lago recomiendan encarecidamente usar gafas tintadas para resistir el embrujo de su brillo y no tocarlos jamás, bajo ninguna circunstancia.","与其他地区变种不同，这里的团团虫体色苍白，在黑暗中发出微弱的光。这种特殊外观被认为源于两个因素：湖泊独特的水质，以及专为梦公主城堡加工的红花成分。据说那光会让人莫名平静，原因尚未查明。
+
+它们常被看到漂浮在水面上，甚至会边漂边睡。这可能是由于身体密度低或拥有特殊浮力器官，但两者都无法确认——因为像精灵一样，死后不留遗体，无法解剖。
+
+尽管外表温顺，它们却有剧毒。即使短暂接触也会引起剧痛。湖区管理员强烈建议佩戴遮光眼镜以抵抗那光的诱惑，并在任何情况下都不要触碰它们。"
+144698992590012416,"* 먹이: 미세 유기물과 물에 젖은 복사꽃 조각
+* 외형: 창백하고 거의 투명한 몸, 희미한 생체 발광
+* 성질: 느긋함. 외부 자극에 느리게 반응함
+* 활동: 뚜렷한 주야 구분 없음
+* 습성: 수면에 떠다니며, 떠내려가는 채로 잠드는 일이 많음","* Diet: Drifting Crimson Blossom petals
+* Appearance: Pale, almost translucent with a faint bioluminescent glow
+* Temperament: Extremely sluggish, but highly venomous to the touch
+* Activity Patterns: No distinct day-night cycle
+* Habits: Floats on the water and often sleeps while drifting","* Пища: микроскопическая органика и намокшие кусочки багровых цветов
+* Внешний вид: бледное, почти прозрачное тело, слабое биолюминесцентное свечение
+* Характер: медлительные; слабо реагируют на внешние раздражители
+* Активность: без чёткого суточного цикла
+* Привычки: плавают по поверхности и часто засыпают на воде","* Dieta: Pétalas de Flores Carmesim à deriva
+* Aparência: Pálida, quase translúcida, com fraco brilho bioluminescente
+* Temperamento: Extremamente lento, mas altamente venenoso ao toque
+* Padrões de atividade: Sem ciclo dia-noite distinto
+* Hábitos: Flutua na água e frequentemente dorme enquanto deriva","* Dieta: Pétalos de Flor Carmesí a la deriva
+* Aspecto: Pálido, casi translúcido, con un leve brillo bioluminiscente
+* Temperamento: Extremadamente lento, pero muy venenoso al tacto
+* Actividad: Sin ciclo definido de día y noche
+* Hábitos: Flota sobre el agua y suele dormir mientras va a la deriva","* 食物：漂浮的红花瓣
+* 外观：苍白近乎透明，带有微弱生物荧光
+* 性格：极其迟缓，但触碰有剧毒
+* 活动规律：无明显日夜周期
+* 习性：漂浮在水面，常边漂边睡"
+144699154116853760,화륜성,Crimson Gardens,Багровые Сады,Jardins Carmesim,Jardines Carmesí,红轮城
+144699501614940160,청동성,Bronze Citadel,Бронзовая Цитадель,Cidadela de Bronze,Ciudadela de Bronce,青铜城
+144699561836756992,코토센 구역,Kotosen District,Район Котосен,Distrito de Kotosen,Distrito de Kotosen,琴森区
+144699592279015424,호수,Lake ,Озеро,Lago,Lago ,湖
+144701310471454720,"지역과 서식지를 막론하고, 뭉치벌레는 일곱 공주 주변에서 유독 높은 밀도로 발견된다.
+
+공주를 발견한 뭉치벌레는 평소의 행동 양상과 무관하게 본능적으로 그쪽을 향해 움직인다. 이 유인 현상은 뚜렷한 먹이 자극이나 외부 요인 없이 일어난다.
+
+일부 기록에 따르면, 수면 아래나 먼 배관망 깊숙이 숨어 있던 개체까지 포함해 무리 전체가 동시에 반응한 사례도 있다.
+
+이 행동의 원인은 아직 밝혀지지 않았다. 공주들에게서 나오는 모종의 특이한 기운이나 생명력에 이끌리는 것이라는 가설이 제기되어 있다.","Regardless of their region or habitat, bundlebugs are found in unusually high concentrations around the Seven Princesses.
+
+When a bundlebug spots one of the Princesses, it will instinctively move toward her, regardless of its usual behavioral patterns. This attraction occurs without any apparent food stimulus or external influence.
+
+In some recorded cases, entire clusters have been observed reacting simultaneously, including individuals hidden beneath the water's surface or deep within distant pipe networks.
+
+The cause of such behavior remains unknown, though it has been hypothesized that bundlebugs are drawn to a specific energy or life force emanating from the princesses.","Вне зависимости от региона и среды комкожуки особенно густо встречаются вокруг Семи Принцесс.
+
+Заметив принцессу, комкожук инстинктивно движется к ней, игнорируя обычное поведение. Притяжение возникает без видимой пищевой или внешней причины.
+
+В отдельных случаях реагировала сразу вся группа — даже особи под водой или глубоко в трубах.
+
+Причина неизвестна. Есть гипотеза, что их влечёт особая энергия или жизненная сила принцесс.","Independentemente da região ou habitat, os bundlebugs são encontrados em concentrações excepcionalmente altas ao redor das Sete Princesas.
+
+Quando um bundlebug avista uma das Princesas, move-se instintivamente em sua direção, independentemente de seus padrões comportamentais habituais. Essa atração ocorre sem qualquer estímulo alimentar aparente ou influência externa.
+
+Em alguns casos registrados, grupos inteiros reagiram simultaneamente, incluindo indivíduos escondidos sob a superfície da água ou no fundo de redes de tubos distantes.
+
+A causa desse comportamento permanece desconhecida, embora se tenha hipotetizado que os bundlebugs são atraídos por uma energia ou força vital específica emanada das princesas.","Sin importar su región o hábitat, los bichobultos se encuentran en concentraciones inusualmente altas alrededor de las Siete Princesas.
+
+Cuando un bichobulto ve a una de ellas, se dirige hacia ella por instinto, sin importar su comportamiento habitual. Esta atracción ocurre sin estímulo alimenticio ni influencia externa aparente.
+
+En algunos casos registrados se ha visto a grupos enteros reaccionar al mismo tiempo, incluidos individuos ocultos bajo la superficie del agua o en lo profundo de redes de tuberías lejanas.
+
+Se desconoce la causa de este comportamiento, aunque se ha planteado que los bichobultos son atraídos por una energía o fuerza vital específica que emana de las princesas.","无论地区或栖息地，团团虫在七位公主周围的密度都异常高。
+
+当团团虫发现其中一位公主时，会本能地朝她移动，无视平时的行为模式。这种吸引无需明显的食物刺激或外部因素。
+
+在部分记录中，整群甚至包括潜在水面下或远处管网深处的个体，会同时做出反应。
+
+原因尚未查明。有假说认为它们被公主身上散发的某种特殊能量或生命力所吸引。"
+144701314225356800,"그런데 막상 바깥에 내놓고 나니 걱정이 끝이 없더라고. 증기관 온기에만 익숙하던 아이들이 이 땅의 돌풍을 견딜 수 있을지... 지지대를 더 세워야 할지, 당분간이라도 유리 덮개라도 씌워 둬야 할지...
+
+한참을 노심초사하다 문득, 나무가 쓰러지지 않도록 지키는 것과 나무가 자라도록 돕는 것은 아주 다른 일이라고, 언제인가, 누군가에게서 들었던 것 같은 한마디를 떠올렸어.
+
+<i>쓰러지지 않도록 지키는 것. 자라도록 돕는 것... </i>
+
+온실에서 너무 곱게만 자란 묘목들은 키가 웃자랐지만 속이 무르지. 바깥에서 자라난다면 속은 단단하겠지만, 그리 단단해질 수 있기까지 살아남는 아이들은 몇 되지 않고 말야.
+
+생각해 보면 이리도 아리송한 것들투성이야. 무리와 어울리지 못하는 뭉치벌레 쿄로를 언제까지 나의 방에 두어도 되는 걸까?  늘 제 또래에 비해 소심하고 조용할 유키에게는 어떤 이야기를 해 주어야 할까? ","Diet: Microscopic organic matter and aquatic plants found around the lake
+Appearance: Pale, almost translucent bodies with a faint bioluminescent glow
+Temperament: Docile; responds slowly to external stimuli
+Activity Patterns: No distinct day-night cycle
+Habits: Floats on the water's surface and often sleeps while drifting","* Пища: микроскопическая органика и водные растения вокруг озера
+* Внешний вид: бледное, почти прозрачное тело со слабым биолюминесцентным свечением
+* Характер: кроткие; медленно реагируют на внешние раздражители
+* Активность: без чёткого суточного цикла
+* Привычки: плавают по поверхности и часто засыпают на воде","Dieta: Matéria orgânica microscópica e plantas aquáticas encontradas ao redor do lago
+Aparência: Corpos pálidos, quase translúcidos, com fraco brilho bioluminescente
+Temperamento: Dócil; responde lentamente a estímulos externos
+Padrões de atividade: Sem ciclo dia-noite distinto
+Hábitos: Flutua na superfície da água e frequentemente dorme enquanto deriva","Dieta: Materia orgánica microscópica y plantas acuáticas de los alrededores del lago
+Aspecto: Cuerpo pálido, casi translúcido, con un leve brillo bioluminiscente
+Temperamento: Dócil; reacciona con lentitud a los estímulos externos
+Actividad: Sin ciclo definido de día y noche
+Hábitos: Flota en la superficie del agua y suele dormir mientras va a la deriva","食物：湖泊周围的微小有机物和水生植物
+外观：苍白近乎透明的身体，带有微弱生物荧光
+性格：温顺；对外部刺激反应缓慢
+活动规律：无明显日夜周期
+习性：漂浮在水面，常边漂边睡"
+144701320407760896,- 공통 행동 -,- Common Behavior -,- Общее поведение -,- Comportamento Comum -,- Comportamiento común -,- 共同行为 -
+144985584927981568,"작성: 유키, 키루
+삽화: 카나에","Written by Yuki and Kiru
+Illustrated by Kanae","Текст: Юки, Киру
+Иллюстрации: Канаэ","Texto: Yuki e Kiru
+Ilustrações: Kanae","Escrito por Yuki y Kiru
+Ilustrado por Kanae","撰写：雪、基鲁
+插画：卡娜埃"

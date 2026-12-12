@@ -1,0 +1,85 @@
+﻿{
+  "version": 1,
+  "overrides": [
+    {
+      "locale": "ru",
+      "scene": "PersistableGameScene",
+      "path": "PersistableModule/MainUI/Canvas/PopUp_Layout(Clone)/SheetStack/Sheet_1/Content/텍스트",
+      "posOffsetY": -5,
+      "sizeOffsetY": -176,
+      "autoSize": true,
+      "fontSizeMin": 30,
+      "fontSizeMax": 30,
+      "lineSpacing": -34
+    },
+    {
+      "locale": "ru",
+      "scene": "PersistableGameScene",
+      "path": "PersistableModule/MainUI/Canvas/PopUp_Layout(Clone)/CloseHint/Cancel",
+      "posOffsetX": -20
+    },
+    {
+      "locale": "pt-BR",
+      "scene": "PersistableGameScene",
+      "path": "PersistableModule/MainUI/Canvas/PopUp_Layout(Clone)/CloseHint/Cancel",
+      "posOffsetX": -5
+    },
+    {
+      "locale": "ru",
+      "scene": "PersistableGameScene",
+      "path": "PersistableModule/MainUI/Canvas/PopUp_Layout(Clone)/SheetStack/Sheet_1/Content/Body",
+      "posOffsetY": 20,
+      "fontSize": 22,
+      "autoSize": false,
+      "lineSpacing": 0
+    },
+    {
+      "locale": "ru",
+      "scene": "PersistableGameScene",
+      "path": "PersistableModule/MainUI/Canvas/PopUp_Layout(Clone)/SheetStack/Sheet_1/Content/Name",
+      "sizeOffsetY": 14
+    },
+    {
+      "locale": "ru",
+      "scene": "PersistableGameScene",
+      "path": "PersistableModule/MainUI/Canvas/PopUp_Layout(Clone)/SheetStack/Sheet_1/Content/Text",
+      "posOffsetX": -10,
+      "posOffsetY": 5
+    },
+    {
+      "locale": "ru",
+      "scene": "PersistableGameScene",
+      "path": "PersistableModule/MainUI/Canvas/PopUp_Layout(Clone)/SheetStack/Sheet_1/Content/Memo",
+      "posOffsetY": 41
+    },
+    {
+      "locale": "ru",
+      "scene": "PersistableGameScene",
+      "path": "PersistableModule/MainUI/Canvas/PopUp_Layout(Clone)/SheetStack/Sheet_2/Content/Body",
+      "posOffsetY": 15,
+      "fontSize": 22,
+      "autoSize": false
+    },
+    {
+      "locale": "ru",
+      "scene": "PersistableGameScene",
+      "path": "PersistableModule/MainUI/Canvas/PopUp_Layout(Clone)/SheetStack/Sheet_3/Content/Body",
+      "fontSize": 22,
+      "autoSize": false,
+      "lineSpacing": -45
+    },
+    {
+      "locale": "ru",
+      "scene": "PersistableGameScene",
+      "path": "PersistableModule/MainUI/Canvas/PopUp_Layout(Clone)/SheetStack/Sheet_3/Content/Memo",
+      "posOffsetY": 61
+    },
+    {
+      "locale": "ru",
+      "scene": "PersistableGameScene",
+      "path": "PersistableModule/MainUI/Canvas/PopUp_Layout(Clone)/SheetStack/Sheet_3/Content/Heading",
+      "lineSpacing": 0,
+      "charSpacing": 0
+    }
+  ]
+}
