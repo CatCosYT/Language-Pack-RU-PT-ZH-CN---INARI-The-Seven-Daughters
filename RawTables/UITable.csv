@@ -1,9 +1,9 @@
 ﻿id,korean,english,russian,portuguese,spanish,chinese
 39459288903573504,쉬움,Easy,Лёгкий,Fácil,Fácil,简单
-39459288916156417,기본값,Reset to Default,По умолчанию,Restaurar Padrão,Restablecer valores,恢复默认
+39459288916156417,기본값,Reset to Default,По умолчанию,Restaurar Padrão,Restablecer valores predeterminados,恢复默认
 39459288916156418,수리검 회수,Recall Kunai,Вернуть кунай,Recuperar Kunai,Recuperar Kunai,回收手里剑
 39459288916156419,수리검 던지기,Throw Kunai,Бросок куная,Arremessar Kunai,Lanzar Kunai,投掷手里剑
-39459288916156420,베기,Slash,Удар,Golpear,Tajo,斩击
+39459288916156420,베기,Slash,Удар,Golpear,Cortar,斩击
 39459288916156421,대시,Dash,Рывок,Dash,Dash,冲刺
 39459288916156422,상호작용,Interact,Взаимодействие,Interagir,Interactuar,交互
 39459288916156424,점프,Jump,Прыжок,Pular,Saltar,跳跃
@@ -23,7 +23,7 @@
 39459288916156453,오디오,Audio,Аудио,Áudio,Audio,音频
 39459288916156454,비디오,Video,Видео,Vídeo,Video,视频
 39459288916156455,게임 플레이,Gameplay,Игра,Jogabilidade,Jugabilidad,游戏性
-39459288916156460,보스 챌린지,Boss Challenge,Испытание босса,Desafio de Chefe,Desafío de jefes,Boss挑战
+39459288916156460,보스 챌린지,Boss Challenge,Испытание босса,Desafio de Chefe,Desafío de jefe,Boss挑战
 39459288916156461,크레딧,Credits,Титры,Créditos,Créditos,制作人员
 39459288916156462,새로 하기,New Game,Новая игра,Novo Jogo,Nueva partida,新游戏
 39459288920350720,불러오기,Load,Загрузить,Carregar,Cargar,读取
@@ -70,7 +70,7 @@ un golpe extra.","推荐给希望有更多容错空间的玩家。
 Increased player health lowers combat difficulty.","Сюжетный режим — для тех, кто хочет сосредоточиться на истории.
 Здоровье игрока повышено, сложность боёв снижена.","O Modo História é recomendado para quem quer se concentrar na narrativa.
 A vida do jogador é aumentada, reduzindo a dificuldade de combate.","El Modo Historia es ideal para quienes quieren centrarse en la trama.
-La mayor salud del jugador reduce la dificultad del combate.","故事模式推荐给希望专注于剧情的玩家。
+Incrementa la vida del jugador y reduce la dificultad del combate.","故事模式推荐给希望专注于剧情的玩家。
 玩家生命值增加，战斗难度降低。"
 39459288920350773,메인 메뉴로 돌아가시겠습니까?,Return to main menu?,Вернуться в главное меню?,Voltar ao menu principal?,¿Volver al menú principal?,返回主菜单？
 39459288920350774,불러오는 중...,Loading...,Загрузка...,Carregando...,Cargando...,加载中……
@@ -95,7 +95,7 @@ and some sections may feel unfair and stressful.","Испытание босса
 некоторые участки могут казаться несправедливыми.","Este Desafio de Chefe é recomendado para
 jogadores que já concluíram o jogo.
 A dificuldade é extremamente alta,
-e algumas seções podem parecer injustas e estressantes.","Este Desafío de jefes está recomendado para
+e algumas seções podem parecer injustas e estressantes.","Este Desafío de jefe está recomendado para
 quienes ya completaron el juego.
 La dificultad es extrema
 y algunas partes pueden resultar injustas y frustrantes.","此Boss挑战推荐给已通关游戏的玩家。
@@ -133,7 +133,7 @@ No hay margen de error.","推荐给寻求残酷挑战的玩家。
 143883180916555776,"세계의 주요 자원, 붉은 복사꽃의 유일 생산지","The sole source of Crimson Blossoms, the lifeblood of the Mortal Realm",Единственный источник багровых цветов — жизненной силы смертного мира,"A única fonte das Flores Carmesim, a força vital do Reino Mortal","La única fuente de Flores Carmesí, el sustento vital del Reino Mortal",红花的唯一产地，凡人界的生命之源
 144557234640117760,기본 전투,Basic Combat,Основы боя,Combate Básico,Combate básico,基础战斗
 144557234640117761,특수 수리검,Special Kunai,Особый кунай,Kunai Especial,Kunai especial,特殊手里剑
-144557687629144064,액션 가이드,Action Guide,Справка по действиям,Guia de Ações,Guía de acciones,操作指南
+144557687629144064,액션 가이드,Action Guide,Справка по действиям,Guia de Ações,Lista de movimientos,操作指南
 144595185268940800,특수 수리검,Special Kunai,Особый кунай,Kunai Especial,Kunai especial,特殊手里剑
 144805117570310144,이어 하기,Continue,Продолжить,Continuar,Continuar,继续
 144805117872300032,지역 선택,Select Area,Выбор зоны,Selecionar Área,Elegir zona,选择区域
@@ -171,13 +171,13 @@ No se podrá volver al modo Difícil después de este cambio.","难度将降至�
 145318901577670656,카나에,Kanae,Канаэ,Kanae,Kanae,卡娜埃
 145318909865615360,유키,Yuki,Юки,Yuki,Yuki,雪
 145318914110251008,병사,Soldier,Солдат,Soldado,Soldado,士兵
-145318918094839808,어린 시녀,Young Handmaid,Юная служанка,Jovem Criada,Joven doncella,年轻侍女
+145318918094839808,어린 시녀,Young Handmaid,Юная служанка,Jovem Criada,Joven sirvienta,年轻侍女
 145345078933577728,천신,The Dragon Lord,Небесный Владыка,O Senhor Dragão,El Señor Dragón,天神
 145604606770012160,수집하기,Take,Взять,Pegar,Tomar,拾取
-145669050812284928,공주의 방,Princess Kanae's Quarters,Покои принцессы Канаэ,Aposentos da Princesa Kanae,Aposentos de la princesa Kanae,卡娜埃公主的房间
+145669050812284928,공주의 방,Princess Kanae's Quarters,Покои принцессы Канаэ,Aposentos da Princesa Kanae,Recámara de la princesa Kanae,卡娜埃公主的房间
 145947708634423296,열쇠 사용하기,Use Key,Использовать ключ,Usar Chave,Usar llave,使用钥匙
 145962424022851584,살펴보기,Examine,Осмотреть,Examinar,Examinar,检查
-150706728402370560,세계 유일신의 신전,Temple of the World's One True God,Храм Единого Бога Мира,Templo do Único Deus Verdadeiro do Mundo,Templo del Único Dios Verdadero del Mundo,世界唯一真神之神殿
+150706728402370560,세계 유일신의 신전,Temple of the World's One True God,Храм Единого Бога Мира,Templo do Único Deus Verdadeiro do Mundo,Templo del Único Dios Verdadero,世界唯一真神之神殿
 150707171752886272,화륜성 중층부 · 복사꽃 품종 보존 및 육성시설,"The Crimson Gardens, Middle Floor · Blossom Preservation and Cultivation Facilities","Багровые Сады, средний ярус · Сохранение и выращивание сортов","Os Jardins Carmesim, Andar Intermediário · Instalações de Preservação e Cultivo de Flores","Los Jardines Carmesí, Piso Medio · Instalaciones de Conservación y Cultivo de Flores",红轮城中层 · 红花品种保存与培育设施
 150707309011484672,화륜성 중층부  · 붉은 복사꽃의 산업용 원료 생산시설,"The Crimson Gardens, Middle Floor · Crimson Blossom Refinery","Багровые Сады, средний ярус · Производство промышленного сырья","Os Jardins Carmesim, Andar Intermediário · Refinaria de Flores Carmesim","Los Jardines Carmesí, Piso Medio · Refinería de Flores Carmesí",红轮城中层 · 红花工业原料生产设施
 150707596933677056,화륜성 최상층 · 공주의 옥새가 놓인 곳,"The Crimson Gardens, Top Floor · Where the Princess's Royal Seal rests","Багровые Сады, верхний ярус · Где покоится печать принцессы","Os Jardins Carmesim, Andar Superior · Onde repousa o Selo Real da Princesa","Los Jardines Carmesí, Piso Superior · Donde reposa el Sello Real de la princesa",红轮城顶层 · 公主玉玺所在之处
@@ -185,5 +185,5 @@ No se podrá volver al modo Difícil después de este cambio.","难度将降至�
 150709882967769088,화륜성 상층부 · 카나에 공주의 거처,"The Crimson Gardens, Upper Floor · Princess Kanae’s Residence","Багровые Сады, верхний ярус · Резиденция принцессы Канаэ","Os Jardins Carmesim, Andar Superior · Residência da Princesa Kanae","Los Jardines Carmesí, Piso Superior · Residencia de la princesa Kanae",红轮城上层 · 卡娜埃公主的居所
 150710429074538496,화륜성 성벽 · 주 방어선,Crimson Garden Walls · Main Line of Defense,Стены Багровых Садов · Главная линия обороны,Muralhas dos Jardins Carmesim · Linha Principal de Defesa,Murallas de los Jardines Carmesí · Línea Principal de Defensa,红轮城城墙 · 主要防线
 150713874355535872,화륜성 하층부 · 카나에 공주 직속 연구기관,"The Crimson Gardens, Lower Floor · Princess Kanae’s Private Research Institute","Багровые Сады, нижний ярус · Исследовательский институт Канаэ","Os Jardins Carmesim, Andar Inferior · Instituto de Pesquisa Privado da Princesa Kanae","Los Jardines Carmesí, Piso Inferior · Instituto de Investigación Privado de la princesa Kanae",红轮城下层 · 卡娜埃公主直属研究机构
-150719498329997312,화륜성 최상층 · 카나에 공주의 침전,"The Crimson Gardens, Top Floor · Princess Kanae’s Bedchambers","Багровые Сады, верхний ярус · Спальня принцессы Канаэ","Os Jardins Carmesim, Andar Superior · Câmaras da Princesa Kanae","Los Jardines Carmesí, Piso Superior · Alcobas de la princesa Kanae",红轮城顶层 · 卡娜埃公主的寝殿
+150719498329997312,화륜성 최상층 · 카나에 공주의 침전,"The Crimson Gardens, Top Floor · Princess Kanae’s Bedchambers","Багровые Сады, верхний ярус · Спальня принцессы Канаэ","Os Jardins Carmesim, Andar Superior · Câmaras da Princesa Kanae","Los Jardines Carmesí, Piso Superior · Recámara de la princesa Kanae",红轮城顶层 · 卡娜埃公主的寝殿
 152063138474221568,"이 버전은 알파 버전이며, 이후 업데이트에서 변경될 수 있습니다.",This is an alpha build. Content is subject to change.,Это альфа-версия. Содержимое может измениться.,Esta é uma versão alfa. O conteúdo pode ser alterado.,Esta es una versión alfa. El contenido puede cambiar.,此为Alpha版本，内容可能会在后续更新中变更。
