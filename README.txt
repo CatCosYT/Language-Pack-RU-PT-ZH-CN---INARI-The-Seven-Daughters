@@ -180,6 +180,9 @@ Steam Deck / Linux (Proton) 使用者：
 CHANGELOG
 ============================================================
 
+v0.2.5-Alpha
+• Spanish translation fixes and improvements (by senm1t)
+
 v0.2.4-Alpha
 • Added Spanish (Español / es) — translation by senm1t
 • Updated credits and archive notes (BepInEx required when using repo files)

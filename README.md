@@ -86,6 +86,9 @@ No third-party translations were used during development (apart from the Spanish
 
 ### Changelog
 
+#### v0.2.5-Alpha
+* Spanish translation fixes and improvements (by senm1t)
+
 #### v0.2.4-Alpha
 * Added update checker
 * Added Spanish language (by senm1t)
@@ -177,6 +180,9 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 
 ### История изменений
 
+#### v0.2.5-Alpha
+* Правки и исправления испанского перевода (от senm1t)
+
 #### v0.2.4-Alpha
 * Добавлена система проверки обновлений
 * Добавлен испанский язык (от senm1t)
@@ -267,6 +273,9 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 ---
 
 ### 更新日志
+
+#### v0.2.5-Alpha
+* 西班牙语翻译修正与改进（由 senm1t 提供）
 
 #### v0.2.4-Alpha
 * 新增了更新检查系统
@@ -360,6 +369,9 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 
 ### 更新日誌
 
+#### v0.2.5-Alpha
+* 西班牙語翻譯修正與改進（由 senm1t 提供）
+
 #### v0.2.4-Alpha
 * 新增了更新檢查系統
 * 新增西班牙語（由 senm1t 提供）
@@ -452,6 +464,9 @@ Nenhuma tradução de terceiros foi usada durante o desenvolvimento (exceto a co
 
 ### Histórico de alterações
 
+#### v0.2.5-Alpha
+* Correções e melhorias na tradução para o espanhol (por senm1t)
+
 #### v0.2.4-Alpha
 * Adicionado um sistema de verificação de atualizações
 * Adicionado idioma espanhol (por senm1t)
@@ -543,6 +558,9 @@ Durante el desarrollo no se utilizaron otras traducciones de terceros además de
 ---
 
 ### Historial de cambios
+
+#### v0.2.5-Alpha
+* Correcciones y mejoras en la traducción al español (por senm1t)
 
 #### v0.2.4-Alpha
 * Se añadió un sistema de comprobación de actualizaciones
