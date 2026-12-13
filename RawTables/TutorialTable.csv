@@ -37,7 +37,7 @@
 138880130674057216,,,,,,
 138880130724388864,,,,,,
 141066026890551296,{Key:Attack} 적을 베어서 기력 회복,{Key:Attack} Slash Enemy to Restore Stamina,"{Key:Attack} Рубите врагов, чтобы восстановить выносливость",{Key:Attack} Golpeie o inimigo para restaurar Vigor,{Key:Attack} Corta a un enemigo para recuperar Resistencia,{Key:Attack} 斩击敌人以恢复气力
-142152964657635328,{Key:Attack} 베기,{Key:Attack} Slash,{Key:Attack} Удар,{Key:Attack} Golpear,{Key:Attack} Tajo,{Key:Attack} 斩击
+142152964657635328,{Key:Attack} 베기,{Key:Attack} Slash,{Key:Attack} Удар,{Key:Attack} Golpear,{Key:Attack} Cortar,{Key:Attack} 斩击
 142444094282182656,{Key:Jump} 벽으로 점프,{Key:Jump} Jump to Wall,{Key:Jump} Прыжок к стене,{Key:Jump} Pular para a Parede,{Key:Jump} Salta hacia la pared,{Key:Jump} 跳向墙壁
 142870199451430912,{Key:Horizontal:negative}{Key:Horizontal:positive} 좌우 이동,{Key:Horizontal:negative}{Key:Horizontal:positive} Move Left / Right,{Key:Horizontal:negative}{Key:Horizontal:positive} Влево / вправо,{Key:Horizontal:negative}{Key:Horizontal:positive} Mover Esquerda / Direita,{Key:Horizontal:negative}{Key:Horizontal:positive} Moverse a la izquierda / derecha,{Key:Horizontal:negative}{Key:Horizontal:positive} 左右移动
 142870960432394240,{Key:Vertical:positive}{Key:Vertical:negative} 상하 이동,{Key:Vertical:positive}{Key:Vertical:negative} Move Up / Down,{Key:Vertical:positive}{Key:Vertical:negative} Вверх / вниз,{Key:Vertical:positive}{Key:Vertical:negative} Mover Cima / Baixo,{Key:Vertical:positive}{Key:Vertical:negative} Moverse hacia arriba / abajo,{Key:Vertical:positive}{Key:Vertical:negative} 上下移动
@@ -56,8 +56,8 @@
 143128832636870656,저스트 회피,Perfect Dodge,Идеальное уклонение,Esquiva Perfeita,Esquiva perfecta,完美闪避
 143128832645259264,{Key:Dash} 적의 공격에 <color=yellow>맞기 직전에 대시</color>하면 발동합니다.,{Key:Dash} Dash just before taking a hit to perform a <color=yellow>Perfect Dodge.</color>,{Key:Dash} Рывок в последний момент перед ударом — <color=yellow>идеальное уклонение.</color>,{Key:Dash} Dê um dash logo antes de ser atingido para realizar uma <color=yellow>Esquiva Perfeita.</color>,{Key:Dash} Haz un Dash justo antes de recibir un golpe para ejecutar una <color=yellow>Esquiva perfecta.</color>,{Key:Dash} 在即将受到攻击前冲刺可触发 <color=yellow>完美闪避</color>。
 143128832645259265,{Key:GP_Dash} 적의 공격에 <color=yellow>맞기 직전에 대시</color>하면 발동합니다.,{Key:GP_Dash} Dash just before taking a hit to perform a <color=yellow>Perfect Dodge.</color>,{Key:GP_Dash} Рывок в последний момент перед ударом — <color=yellow>идеальное уклонение.</color>,{Key:GP_Dash} Dê um dash logo antes de ser atingido para realizar uma <color=yellow>Esquiva Perfeita.</color>,{Key:GP_Dash} Haz un Dash justo antes de recibir un golpe para ejecutar una <color=yellow>Esquiva perfecta.</color>,{Key:GP_Dash} 在即将受到攻击前冲刺可触发 <color=yellow>完美闪避</color>。
-143128832645259266,저스트 회피에 성공하면 <color=yellow>기력을 모두 회복</color>합니다.,A successful Perfect Dodge <color=yellow>fully restores Stamina.</color>,Успешное идеальное уклонение <color=yellow>полностью восстанавливает выносливость.</color>,Uma Esquiva Perfeita bem-sucedida <color=yellow>restaura completamente o Vigor.</color>,Una Esquiva perfecta exitosa <color=yellow>restaura toda la Resistencia.</color>,成功完美闪避可 <color=yellow>完全恢复气力</color>。
-143128832645259267,저스트 회피에 성공하면 <color=yellow>기력을 모두 회복</color>합니다.,A successful Perfect Dodge <color=yellow>fully restores Stamina.</color>,Успешное идеальное уклонение <color=yellow>полностью восстанавливает выносливость.</color>,Uma Esquiva Perfeita bem-sucedida <color=yellow>restaura completamente o Vigor.</color>,Una Esquiva perfecta exitosa <color=yellow>restaura toda la Resistencia.</color>,成功完美闪避可 <color=yellow>完全恢复气力</color>。
+143128832645259266,저스트 회피에 성공하면 <color=yellow>기력을 모두 회복</color>합니다.,A successful Perfect Dodge <color=yellow>fully restores Stamina.</color>,Успешное идеальное уклонение <color=yellow>полностью восстанавливает выносливость.</color>,Uma Esquiva Perfeita bem-sucedida <color=yellow>restaura completamente o Vigor.</color>,Una Esquiva perfecta <color=yellow>restaura toda la Resistencia.</color>,成功完美闪避可 <color=yellow>完全恢复气力</color>。
+143128832645259267,저스트 회피에 성공하면 <color=yellow>기력을 모두 회복</color>합니다.,A successful Perfect Dodge <color=yellow>fully restores Stamina.</color>,Успешное идеальное уклонение <color=yellow>полностью восстанавливает выносливость.</color>,Uma Esquiva Perfeita bem-sucedida <color=yellow>restaura completamente o Vigor.</color>,Una Esquiva perfecta <color=yellow>restaura toda la Resistencia.</color>,成功完美闪避可 <color=yellow>完全恢复气力</color>。
 143129011955949568,도화 수리검,Explosive Kunai,Взрывной кунай,Kunai Explosiva,Kunai explosivo,爆炸手里剑
 143129011968532480,{Key:SkillSlot1} <color=yellow>기력을 소모</color>해 도화 수리검을 던집니다.,{Key:SkillSlot1} Throw an Explosive Kunai using <color=yellow>Stamina.</color>,"{Key:SkillSlot1} Бросьте взрывной кунай, потратив <color=yellow>выносливость.</color>",{Key:SkillSlot1} Arremesse uma Kunai Explosiva usando <color=yellow>Vigor.</color>,{Key:SkillSlot1} Lanza un Kunai explosivo gastando <color=yellow>Resistencia.</color>,{Key:SkillSlot1} 消耗 <color=yellow>气力</color>投掷爆炸手里剑。
 143129011968532481,{Key:GP_SkillSlot1} <color=yellow>기력을 소모</color>해 도화 수리검을 던집니다.,{Key:GP_SkillSlot1} Throw an Explosive Kunai using <color=yellow>Stamina.</color>,"{Key:GP_SkillSlot1} Бросьте взрывной кунай, потратив <color=yellow>выносливость.</color>",{Key:GP_SkillSlot1} Arremesse uma Kunai Explosiva usando <color=yellow>Vigor.</color>,{Key:GP_SkillSlot1} Lanza un Kunai explosivo gastando <color=yellow>Resistencia.</color>,{Key:GP_SkillSlot1} 消耗 <color=yellow>气力</color>投掷爆炸手里剑。
@@ -97,13 +97,13 @@
 143205642795999232,{Key:Jump} 벽에서 점프,{Key:Jump} Wall Jump,{Key:Jump} Прыжок от стены,{Key:Jump} Pulo da Parede,{Key:Jump} Salto de pared,{Key:Jump} 墙跳
 143205642795999233,{Key:GP_Throw&ShurikenMove} 적에게 수리검 던지기,{Key:GP_Throw&ShurikenMove} Throw Kunai at Enemy,{Key:GP_Throw&ShurikenMove} Бросок куная во врага,{Key:GP_Throw&ShurikenMove} Arremessar Kunai no Inimigo,{Key:GP_Throw&ShurikenMove} Lanzar Kunai al enemigo,{Key:GP_Throw&ShurikenMove} 向敌人投掷手里剑
 143205642795999234,{Key:GP_Throw&ShurikenMove} 적에게 순간 이동,{Key:GP_Throw&ShurikenMove} Blink to Enemy,{Key:GP_Throw&ShurikenMove} Миграция к врагу,{Key:GP_Throw&ShurikenMove} Piscar para o Inimigo,{Key:GP_Throw&ShurikenMove} Teletransportarse al enemigo,{Key:GP_Throw&ShurikenMove} 瞬移到敌人
-143556432735756288,수집품 획득,Collectible Acquired,Получен предмет,Colecionável Obtido,Objeto obtenido,获得收集品
-143556433171963904,수집품 획득,Collectible Acquired,Получен предмет,Colecionável Obtido,Objeto obtenido,获得收集品
+143556432735756288,수집품 획득,Collectible Acquired,Получен предмет,Colecionável Obtido,Coleccionable obtenido,获得收集品
+143556433171963904,수집품 획득,Collectible Acquired,Получен предмет,Colecionável Obtido,Coleccionable obtenido,获得收集品
 143556433171963905,아이템 이름,아이템 이름,Название предмета,Nome do Item,Nombre del objeto,物品名称
 143556433373290496,새로운 기술,New Skill,Новый навык,Nova Habilidade,Nueva habilidad,新技能
 143556433373290497,기술 이름,기술 이름,Название навыка,Nome da Habilidade,Nombre de la habilidad,技能名称
 143556433373290498,기술 설명,기술 설명,Описание навыка,Descrição da Habilidade,Descripción de la habilidad,技能说明
-143557981125992448,수집품 획득,Collectible Acquired,Получен предмет,Colecionável Obtido,Objeto obtenido,获得收集品
+143557981125992448,수집품 획득,Collectible Acquired,Получен предмет,Colecionável Obtido,Coleccionable obtenido,获得收集品
 143557981176324101,아이템 이름,아이템 이름,Название предмета,Nome do Item,Nombre del objeto,物品名称
 143598191897468928,"가여운 소년입니다. 
 충심이 향할 곳을 잘못 고른 모양이군요.
@@ -154,7 +154,7 @@ No jardim da Princesa Kanae,
 ela absorverá o poder explosivo das Flores Carmesim
 e adquirirá um tom carmesim.
 
-Que a bênção dEle esteja com você.","Qué lástima. La lealtad de ese muchacho estaba mal puesta.
+Que a bênção dEle esteja com você.","Qué lástima. Ese muchacho fue leal a quien no debía.
 
 El Señor Dragón reconoce tu esfuerzo 
 y me ordenó entregarte esto, 
@@ -187,7 +187,7 @@ Que Su bendición te acompañe.","真是可惜。那孩子的忠诚用错了地�
 143958963106340866,표식 중첩,Mark Stacking,Наложение меток,Acúmulo de Marcas,Acumulación de marcas,标记叠加
 143958963106340867,저스트 회피,Just Dodge,Идеальное уклонение,Esquiva Justa,Esquiva perfecta,完美闪避
 143958963106340868,암살,Assassination,Убийство из тени,Assassinato,Asesinato sigiloso,暗杀
-143958963106340869,영혼 회수,Soul Recovery,Возврат души,Recuperação de Alma,Recuperación de alma,灵魂回收
+143958963106340869,영혼 회수,Soul Recovery,Возврат души,Recuperação de Alma,Recuperación del alma,灵魂回收
 143958963106340870,폭발 수리검,Explosive Kunai,Взрывной кунай,Kunai Explosiva,Kunai explosivo,爆炸手里剑
 144012956396072960,피격 시<color=yellow> 영혼 파편</color>이 빠져나와 강한 적에게 깃듭니다.,"When hit, your <color=yellow>Soul Shard</color> escapes into a strong enemy.",При ударе ваш <color=yellow>осколок души</color> уходит в сильного врага.,"Ao ser atingido, seu <color=yellow>Fragmento de Alma</color> escapa para um inimigo forte.","Al recibir un golpe, tu <color=yellow>Fragmento de alma</color> escapa hacia un enemigo fuerte.",受到攻击时，你的 <color=yellow>灵魂碎片</color> 会逃入强大的敌人体内。
 144013203503493120,영혼 파편을 잃은 채 다시 피해를 입으면 <color=yellow>사망</color>합니다.,"If you take damage again without your Soul Shard, you <color=yellow>die.</color>",Без осколка души повторный урон означает <color=yellow>смерть.</color>,"Se você sofrer dano novamente sem o Fragmento de Alma, você <color=yellow>morre.</color>","Si recibes daño de nuevo sin tu Fragmento de alma, <color=yellow>mueres.</color>",若在失去灵魂碎片后再次受到伤害，你将 <color=yellow>死亡</color>。
@@ -198,11 +198,11 @@ Que Su bendición te acompañe.","真是可惜。那孩子的忠诚用错了地�
 144265283499974657,영혼 불꽃에 닿으면 <color=yellow>이동 속도가 증가</color>합니다.,Touch a Soul Flame to <color=yellow>increase your movement speed.</color>,"Коснитесь пламени души, чтобы <color=yellow>увеличить скорость движения.</color>",Toque em uma Chama da Alma para <color=yellow>aumentar sua velocidade de movimento.</color>,Toca una Llama del Alma para <color=yellow>aumentar tu velocidad de movimiento.</color>,触碰灵魂之火可 <color=yellow>提升移动速度</color>。
 144265283499974658,적을 처치해 <color=yellow>영혼 불꽃 게이지</color>를 채우면 빠른 이동 속도가 유지됩니다.,Defeat enemies to fill the <color=yellow>Soul Flame gauge</color> and maintain your speed boost.,"Побеждайте врагов, заполняйте <color=yellow>шкалу пламени души</color> и сохраняйте ускорение.",Derrote inimigos para preencher o <color=yellow>medidor da Chama da Alma</color> e manter o bônus de velocidade.,Derrota enemigos para llenar el <color=yellow>medidor de la Llama del Alma</color> y mantener el aumento de velocidad.,击败敌人填充 <color=yellow>灵魂之火槽</color> 可维持速度加成。
 144265283499974659,,,,,,
-144569648785907712,영혼 회수,Reclaim Soul,Вернуть душу,Recuperar Alma,Reclamar alma,回收灵魂
-144569648823656448,영혼 회수,Reclaim Soul,Вернуть душу,Recuperar Alma,Reclamar alma,回收灵魂
+144569648785907712,영혼 회수,Reclaim Soul,Вернуть душу,Recuperar Alma,Recuperar alma,回收灵魂
+144569648823656448,영혼 회수,Reclaim Soul,Вернуть душу,Recuperar Alma,Recuperar alma,回收灵魂
 144569648823656449,영혼 파편이 깃든 <color=yellow>적을 처치</color>하면 파편을 회수합니다.,<color=yellow>Defeat the enemy</color> holding your Soul Shard to reclaim it.,"<color=yellow>Победите врага</color>, в котором ваш осколок души, чтобы вернуть его.",<color=yellow>Derrote o inimigo</color> que guarda seu Fragmento de Alma para recuperá-lo.,<color=yellow>Derrota al enemigo</color> que tiene tu Fragmento de alma para recuperarlo.,<color=yellow>击败持有你灵魂碎片的敌人</color> 即可回收它。
 144569648823656450,영혼 파편을 회수하면 공격을 <color=yellow>한 번 더</color> 버틸 수 있습니다.,Reclaiming your Soul Shard lets you survive <color=yellow>one more</color> hit.,"Вернув осколок, вы переживёте <color=yellow>ещё один</color> удар.",Recuperar o Fragmento de Alma permite que você sobreviva a <color=yellow>mais um</color> golpe.,"Al recuperar tu Fragmento de alma, podrás resistir <color=yellow>un golpe más.</color>",回收灵魂碎片后可再承受 <color=yellow>一次</color> 攻击。
-145349437083869184,잠겨 있다. 열쇠가 필요한 모양이다.,It's locked. <br>Looks like I need a key.,Заперто. <br>Нужен ключ.,Está trancado. <br>Parece que preciso de uma chave.,Está cerrado con llave. <br>Parece que necesito una llave.,锁着。<br>看来需要钥匙。
+145349437083869184,잠겨 있다. 열쇠가 필요한 모양이다.,It's locked. <br>Looks like I need a key.,Заперто. <br>Нужен ключ.,Está trancado. <br>Parece que preciso de uma chave.,Está cerrado. <br>Parece que necesito una llave.,锁着。<br>看来需要钥匙。
 149734062063005696,수리검 던지기,Throw Kunai,Бросок куная,Arremessar Kunai,Lanzar Kunai,投掷手里剑
 149734470420443136,{Key:GP_RightStick} 수리검 던질 방향을 조준합니다.,{Key:GP_RightStick} Aim direction.,{Key:GP_RightStick} Выберите направление.,{Key:GP_RightStick} Direção da mira.,{Key:GP_RightStick} Apuntar.,{Key:GP_RightStick} 瞄准方向。
 149734576427282432,{Key:GP_Throw&ShurikenMove} 조준한 방향으로 <color=yellow>수리검</color>을 던집니다.,{Key:GP_Throw&ShurikenMove} Throw a <color=yellow>Kunai</color> in the aimed direction.,{Key:GP_Throw&ShurikenMove} Бросьте <color=yellow>кунай</color> в выбранную сторону.,{Key:GP_Throw&ShurikenMove} Arremesse uma <color=yellow>Kunai</color> na direção mirada.,{Key:GP_Throw&ShurikenMove} Lanza un <color=yellow>Kunai</color> en la dirección que apuntas.,{Key:GP_Throw&ShurikenMove} 朝瞄准方向投掷 <color=yellow>手里剑</color>。
