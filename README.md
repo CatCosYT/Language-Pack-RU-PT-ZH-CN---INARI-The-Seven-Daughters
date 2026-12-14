@@ -1,4 +1,4 @@
-# Localization RU — INARI: The Seven Daughters
+# Localization RU - INARI: The Seven Daughters
 
 <p align="center">
   <img alt="BepInEx 5" src="https://img.shields.io/badge/BepInEx-5.x-blueviolet">
@@ -21,14 +21,14 @@ A **BepInEx**-based localization plugin for **INARI: The Seven Daughters** (Play
 - **Simplified Chinese (`zh-Hans`)**
 - **Traditional Chinese (`zh-Hant`)**
 
-> This does **not replace original game files** — native locales and assets remain untouched.
+> This does **not replace original game files** - native locales and assets remain untouched.
 
 All dialogues and UI texts available in the Playtest build are translated.
 
 #### Features:
-- **Automatic CJK font support** — automatically detects Windows system fonts or font files in `Data/Fonts/` for Simplified and Traditional Chinese (no manual font installation required).
-- **In-game update checker** — notifies you when a new version is available with an INARI-styled changelog window and release links.
-- **UI text layout overrides** — built-in text position/size rules (`Data/text_overrides.json`) and an in-game **DevTools** overlay.
+- **Automatic CJK font support** - automatically detects Windows system fonts or font files in `Data/Fonts/` for Simplified and Traditional Chinese (no manual font installation required).
+- **In-game update checker** - notifies you when a new version is available with an INARI-styled changelog window and release links.
+- **UI text layout overrides** - built-in text position/size rules (`Data/text_overrides.json`) and an in-game **DevTools** overlay.
 
 ---
 
@@ -66,7 +66,7 @@ After the first launch, a config file is generated at `BepInEx/config/com.locali
 | Section | Key | Description |
 | :--- | :--- | :--- |
 | `General` | `Enabled` | Enable / disable the plugin (`true` / `false`) |
-| `General` | `Mode` | `Follow` — translate based on in-game language; `Force` — always translate to `ForceLocale`; `Off` — disabled |
+| `General` | `Mode` | `Follow` - translate based on in-game language; `Force` - always translate to `ForceLocale`; `Off` - disabled |
 | `General` | `ForceLocale` | Locale code used in `Force` mode (`ru`, `pt-BR`, `es`, `zh-Hans`, `zh-Hant`) |
 | `General` | `TranslatorCredit` | Translator credit shown in the main menu corner (leave empty to hide) |
 | `Updates` | `CheckForUpdates` | Check for updates on game startup (`true` / `false`) |
@@ -76,11 +76,13 @@ After the first launch, a config file is generated at `BepInEx/config/com.locali
 
 ### Notes
 
-Spanish translation by **senm1t**. Plugin/mod by the repository author.
+Spanish translation by **senm1t**. Plugin/mod by **CatCosYT(mmaaiill)**.
 
 If you find an untranslated line, text overflow, or translation issue, please open an [**Issue**](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/issues) (describe where and how it occurred, and attach a screenshot if possible).
 
-No third-party translations were used during development (apart from the Spanish contribution by **senm1t**) — I simply didn't know about them `╮( ╯ ╰ )╭`
+No third-party translations were used during development (apart from the Spanish contribution by **senm1t**) - I simply didn't know about them `╮( ╯ ╰ )╭`
+
+**AI usage:** AI was used **only for the Portuguese, Chinese (Simplified & Traditional), and Spanish translations** and was **not used for the mod/plugin itself** - all of its code was written manually.
 
 ---
 
@@ -115,14 +117,14 @@ No third-party translations were used during development (apart from the Spanish
 - **Китайский упрощённый (`zh-Hans`)**
 - **Китайский традиционный (`zh-Hant`)**
 
-> Это **не подмена существующих файлов** игры — оригинальные локали и ресурсы остаются нетронутыми.
+> Это **не подмена существующих файлов** игры - оригинальные локали и ресурсы остаются нетронутыми.
 
 Переведены все диалоги и тексты интерфейса, доступные в Playtest-версии.
 
 #### Особенности:
-- **Автоподдержка CJK-шрифтов** — автоматический подбор системных шрифтов Windows или файлов из `Data/Fonts/` для упрощённого и традиционного китайского (ручная установка шрифтов не требуется).
-- **Проверка обновлений в игре** — при выходе новой версии появляется окно в стиле меню игры со списком изменений и ссылкой на скачивание.
-- **Коррекция UI-текста** — встроенные правила выравнивания и размеров текста (`Data/text_overrides.json`) и оверлей **DevTools** для тонкой настройки.
+- **Автоподдержка CJK-шрифтов** - автоматический подбор системных шрифтов Windows или файлов из `Data/Fonts/` для упрощённого и традиционного китайского (ручная установка шрифтов не требуется).
+- **Проверка обновлений в игре** - при выходе новой версии появляется окно в стиле меню игры со списком изменений и ссылкой на скачивание.
+- **Коррекция UI-текста** - встроенные правила выравнивания и размеров текста (`Data/text_overrides.json`) и оверлей **DevTools** для тонкой настройки.
 
 ---
 
@@ -134,7 +136,7 @@ No third-party translations were used during development (apart from the Spanish
 4. В главном меню выберите нужный язык (например, **«Русский»**).
 
 > **Берёте файлы из репозитория, а не из Releases?**  
-> Сначала установите [BepInEx 5](https://github.com/BepInEx/BepInEx/releases) в корень игры. В релизах BepInEx уже включён; в репозитории — только плагин и данные локализации.
+> Сначала установите [BepInEx 5](https://github.com/BepInEx/BepInEx/releases) в корень игры. В релизах BepInEx уже включён; в репозитории - только плагин и данные локализации.
 
 #### Для пользователей Steam Deck / Linux (Proton)
 Добавьте в параметры запуска игры в Steam следующую строку:
@@ -160,7 +162,7 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 | Секция | Параметр | Описание |
 | :--- | :--- | :--- |
 | `General` | `Enabled` | Включить / выключить плагин (`true` / `false`) |
-| `General` | `Mode` | `Follow` — перевод по языку из меню игры; `Force` — принудительный перевод на `ForceLocale`; `Off` — выключен |
+| `General` | `Mode` | `Follow` - перевод по языку из меню игры; `Force` - принудительный перевод на `ForceLocale`; `Off` - выключен |
 | `General` | `ForceLocale` | Код языка для режима `Force` (`ru`, `pt-BR`, `es`, `zh-Hans`, `zh-Hant`) |
 | `General` | `TranslatorCredit` | Подпись переводчика в углу главного меню (оставьте пустым, чтобы скрыть) |
 | `Updates` | `CheckForUpdates` | Проверять обновления при запуске игры (`true` / `false`) |
@@ -170,11 +172,13 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 
 ### Примечание
 
-Испанский перевод — **senm1t**. Плагин/мод — автора репозитория.
+Испанский перевод - **senm1t**. Плагин/мод - **CatCosYT(mmaaiill)**.
 
-Если встретите непереведённый фрагмент, текст, выходящий за рамки, или неточность в переводе — создайте [**Issue**](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/issues) (укажите, где именно и при каких действиях это появилось, по возможности приложите скриншот).
+Если встретите непереведённый фрагмент, текст, выходящий за рамки, или неточность в переводе - создайте [**Issue**](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/issues) (укажите, где именно и при каких действиях это появилось, по возможности приложите скриншот).
 
-При разработке не использовались чужие переводы (кроме испанского от **senm1t**) — я о них просто не знал `╮( ╯ ╰ )╭`
+При разработке не использовались чужие переводы (кроме испанского от **senm1t**) - я о них просто не знал `╮( ╯ ╰ )╭`
+
+**Использование ИИ:** ИИ использовался **только для переводов португальского, китайского (упрощённого и традиционного) и испанского языков** и **не использовался для самого мода/плагина** - весь его код написан вручную.
 
 ---
 
@@ -214,9 +218,9 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 已翻译 Playtest 测试版中全部可用的对话与界面文本。
 
 #### 主要特性：
-- **自动支持 CJK 字体** — 自动识别 Windows 系统自带中文字体或 `Data/Fonts/` 中的字体文件，无需手动安装字体。
-- **游戏内更新检查** — 有新版本时会在游戏内弹出与原版 UI 风格一致的更新提示窗口，支持查看更新日志与跳转下载。
-- **UI 文本排版修正** — 内置文本位置与字号修正规则（`Data/text_overrides.json`）及游戏内 **DevTools** 调试面板。
+- **自动支持 CJK 字体** - 自动识别 Windows 系统自带中文字体或 `Data/Fonts/` 中的字体文件，无需手动安装字体。
+- **游戏内更新检查** - 有新版本时会在游戏内弹出与原版 UI 风格一致的更新提示窗口，支持查看更新日志与跳转下载。
+- **UI 文本排版修正** - 内置文本位置与字号修正规则（`Data/text_overrides.json`）及游戏内 **DevTools** 调试面板。
 
 ---
 
@@ -254,7 +258,7 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 | 分类 | 参数 | 说明 |
 | :--- | :--- | :--- |
 | `General` | `Enabled` | 启用 / 禁用插件（`true` / `false`） |
-| `General` | `Mode` | `Follow` — 跟随游戏菜单语言；`Force` — 强制使用 `ForceLocale`；`Off` — 关闭 |
+| `General` | `Mode` | `Follow` - 跟随游戏菜单语言；`Force` - 强制使用 `ForceLocale`；`Off` - 关闭 |
 | `General` | `ForceLocale` | `Force` 模式下使用的语言代码（`ru`、`pt-BR`、`es`、`zh-Hans`、`zh-Hant`） |
 | `General` | `TranslatorCredit` | 主菜单角落显示的译者署名（留空则隐藏） |
 | `Updates` | `CheckForUpdates` | 启动游戏时自动检查更新（`true` / `false`） |
@@ -264,11 +268,13 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 
 ### 备注
 
-西班牙语翻译由 **senm1t** 提供。插件/模组由仓库作者维护。
+西班牙语翻译由 **senm1t** 提供。插件/模组由 **CatCosYT(mmaaiill)** 维护。
 
 如果遇到未翻译片段、文本超出边框或翻译不准确之处，欢迎提交 [**Issue**](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/issues)（请说明具体位置及触发操作，如有截图更佳）。
 
-开发过程中未使用任何第三方翻译（西班牙语部分由 **senm1t** 提供）——我只是根本不知道它们的存在 `╮( ╯ ╰ )╭`
+开发过程中未使用任何第三方翻译（西班牙语部分由 **senm1t** 提供）--我只是根本不知道它们的存在 `╮( ╯ ╰ )╭`
+
+**AI 使用说明：** AI **仅用于葡萄牙语、中文（简体与繁体）及西班牙语的翻译**，**未用于模组/插件本身**的开发--插件代码全部由人工编写。
 
 ---
 
@@ -309,9 +315,9 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 已翻譯 Playtest 測試版中所有可用的對話與介面文字。
 
 #### 主要功能：
-- **自動支援 CJK 字體** — 自動偵測 Windows 系統內建中文字體或 `Data/Fonts/` 內的字體檔案，無需手動安裝字體。
-- **遊戲內更新檢查** — 有新版本時會在遊戲內彈出符合原版 UI 風格的更新視窗，可檢視更新日誌並開啟下載連結。
-- **UI 文字排版修正** — 內建文字位置與字級修正規則（`Data/text_overrides.json`）及遊戲內 **DevTools** 調整工具。
+- **自動支援 CJK 字體** - 自動偵測 Windows 系統內建中文字體或 `Data/Fonts/` 內的字體檔案，無需手動安裝字體。
+- **遊戲內更新檢查** - 有新版本時會在遊戲內彈出符合原版 UI 風格的更新視窗，可檢視更新日誌並開啟下載連結。
+- **UI 文字排版修正** - 內建文字位置與字級修正規則（`Data/text_overrides.json`）及遊戲內 **DevTools** 調整工具。
 
 ---
 
@@ -349,7 +355,7 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 | 區塊 | 參數 | 說明 |
 | :--- | :--- | :--- |
 | `General` | `Enabled` | 啟用 / 停用外掛（`true` / `false`） |
-| `General` | `Mode` | `Follow` — 跟隨遊戲選單語言；`Force` — 強制使用 `ForceLocale`；`Off` — 關閉 |
+| `General` | `Mode` | `Follow` - 跟隨遊戲選單語言；`Force` - 強制使用 `ForceLocale`；`Off` - 關閉 |
 | `General` | `ForceLocale` | `Force` 模式使用的語言代碼（`ru`、`pt-BR`、`es`、`zh-Hans`、`zh-Hant`） |
 | `General` | `TranslatorCredit` | 主選單角落顯示的譯者署名（留空即可隱藏） |
 | `Updates` | `CheckForUpdates` | 啟動遊戲時自動檢查更新（`true` / `false`） |
@@ -359,11 +365,13 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 
 ### 備註
 
-西班牙語翻譯由 **senm1t** 提供。外掛/模組由倉庫作者維護。
+西班牙語翻譯由 **senm1t** 提供。外掛/模組由 **CatCosYT(mmaaiill)** 維護。
 
 若遇到未翻譯片段、文字超出邊框或翻譯不準確之處，歡迎建立 [**Issue**](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/issues)（請註明出現位置與觸發方式，若能附上截圖更好）。
 
-開發過程中未使用任何第三方翻譯（西班牙語部分由 **senm1t** 提供）——我只是單純不知道它們的存在 `╮( ╯ ╰ )╭`
+開發過程中未使用任何第三方翻譯（西班牙語部分由 **senm1t** 提供）--我只是單純不知道它們的存在 `╮( ╯ ╰ )╭`
+
+**AI 使用說明：** AI **僅用於葡萄牙語、中文（簡體與繁體）及西班牙語的翻譯**，**未用於模組/外掛本身**的開發--外掛程式碼全部由人工撰寫。
 
 ---
 
@@ -399,14 +407,14 @@ Este é um mod baseado em **BepInEx** para **INARI: The Seven Daughters** (Playt
 - **Chinês Simplificado (`zh-Hans`)**
 - **Chinês Tradicional (`zh-Hant`)**
 
-> Ele **não substitui os arquivos originais** do jogo — os idiomas e recursos nativos permanecem intactos.
+> Ele **não substitui os arquivos originais** do jogo - os idiomas e recursos nativos permanecem intactos.
 
 Todos os diálogos e textos de interface disponíveis na versão Playtest foram traduzidos.
 
 #### Recursos:
-- **Suporte automático a fontes CJK** — detecta automaticamente fontes do sistema Windows ou arquivos em `Data/Fonts/` para chinês simplificado e tradicional (sem necessidade de instalação manual).
-- **Verificação de atualizações no jogo** — exibe uma janela estilizada como o menu do jogo quando há uma nova versão disponível, com notas de atualização e link para download.
-- **Ajustes de layout de texto** — regras integradas de posição e tamanho de texto (`Data/text_overrides.json`) e o painel **DevTools** no jogo.
+- **Suporte automático a fontes CJK** - detecta automaticamente fontes do sistema Windows ou arquivos em `Data/Fonts/` para chinês simplificado e tradicional (sem necessidade de instalação manual).
+- **Verificação de atualizações no jogo** - exibe uma janela estilizada como o menu do jogo quando há uma nova versão disponível, com notas de atualização e link para download.
+- **Ajustes de layout de texto** - regras integradas de posição e tamanho de texto (`Data/text_overrides.json`) e o painel **DevTools** no jogo.
 
 ---
 
@@ -444,7 +452,7 @@ Após a primeira execução, o arquivo de configuração é criado em `BepInEx/c
 | Seção | Parâmetro | Descrição |
 | :--- | :--- | :--- |
 | `General` | `Enabled` | Ativar / desativar o plugin (`true` / `false`) |
-| `General` | `Mode` | `Follow` — traduz conforme o idioma do menu; `Force` — força `ForceLocale`; `Off` — desativado |
+| `General` | `Mode` | `Follow` - traduz conforme o idioma do menu; `Force` - força `ForceLocale`; `Off` - desativado |
 | `General` | `ForceLocale` | Código do idioma para o modo `Force` (`ru`, `pt-BR`, `es`, `zh-Hans`, `zh-Hant`) |
 | `General` | `TranslatorCredit` | Crédito do tradutor no canto do menu principal (deixe vazio para ocultar) |
 | `Updates` | `CheckForUpdates` | Verificar atualizações ao iniciar o jogo (`true` / `false`) |
@@ -454,11 +462,13 @@ Após a primeira execução, o arquivo de configuração é criado em `BepInEx/c
 
 ### Observações
 
-Tradução para o espanhol por **senm1t**. Plugin/mod pelo autor do repositório.
+Tradução para o espanhol por **senm1t**. Plugin/mod por **CatCosYT(mmaaiill)**.
 
 Se encontrar algum trecho sem tradução, texto saindo da caixa ou erro de tradução, abra uma [**Issue**](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/issues) (informe onde aconteceu e como reproduzir; se possível, anexe uma captura de tela).
 
-Nenhuma tradução de terceiros foi usada durante o desenvolvimento (exceto a contribuição em espanhol de **senm1t**) — eu simplesmente não sabia que existiam `╮( ╯ ╰ )╭`
+Nenhuma tradução de terceiros foi usada durante o desenvolvimento (exceto a contribuição em espanhol de **senm1t**) - eu simplesmente não sabia que existiam `╮( ╯ ╰ )╭`
+
+**Uso de IA:** A IA foi usada **apenas nas traduções para o português, chinês (simplificado e tradicional) e espanhol** e **não foi usada no mod/plugin em si** - todo o código foi escrito manualmente.
 
 ---
 
@@ -494,14 +504,14 @@ Es un plugin basado en **BepInEx** para **INARI: The Seven Daughters** (Playtest
 - **Chino simplificado (`zh-Hans`)**
 - **Chino tradicional (`zh-Hant`)**
 
-> **No reemplaza los archivos originales** del juego — los idiomas y recursos nativos permanecen intactos.
+> **No reemplaza los archivos originales** del juego - los idiomas y recursos nativos permanecen intactos.
 
 Están traducidos todos los diálogos y textos de la interfaz disponibles en la versión Playtest.
 
 #### Características:
-- **Soporte automático de fuentes CJK** — detecta automáticamente fuentes del sistema Windows o archivos en `Data/Fonts/` para chino simplificado y tradicional (no requiere instalación manual de fuentes).
-- **Comprobación de actualizaciones en el juego** — muestra una ventana con el estilo visual del juego cuando hay una nueva versión disponible, con notas de cambios y enlace de descarga.
-- **Ajustes de diseño de texto** — reglas integradas de posición y tamaño (`Data/text_overrides.json`) y un panel **DevTools** dentro del juego.
+- **Soporte automático de fuentes CJK** - detecta automáticamente fuentes del sistema Windows o archivos en `Data/Fonts/` para chino simplificado y tradicional (no requiere instalación manual de fuentes).
+- **Comprobación de actualizaciones en el juego** - muestra una ventana con el estilo visual del juego cuando hay una nueva versión disponible, con notas de cambios y enlace de descarga.
+- **Ajustes de diseño de texto** - reglas integradas de posición y tamaño (`Data/text_overrides.json`) y un panel **DevTools** dentro del juego.
 
 ---
 
@@ -539,7 +549,7 @@ Tras iniciar el juego por primera vez, se crea el archivo `BepInEx/config/com.lo
 | Sección | Parámetro | Descripción |
 | :--- | :--- | :--- |
 | `General` | `Enabled` | Activar / desactivar el plugin (`true` / `false`) |
-| `General` | `Mode` | `Follow` — traduce según el idioma del menú; `Force` — fuerza `ForceLocale`; `Off` — desactivado |
+| `General` | `Mode` | `Follow` - traduce según el idioma del menú; `Force` - fuerza `ForceLocale`; `Off` - desactivado |
 | `General` | `ForceLocale` | Código de idioma para el modo `Force` (`ru`, `pt-BR`, `es`, `zh-Hans`, `zh-Hant`) |
 | `General` | `TranslatorCredit` | Firma del traductor en la esquina del menú principal (déjalo vacío para ocultarla) |
 | `Updates` | `CheckForUpdates` | Buscar actualizaciones al iniciar el juego (`true` / `false`) |
@@ -549,11 +559,13 @@ Tras iniciar el juego por primera vez, se crea el archivo `BepInEx/config/com.lo
 
 ### Notas
 
-La traducción al español fue proporcionada por **senm1t**. Plugin/mod del autor del repositorio.
+La traducción al español fue proporcionada por **senm1t**. Plugin/mod de **CatCosYT(mmaaiill)**.
 
 Si encuentras algún fragmento sin traducir, texto que se salga de los bordes o algún error de traducción, abre un [**Issue**](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/issues) (indica dónde ocurrió y qué estabas haciendo; si es posible, adjunta una captura de pantalla).
 
-Durante el desarrollo no se utilizaron otras traducciones de terceros además de la proporcionada por **senm1t** — simplemente no sabía que existían `╮( ╯ ╰ )╭`
+Durante el desarrollo no se utilizaron otras traducciones de terceros además de la proporcionada por **senm1t** - simplemente no sabía que existían `╮( ╯ ╰ )╭`
+
+**Uso de IA:** La IA se utilizó **únicamente para las traducciones al portugués, chino (simplificado y tradicional) y español** y **no se utilizó para el mod/plugin en sí** - todo el código fue escrito manualmente.
 
 ---
 
