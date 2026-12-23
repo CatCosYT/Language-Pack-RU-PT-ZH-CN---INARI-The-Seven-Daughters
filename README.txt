@@ -180,6 +180,9 @@ Steam Deck / Linux (Proton) 使用者：
 CHANGELOG
 ============================================================
 
+v0.2.6-Alpha
+• Fixed rich text formatting tags in dialogues (replaced </impact> with {/impact})
+
 v0.2.5-Alpha
 • Spanish translation fixes and improvements (by senm1t)
 

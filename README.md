@@ -86,6 +86,9 @@ No third-party translations were used during development (apart from the Spanish
 
 ### Changelog
 
+#### v0.2.6-Alpha
+* Fixed rich text formatting tags in dialogues (replaced `</impact>` with `{/impact}`)
+
 #### v0.2.5-Alpha
 * Spanish translation fixes and improvements (by senm1t)
 
@@ -180,6 +183,9 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 
 ### История изменений
 
+#### v0.2.6-Alpha
+* Исправлены теги форматирования текста в диалогах (`</impact>` заменено на `{/impact}`)
+
 #### v0.2.5-Alpha
 * Правки и исправления испанского перевода (от senm1t)
 
@@ -273,6 +279,9 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 ---
 
 ### 更新日志
+
+#### v0.2.6-Alpha
+* 修复了对话中的富文本格式标签错误（将 `</impact>` 替换为 `{/impact}`）
 
 #### v0.2.5-Alpha
 * 西班牙语翻译修正与改进（由 senm1t 提供）
@@ -369,6 +378,9 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 
 ### 更新日誌
 
+#### v0.2.6-Alpha
+* 修復了對話中的富文本格式標籤錯誤（將 `</impact>` 替換為 `{/impact}`）
+
 #### v0.2.5-Alpha
 * 西班牙語翻譯修正與改進（由 senm1t 提供）
 
@@ -464,6 +476,9 @@ Nenhuma tradução de terceiros foi usada durante o desenvolvimento (exceto a co
 
 ### Histórico de alterações
 
+#### v0.2.6-Alpha
+* Corrigidas tags de formatação de texto nos diálogos (`</impact>` substituído por `{/impact}`)
+
 #### v0.2.5-Alpha
 * Correções e melhorias na tradução para o espanhol (por senm1t)
 
@@ -558,6 +573,9 @@ Durante el desarrollo no se utilizaron otras traducciones de terceros además de
 ---
 
 ### Historial de cambios
+
+#### v0.2.6-Alpha
+* Corregidas etiquetas de formato de texto en los diálogos (`</impact>` reemplazado por `{/impact}`)
 
 #### v0.2.5-Alpha
 * Correcciones y mejoras en la traducción al español (por senm1t)
